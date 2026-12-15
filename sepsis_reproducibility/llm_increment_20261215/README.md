@@ -48,3 +48,28 @@ PYTHON="$(command -v python3)" bash reproduce.sh /absolute/mimic-iii /absolute/A
 Run from this directory. The main replay uses [replay_baseline.py](replay_baseline.py) and does not need archived patient-level predictions from earlier studies. The historical comparison entry point in baseline.py requires the earlier private run. The previous directory holds the reference implementation and its aggregate checks. The prior runs are not additional test sets.
 
 Patient records, clinical text, individual scores, embedding caches, fitted estimators and model weights are excluded. Keep all generated patient-level artifacts private. Only open locally generated, trusted pickle files. Reproduction of the historical study is distinct from clinical validation at a new hospital.
+
+## Feature selection, performance and the research demonstration
+
+- [Live synthetic demonstration](https://ccmzhangrui.github.io/sepsis-llm/twin-24h/) · [Interactive report in Chinese](report.zh.html)
+- The [selection audit](results/selection.json) checks the training-only requirements of at least 20 observed values and at least 10 observations outside the mode. All 137 survived across four partitions of five folds. The full-data refit adds 112 missingness flags for logistic regression and ExtraTrees. See [all inputs](results/structured_zh.csv) and [all 46 rules](results/rules_zh.csv).
+- [Post hoc analysis](results/diagnostics.json) and [VIF](results/vif.csv) compare the unchanged original with fold-specific, outcome-blind removal of high correlations. With at least 100 paired values and absolute Spearman correlation ≥0.80, retain the more frequently observed feature, breaking ties in original order. This leaves 101 features in the full refit and 101–102 within each outer fold. Among numerical columns VIF ≥10 falls from 38 to 1. Including missingness flags the counts are 125/249 and 61/185, respectively. The pruned combined model covered 288/445 deaths, three fewer than the original at 781 reviews (paired resampling interval for the difference −11 to +7). No reliable winner was established. The original remains the primary analysis.
+- [Grouped permutation SHAP](results/grouped_shap.json) approximates the 14 structured groups on the log-odds scale with 32 training backgrounds per fold and 64 permutations for each prediction. Six additive text blocks are decomposed exactly. These are model attributions, not treatment effects.
+- For the original joint score: sensitivity 65.39%, specificity 85.85%, PPV 37.26%, NPV 95.08% and accuracy 83.53% at 781 reviews. Predicting no events gives 88.62% accuracy with zero sensitivity. Calibration slope 1.229 and intercept 0.401 were estimated jointly on pooled out-of-fold predictions. We have no independent external test of the narrative component.
+
+The final part of reproduce.sh runs the audits. The study was checked module by module. The complete shell chain has not been independently rerun end to end. tables.py, variable_dictionary.py and report.py format the released snapshots, independently of the private run. See [Riley et al., BMJ](https://www.bmj.com/content/384/bmj-2023-074820) for model evaluation and [VIF documentation](https://www.statsmodels.org/stable/generated/statsmodels.stats.outliers_influence.variance_inflation_factor.html) for the linear diagnostic.
+
+### Rebuild the demo after a private refit
+
+Use a trusted, self-generated bundle only. Set RUN to the private directory created above and GGUF to the local checked weights. Record your own independently verified bundle hash as TRUSTED_SHA256. Do not serve private artifacts over the network.
+
+```bash
+BUNDLE="$RUN/increment/mimic_only_local.pkl"
+python3 scenarios.py "$BUNDLE" "$GGUF" "$RUN/scenarios.json"
+python3 website.py "$RUN/scenarios.json" "$RUN/synthetic.html"
+python3 export_model.py "$BUNDLE" "$RUN/model.json" --check
+python3 website.py "$RUN/scenarios.json" "$RUN/local.html" --private-model "$RUN/model.json"
+python3 notes_server.py --html "$RUN/local.html" --bundle "$BUNDLE" --bundle-sha256 "$TRUSTED_SHA256" --gguf "$GGUF" --port 8767
+```
+
+The public version contains 6 fictional cases × 540 precomputed combinations of five inputs, with linked lactate summaries and synthetic text adjustments. Local HTML embeds a fitted structured ensemble for all 137 inputs. Use the loopback address printed by the optional server to edit fictional English notes. No real clinical data should be entered. The case display is a one-time input sensitivity exercise. No longitudinal simulation, causal inference, clinical alert or treatment response prediction is validated here.

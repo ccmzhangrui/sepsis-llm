@@ -1,0 +1,114 @@
+{
+  "backend": "llama.cpp CPU only, 1024 token context",
+  "scope": "Fictional inputs for a code trace only. No observed outcome. Not evidence of clinical performance.",
+  "values": {
+    "age": 65,
+    "map_median_6h": 72,
+    "hr_median_6h": 105,
+    "rr_median_6h": 23,
+    "spo2_median_6h": 94,
+    "temp_c_median_6h": 37.8,
+    "map_min_24h": 60,
+    "spo2_min_24h": 90,
+    "hr_max_24h": 122,
+    "rr_max_24h": 29,
+    "temp_c_max_24h": 38.7,
+    "mv_map_min": 60,
+    "mv_spo2_min": 90,
+    "mv_hr_max": 122,
+    "mv_rr_max": 29,
+    "mv_temp_c_max": 38.7,
+    "mv_lactate_last": 2.3,
+    "mv_lactate_max": 3.6,
+    "mv_lactate_delta": -1.3,
+    "mv_creatinine_last": 1.4,
+    "mv_creatinine_max": 1.4,
+    "mv_platelets_last": 138,
+    "mv_platelets_min": 138,
+    "mv_wbc_last": 14,
+    "mv_bun_last": 30,
+    "mv_bun_max": 30,
+    "mv_arterial_ph_last": 7.36,
+    "mv_arterial_ph_min": 7.32,
+    "mv_fio2_late": 0.4,
+    "mv_fio2_max": 0.5,
+    "mv_hr_late": 103,
+    "mv_spo2_late": 94,
+    "mv_rr_late": 23,
+    "mv_map_late": 72,
+    "abx_first_h": 0,
+    "abx_items_n": 1
+  },
+  "missing_inputs": 101,
+  "notes": [
+    [
+      3,
+      3.5,
+      "Suspected pneumonia. No evidence of UTI."
+    ],
+    [
+      6,
+      6.5,
+      "MRSA screening pending."
+    ],
+    [
+      12,
+      13,
+      "Blood cultures growing gram positive cocci."
+    ],
+    [
+      19,
+      20,
+      "Increased oxygen requirement since this morning."
+    ],
+    [
+      23,
+      25,
+      "Oxygen requirement improved."
+    ]
+  ],
+  "eligible": 4,
+  "actual_input_text": [
+    "Infection site and strength of evidence.\nHour 3: Suspected pneumonia",
+    "Microbiology documented in the chart. Consider colonization and uncertainty.\nHour 12: Blood cultures growing gram positive cocci",
+    "Treatment response over time. Distinguish recovery from escalation.\nHour 19: Increased oxygen requirement since this morning."
+  ],
+  "rule_flags_set": [
+    "source_respiratory",
+    "source_mentioned",
+    "source_negated",
+    "source_available",
+    "source_suspected",
+    "pathogen_positive_cocci",
+    "pathogen_mentioned",
+    "pathogen_available",
+    "pathogen_noncausal",
+    "rx_escalating",
+    "rx_last_escalating",
+    "rx_respiratory",
+    "rx_late"
+  ],
+  "dimensions": [
+    14,
+    14,
+    18,
+    1536,
+    1536,
+    1536
+  ],
+  "component_probs": [
+    0.26026944108274375,
+    0.13290241084440435,
+    0.12823377302092473
+  ],
+  "structured": 0.1890504149957872,
+  "log_odds_adjustments": {
+    "rule_source": 0.21244841891111566,
+    "rule_pathogen": 0.10825017294987575,
+    "rule_response": 0.09559936846228473,
+    "vector_source": 0.08831210108821946,
+    "vector_pathogen": -0.1548120175820008,
+    "vector_response": -0.10240679158863975
+  },
+  "combined": 0.22991328479511844
+}

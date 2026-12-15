@@ -1,0 +1,515 @@
+{
+  "method": "Grouped interventional permutation SHAP for logit of weighted probability. Each fold uses 32 randomly drawn training rows without replacement for the empirical background and a zero text adjustment (no note). For each held-out patient and each background row, average one independent random order and its reverse. 64 paths per patient. All preprocessing is inside the scoring function. The 6 already-encoded text blocks are additive on this scale, giving exact contributions versus no note. Their sum, plus the structural attributions and fold baseline, reconstructs the combined held-out logit.",
+  "limitations": "Post hoc explanation of model behavior on MIMIC-III. Marginal substitutions may create rare combinations. Clinical groups differ in size. Values are log-odds, not probability changes, causal effects or criteria for selection. The two halves are a Monte Carlo sensitivity check, not confidence intervals. No feature contribution is shared for an individual.",
+  "model": "Original combined model with 137 structured inputs, 46 text flags and three 1536-dimensional embeddings.",
+  "seed": 2407,
+  "background_seeds": [
+    7927,
+    7928,
+    7929,
+    7930,
+    7931
+  ],
+  "n_all": 3909,
+  "n_notes": 1655,
+  "structured_groups": {
+    "age": [
+      "age"
+    ],
+    "hemodynamics": [
+      "map_median_6h",
+      "hr_median_6h",
+      "map_min_24h",
+      "hr_max_24h",
+      "mv_map_late",
+      "mv_map_delta",
+      "mv_map_min",
+      "mv_sbp_late",
+      "mv_sbp_delta",
+      "mv_sbp_min",
+      "mv_dbp_late",
+      "mv_dbp_delta",
+      "mv_dbp_min",
+      "mv_hr_late",
+      "mv_hr_delta",
+      "mv_hr_max"
+    ],
+    "oxygenation_breathing": [
+      "rr_median_6h",
+      "spo2_median_6h",
+      "spo2_min_24h",
+      "rr_max_24h",
+      "mv_rr_late",
+      "mv_rr_delta",
+      "mv_rr_max",
+      "mv_spo2_late",
+      "mv_spo2_delta",
+      "mv_spo2_min",
+      "mv_fio2_late",
+      "mv_fio2_delta",
+      "mv_fio2_max",
+      "mv_peep_late",
+      "mv_peep_delta",
+      "mv_peep_max",
+      "mv_peak_insp_late",
+      "mv_peak_insp_delta",
+      "mv_peak_insp_max",
+      "mv_plateau_late",
+      "mv_tidal_set_late",
+      "mv_rr_set_late",
+      "mv_minute_vol_late",
+      "mv_pao2_last",
+      "mv_pao2_delta",
+      "mv_paco2_last",
+      "mv_paco2_delta",
+      "mv_paco2_max",
+      "mv_sf_late",
+      "mv_sf_delta",
+      "mv_sf_min",
+      "mv_pf_late",
+      "mv_pf_delta",
+      "mv_pf_min"
+    ],
+    "temperature_wbc": [
+      "temp_c_median_6h",
+      "temp_c_max_24h",
+      "mv_temp_c_late",
+      "mv_temp_c_delta",
+      "mv_temp_c_min",
+      "mv_temp_c_max",
+      "mv_wbc_last",
+      "mv_wbc_delta"
+    ],
+    "consciousness": [
+      "mv_gcs_eye_late",
+      "mv_gcs_eye_delta",
+      "mv_gcs_eye_min",
+      "mv_gcs_motor_late",
+      "mv_gcs_motor_delta",
+      "mv_gcs_motor_min",
+      "mv_gcs_verbal_late",
+      "mv_gcs_verbal_delta",
+      "mv_gcs_verbal_min"
+    ],
+    "renal_urine": [
+      "mv_urine_ml_late",
+      "mv_urine_ml_total",
+      "mv_urine_ml_delta",
+      "mv_bun_last",
+      "mv_bun_delta",
+      "mv_bun_max",
+      "mv_creatinine_last",
+      "mv_creatinine_delta",
+      "mv_creatinine_max"
+    ],
+    "lactate": [
+      "mv_lactate_last",
+      "mv_lactate_delta",
+      "mv_lactate_max"
+    ],
+    "acid_base": [
+      "mv_arterial_ph_last",
+      "mv_arterial_ph_delta",
+      "mv_arterial_ph_min",
+      "mv_anion_gap_last",
+      "mv_anion_gap_delta",
+      "mv_anion_gap_max",
+      "mv_hco3_last",
+      "mv_hco3_delta",
+      "mv_hco3_min",
+      "mv_base_excess_last",
+      "mv_base_excess_delta",
+      "mv_base_excess_min"
+    ],
+    "blood_coagulation": [
+      "mv_inr_last",
+      "mv_inr_delta",
+      "mv_inr_max",
+      "mv_platelets_last",
+      "mv_platelets_delta",
+      "mv_platelets_min",
+      "mv_hemoglobin_last",
+      "mv_hemoglobin_delta",
+      "mv_hemoglobin_min",
+      "mv_ptt_last"
+    ],
+    "hepatic_albumin": [
+      "mv_bilirubin_last",
+      "mv_bilirubin_delta",
+      "mv_bilirubin_max",
+      "mv_albumin_last",
+      "mv_ast_last",
+      "mv_ast_delta",
+      "mv_ast_max",
+      "mv_alt_last"
+    ],
+    "metabolic": [
+      "mv_sodium_last",
+      "mv_potassium_last",
+      "mv_glucose_last"
+    ],
+    "pressor": [
+      "pressor_first_h",
+      "pressor_agents_n",
+      "pressor_chart_hours_n",
+      "pressor_ne_log10_median",
+      "pressor_baseline_map",
+      "pressor_delta_map",
+      "pressor_baseline_hr",
+      "pressor_delta_hr"
+    ],
+    "bolus": [
+      "bolus_first_h",
+      "bolus_starts_n",
+      "bolus_baseline_map",
+      "bolus_delta_map",
+      "bolus_baseline_hr",
+      "bolus_delta_hr"
+    ],
+    "antimicrobial": [
+      "abx_first_h",
+      "abx_items_n",
+      "abx_delta_pre_map",
+      "abx_delta_early_map",
+      "abx_delta_pre_hr",
+      "abx_delta_early_hr",
+      "abx_delta_pre_rr",
+      "abx_delta_early_rr",
+      "abx_delta_pre_temp_c",
+      "abx_delta_early_temp_c"
+    ]
+  },
+  "dimensions": {
+    "age": 1,
+    "hemodynamics": 16,
+    "oxygenation_breathing": 34,
+    "temperature_wbc": 8,
+    "consciousness": 9,
+    "renal_urine": 9,
+    "lactate": 3,
+    "acid_base": 12,
+    "blood_coagulation": 10,
+    "hepatic_albumin": 8,
+    "metabolic": 3,
+    "pressor": 8,
+    "bolus": 6,
+    "antimicrobial": 10,
+    "rule_source": 14,
+    "rule_pathogen": 14,
+    "rule_response": 18,
+    "embedding_source": 1536,
+    "embedding_pathogen": 1536,
+    "embedding_response": 1536
+  },
+  "max_logit_reconstruction_error": 1.3322676295501878e-15,
+  "all_patients": {
+    "age": {
+      "mean_abs": 0.19159080286528427,
+      "mean_signed": -0.013873885360339202
+    },
+    "hemodynamics": {
+      "mean_abs": 0.18405259963560638,
+      "mean_signed": 0.03459172119882785
+    },
+    "oxygenation_breathing": {
+      "mean_abs": 0.20670485514296924,
+      "mean_signed": -0.008007021969726393
+    },
+    "temperature_wbc": {
+      "mean_abs": 0.10707731306293045,
+      "mean_signed": -0.00028454196650986994
+    },
+    "consciousness": {
+      "mean_abs": 0.48669758503412197,
+      "mean_signed": -0.031023615154500805
+    },
+    "renal_urine": {
+      "mean_abs": 0.1872488959038921,
+      "mean_signed": -0.0037048431047291865
+    },
+    "lactate": {
+      "mean_abs": 0.14668920599555937,
+      "mean_signed": -0.0035120137933640134
+    },
+    "acid_base": {
+      "mean_abs": 0.10042651552487925,
+      "mean_signed": -0.010125197021490371
+    },
+    "blood_coagulation": {
+      "mean_abs": 0.0956552932365226,
+      "mean_signed": 0.01892384144055089
+    },
+    "hepatic_albumin": {
+      "mean_abs": 0.031689665653797286,
+      "mean_signed": 0.0065804862056409496
+    },
+    "metabolic": {
+      "mean_abs": 0.0319643602162836,
+      "mean_signed": 0.0005735456523629205
+    },
+    "pressor": {
+      "mean_abs": 0.03480786576092466,
+      "mean_signed": 0.0041308537420247805
+    },
+    "bolus": {
+      "mean_abs": 0.03895985121531395,
+      "mean_signed": -0.00496679643833207
+    },
+    "antimicrobial": {
+      "mean_abs": 0.05491752611590381,
+      "mean_signed": 0.005074389343226873
+    },
+    "rule_source": {
+      "mean_abs": 0.04500040617812581,
+      "mean_signed": 0.005611934626907035
+    },
+    "rule_pathogen": {
+      "mean_abs": 0.03370551728799091,
+      "mean_signed": -0.003207058780325735
+    },
+    "rule_response": {
+      "mean_abs": 0.04117294866584113,
+      "mean_signed": -0.007642999391375104
+    },
+    "embedding_source": {
+      "mean_abs": 0.019685600499969685,
+      "mean_signed": 0.0009676280083296321
+    },
+    "embedding_pathogen": {
+      "mean_abs": 0.009498427808846662,
+      "mean_signed": -0.0010808468656580712
+    },
+    "embedding_response": {
+      "mean_abs": 0.026197174065773852,
+      "mean_signed": -0.001366603654302067
+    }
+  },
+  "patients_with_notes": {
+    "age": {
+      "mean_abs": 0.19068935686735405,
+      "mean_signed": -0.012158749958347367
+    },
+    "hemodynamics": {
+      "mean_abs": 0.1880307156056051,
+      "mean_signed": 0.03758625246076021
+    },
+    "oxygenation_breathing": {
+      "mean_abs": 0.20594884587514525,
+      "mean_signed": -0.009895146659543767
+    },
+    "temperature_wbc": {
+      "mean_abs": 0.10947609176313404,
+      "mean_signed": 0.002680246296819939
+    },
+    "consciousness": {
+      "mean_abs": 0.4799868754112728,
+      "mean_signed": -0.04034730193300271
+    },
+    "renal_urine": {
+      "mean_abs": 0.18944803382506153,
+      "mean_signed": -0.003401157293818543
+    },
+    "lactate": {
+      "mean_abs": 0.14361883699349826,
+      "mean_signed": -0.009909956921876207
+    },
+    "acid_base": {
+      "mean_abs": 0.0971174022962338,
+      "mean_signed": -0.014109142122379766
+    },
+    "blood_coagulation": {
+      "mean_abs": 0.09316076545654205,
+      "mean_signed": 0.017926662001842727
+    },
+    "hepatic_albumin": {
+      "mean_abs": 0.030983466232892817,
+      "mean_signed": 0.004917087124757504
+    },
+    "metabolic": {
+      "mean_abs": 0.032565853356140595,
+      "mean_signed": 0.0017633292424024528
+    },
+    "pressor": {
+      "mean_abs": 0.03566673537597379,
+      "mean_signed": 0.004514140519999826
+    },
+    "bolus": {
+      "mean_abs": 0.03963266614497173,
+      "mean_signed": -0.0047540072854294945
+    },
+    "antimicrobial": {
+      "mean_abs": 0.05517268744103658,
+      "mean_signed": 0.005347305604031699
+    },
+    "rule_source": {
+      "mean_abs": 0.10628796842918053,
+      "mean_signed": 0.013255016590078309
+    },
+    "rule_pathogen": {
+      "mean_abs": 0.0796101915883725,
+      "mean_signed": -0.007574859681143988
+    },
+    "rule_response": {
+      "mean_abs": 0.0972477681781106,
+      "mean_signed": -0.018052256568510748
+    },
+    "embedding_source": {
+      "mean_abs": 0.046496079972435954,
+      "mean_signed": 0.0022854730420305324
+    },
+    "embedding_pathogen": {
+      "mean_abs": 0.02243465516905233,
+      "mean_signed": -0.0025528884579198784
+    },
+    "embedding_response": {
+      "mean_abs": 0.06187598394145618,
+      "mean_signed": -0.003227826999798659
+    }
+  },
+  "combined_text_all": {
+    "combined_rules": {
+      "mean_abs": 0.06839280000953062,
+      "mean_signed": -0.005238123544793806
+    },
+    "combined_embeddings": {
+      "mean_abs": 0.03645692171275098,
+      "mean_signed": -0.001479822511630505
+    },
+    "all_text": {
+      "mean_abs": 0.08195342243482891,
+      "mean_signed": -0.006717946056424311
+    }
+  },
+  "combined_text_with_notes": {
+    "combined_rules": {
+      "mean_abs": 0.16153924787749557,
+      "mean_signed": -0.012372099659576424
+    },
+    "combined_embeddings": {
+      "mean_abs": 0.08610882596685411,
+      "mean_signed": -0.0034952424156880035
+    },
+    "all_text": {
+      "mean_abs": 0.1935685367357983,
+      "mean_signed": -0.015867342075264433
+    }
+  },
+  "half_runs": [
+    {
+      "age": {
+        "mean_abs": 0.19981793890573327,
+        "mean_signed": -0.011652558455051422
+      },
+      "hemodynamics": {
+        "mean_abs": 0.18648029699963187,
+        "mean_signed": 0.038791195657319755
+      },
+      "oxygenation_breathing": {
+        "mean_abs": 0.21086496300909033,
+        "mean_signed": -0.017448662990942415
+      },
+      "temperature_wbc": {
+        "mean_abs": 0.11012925272817924,
+        "mean_signed": 0.0029296645239497415
+      },
+      "consciousness": {
+        "mean_abs": 0.49414235639922105,
+        "mean_signed": -0.0384933017107329
+      },
+      "renal_urine": {
+        "mean_abs": 0.18586483161384595,
+        "mean_signed": 0.02119121828922753
+      },
+      "lactate": {
+        "mean_abs": 0.1360857161275936,
+        "mean_signed": 0.012869715788272151
+      },
+      "acid_base": {
+        "mean_abs": 0.09862214365239409,
+        "mean_signed": 0.004629125046146661
+      },
+      "blood_coagulation": {
+        "mean_abs": 0.09931241845301544,
+        "mean_signed": 0.019315794725167524
+      },
+      "hepatic_albumin": {
+        "mean_abs": 0.03056277954044665,
+        "mean_signed": 0.010595166615055414
+      },
+      "metabolic": {
+        "mean_abs": 0.03304318220817653,
+        "mean_signed": -0.0007167590651958286
+      },
+      "pressor": {
+        "mean_abs": 0.03391025597159264,
+        "mean_signed": 0.008040319728652523
+      },
+      "bolus": {
+        "mean_abs": 0.04079391945337466,
+        "mean_signed": -0.009766453960743705
+      },
+      "antimicrobial": {
+        "mean_abs": 0.05638538777198661,
+        "mean_signed": 0.00039904080012328217
+      }
+    },
+    {
+      "age": {
+        "mean_abs": 0.1857383774270682,
+        "mean_signed": -0.016095212265626983
+      },
+      "hemodynamics": {
+        "mean_abs": 0.1874356939462862,
+        "mean_signed": 0.030392246740335947
+      },
+      "oxygenation_breathing": {
+        "mean_abs": 0.20627704238389322,
+        "mean_signed": 0.0014346190514896338
+      },
+      "temperature_wbc": {
+        "mean_abs": 0.10804082071578017,
+        "mean_signed": -0.0034987484569694817
+      },
+      "consciousness": {
+        "mean_abs": 0.49645733299715455,
+        "mean_signed": -0.023553928598268714
+      },
+      "renal_urine": {
+        "mean_abs": 0.1964228289481728,
+        "mean_signed": -0.02860090449868591
+      },
+      "lactate": {
+        "mean_abs": 0.15849111614494713,
+        "mean_signed": -0.019893743375000182
+      },
+      "acid_base": {
+        "mean_abs": 0.10882562714139997,
+        "mean_signed": -0.024879519089127403
+      },
+      "blood_coagulation": {
+        "mean_abs": 0.09430629531479608,
+        "mean_signed": 0.018531888155934255
+      },
+      "hepatic_albumin": {
+        "mean_abs": 0.03409878688743706,
+        "mean_signed": 0.0025658057962264858
+      },
+      "metabolic": {
+        "mean_abs": 0.032622545892722364,
+        "mean_signed": 0.0018638503699216695
+      },
+      "pressor": {
+        "mean_abs": 0.03686123841781332,
+        "mean_signed": 0.00022138775539703952
+      },
+      "bolus": {
+        "mean_abs": 0.03784227404375533,
+        "mean_signed": -0.00016713891592043793
+      },
+      "antimicrobial": {
+        "mean_abs": 0.054900428412090176,
+        "mean_signed": 0.009749737886330464
+      }
+    }
+  ]
+}

@@ -16,3 +16,10 @@ __pycache__/
 private/
 state_batches/
 .DS_Store
+!results/structured_zh.csv
+!results/rules_zh.csv
+!results/vif.csv
+model.json
+scenarios.json
+local*.html
+private*.html

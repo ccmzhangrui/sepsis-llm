@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Sepsis-LLM | 24 小时风险评估</title>
+<style>
+:root{--ink:#142e3e;--sea:#007364;--sub:#536b79;--rule:#d6e1e3;--sand:#f4f7f6;--rust:#ab4c2d;--tint:#e3f2eb}
+*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;background:var(--sand);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}button,input,select,textarea{font:inherit;color:inherit}button,summary,select{cursor:pointer}button{background:none;border:0;padding:0}button:focus-visible,summary:focus-visible,input:focus,select:focus,textarea:focus{outline:3px solid #39a590;outline-offset:2px}a{color:var(--sea);text-underline-offset:4px}button:hover{color:var(--sea)}button:disabled{cursor:wait;opacity:.7}
+[hidden]{display:none!important}main,header>div,footer{width:min(1210px,93%);margin:auto}header{background:white;border-bottom:1px solid var(--rule)}
+header>div,.flex,.nav,.pair,.actions{display:flex;align-items:center;gap:16px}.flex,.pair{justify-content:space-between}.nav{gap:34px;margin-left:auto;white-space:nowrap}.nav button{padding:20px 0 17px;border-bottom:3px solid transparent;color:var(--sub);font-weight:550}.nav button.on{border-color:var(--sea);color:var(--sea)}.brand{font-size:22px;letter-spacing:-.7px;display:flex;align-items:center;gap:9px;font-weight:730}.over{font-size:12px;font-weight:650;color:var(--sea);letter-spacing:1.4px}.sub,small,.desc,.hint{color:var(--sub)}.hint,small{font-size:13px}.desc{margin-top:5px}.intro{padding:28px 0 21px}h1{font-size:clamp(24px,2.35vw,36px);letter-spacing:-.7px;line-height:1.4}h2{font-size:21px;letter-spacing:-.3px}h3{font-size:16px}#mode{color:var(--sea);font-size:13px;background:var(--tint);padding:4px 9px;border-radius:5px}
+.cases{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid #c7d6d7;background:white;border-radius:8px;overflow:hidden;margin-bottom:20px}.cases button{padding:12px 7px;border-right:1px solid var(--rule);font-weight:600}.cases button:last-child{border:0}.cases span{margin-right:7px;font-size:12px;font-weight:500;color:var(--sub)}.cases button.on,.solid{background:var(--sea);color:white}.cases .on span{color:#b4ede5}
+.layout{display:grid;grid-template-columns:1.19fr 1fr;align-items:start;gap:20px}.pane{border-radius:10px;border:1px solid var(--rule);background:white;padding:24px 27px}.right{border-top:4px solid var(--ink);padding-top:21px}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 20px;margin:19px 0 15px}.cols label{display:flex;flex-direction:column;font-weight:600;gap:5px;font-size:14px;min-width:0}.cols small{margin-left:5px;font-weight:400;font-size:12px}
+select,input,textarea{min-width:0;max-width:100%;border:1px solid #b9cbce;border-radius:5px;background:#fff;padding:7px 10px}select,.cols input{font-size:17px;width:100%}.cols select:hover{border-color:var(--sea)}.text{color:var(--sea);font-size:14px;font-weight:600}.tick{display:flex;align-items:center;gap:6px;cursor:pointer}input[type=checkbox]{accent-color:var(--sea);width:18px;height:18px;margin:0}
+details{border-top:1px solid var(--rule);margin-top:13px;padding-top:12px}summary{font-weight:600;list-style:none}summary:before{content:'＋';color:var(--sea);margin-right:8px}details[open]>summary:before{content:'−'}details .hint{margin:9px 0}#note{background:var(--sand);border-left:3px solid #9bcbbf;margin:13px 0 8px;padding:9px 14px;color:#355866;font-size:14px;line-height:1.6}
+.solid{padding:10px 18px;border-radius:6px;font-weight:650;flex:1}.solid:hover{color:white;background:#00594e}.actions{margin-top:18px;gap:20px}.err{color:#a2341b;margin-top:8px;font-size:14px}.hero{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:8px 0 1px}.big{font:600 58px/1.22 "Helvetica Neue",Arial,sans-serif;letter-spacing:-2px;color:var(--sea)}#impact{color:var(--rust);font-weight:600;font-size:15px}.chart{margin:18px 0}.row{display:grid;grid-template-columns:114px minmax(30px,1fr) 68px;align-items:center;gap:10px;margin:11px 0;font-size:14px}.row span:last-child{text-align:right;font-weight:600}.rail{background:#edf2f3;width:100%;height:11px}.rail i{height:100%;display:block;background:#53788e;transition:width .24s}.bar2 .rail i{background:var(--sea)}.bar3 .rail i{background:#c27048}.scorebox{padding:14px 0 0;border-top:1px solid var(--rule)}.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 18px}.parts b{display:block;font-size:21px}.parts span{font-size:13px;color:var(--sub)}
+.callout{margin:16px 0 0;padding:12px 15px;background:#edf6f3;color:#234f4c;font-size:14px}.sep{border-top:1px solid var(--rule);margin:18px 0}.scroll{overflow:auto;margin:12px 0;max-height:470px}.scroll input[type=number]{width:96px;min-width:80px}.scroll.full{max-height:63vh}table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;text-align:left}td,th{padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:middle}th{white-space:nowrap;position:sticky;top:0;background:#eaf0f1;color:var(--sub);z-index:2}td.n{white-space:nowrap;text-align:right}tr.focus td{background:#edf6f3;font-weight:600}code{display:block;font:12px/1.6 ui-monospace,monospace;color:#607886;overflow-wrap:anywhere}.pages .pane{margin-bottom:18px}.pages p{margin:6px 0 13px}.pages h3{margin-top:18px}.pages .layout{grid-template-columns:1fr 1fr}.pages li{margin-bottom:12px}.pages .row{grid-template-columns:128px minmax(50px,1fr) 58px}
+#lookup{width:min(100%,420px)}.filter{display:flex;gap:12px;flex-wrap:wrap;margin:13px 0}.filter select{width:auto;font-size:14px}.noteRow{display:grid;grid-template-columns:65px 65px auto 24px;gap:6px;margin:7px 0}.noteRow input{padding:5px}.noteRow textarea{resize:vertical;line-height:1.4;width:100%}.stale #values{opacity:.4}#pending{color:var(--rust);font-weight:600}footer{border-top:1px solid var(--rule);font-size:13px;color:var(--sub);margin-top:27px;margin-bottom:15px;padding:15px 0 10px}.label{display:block;color:var(--sub);font-size:12px;margin-bottom:5px}.dark{color:var(--ink);font-weight:650}.muted{color:var(--sub);font-size:13px}.example{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;margin:10px 0}
+@media(max-width:1020px){.nav{gap:19px}.cases{grid-template-columns:repeat(3,1fr)}.cases button{border-bottom:1px solid var(--rule)}.layout,.pages .layout{grid-template-columns:1fr}.cols{grid-template-columns:repeat(3,1fr)}.right{margin-top:0}.pages .layout{gap:0}.row{grid-template-columns:104px minmax(20px,1fr) 58px}}
+@media(max-width:700px){header>div{flex-wrap:wrap;justify-content:space-between;gap:3px;padding-top:12px}.nav{order:3;justify-content:space-between;gap:8px;width:100%}.nav button{padding:10px 0;font-size:14px}.pane{padding:16px}.cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.intro{padding:20px 0 14px}.cases button{font-size:13px;padding:9px 1px}.cases span{display:block;margin:0}.cases{margin-bottom:13px}.pair{flex-wrap:wrap;gap:5px}h2{font-size:19px}.hero{gap:6px}.big{font-size:46px}.desc{font-size:14px}.parts b{font-size:18px}.parts span{font-size:12px}.pages .row{grid-template-columns:110px 1fr 45px}.actions{gap:12px}.noteRow{grid-template-columns:52px 52px auto 20px}.solid{padding:10px 4px}.hint{font-size:12px}.flex{flex-wrap:wrap;gap:6px}.nav button{font-size:14px}.scroll table{min-width:460px}#edit table{min-width:290px}#edit td{padding:6px 3px}.parts{gap:5px}.tick{font-size:14px}}
+@media print{.nav,.actions,.filter,footer a{display:none}.scroll,.scroll.full{max-height:none;overflow:visible}.pane{break-inside:avoid}.layout,.pages .layout{display:block}body{background:white}}
+</style></head>
+<body><header><div><div class="brand"><svg width="34" height="29" viewBox="0 0 34 29" aria-hidden="true"><path d="M1 16H8L12 5 19 25 24 12 27 16H33" fill="none" stroke="#007364" stroke-width="3" stroke-linejoin="round"/></svg>Sepsis-LLM</div><span id="mode"></span>
+<nav class="nav" aria-label="功能"><button class="on" data-panel="demo">病例演示</button><button data-panel="design">模型与筛选</button><button data-panel="explain">变量贡献</button><button data-panel="validation">验证结果</button></nav></div></header>
+<main>
+<section id="demo">
+<div class="intro"><h1>疑似感染后 24 小时，评估未来 7 天的院内死亡风险</h1><p class="desc">数字孪生研究原型 · 选择一个合成病例，调整观测值，比较加入英文病程前后的风险估计。</p></div>
+<div id="cases" class="cases" aria-label="合成病例"></div>
+<div class="layout"><div class="pane"><div class="pair"><h2 id="profile"></h2><button id="reset" class="text">恢复原始病例</button></div>
+<p id="summary" class="desc"></p><div class="cols" id="fields"></div><p class="hint" id="fieldHelp"></p>
+<details id="edit"><summary id="howmany">结构化输入</summary><p class="hint" id="editHelp"></p><input id="filter" placeholder="搜索指标或字段" aria-label="检索指标"><div class="scroll"><table><thead><tr><th>指标与定义</th><th>数值</th><th>单位</th></tr></thead><tbody id="more"></tbody></table></div><button class="text" id="clear">清空全部输入并关闭病程</button></details>
+<div class="sep"></div><div class="pair"><h3>英文病程记录</h3><label class="tick"><input type="checkbox" id="include">纳入文本校正</label></div><div id="note"></div><div class="hint" id="noteHint"></div>
+<details id="custom" hidden><summary>编辑英文合成病程</summary><p class="hint">逐行填写发生时刻、可见时刻（相对起点的小时数）及英文内容。两者都须早于 24 小时。请勿输入真实患者信息。</p><div id="noteRows"></div><button id="add" class="text">＋ 添加一条病程</button></details>
+<div class="actions"><button id="score" class="solid">计算风险　→</button><button id="switch" class="text">对比有无病程</button></div><div id="error" class="err" role="alert"></div>
+</div>
+<div class="pane right" id="out"><div class="pair"><h2>7 天院内死亡风险</h2><span class="hint" id="modelType"></span></div><div id="pending" hidden>输入已改动，下方为上次结果。请重新计算。</div>
+<div id="values" aria-live="polite"><div class="hero"><strong class="big" id="risk"></strong><span id="impact"></span></div>
+<div class="hint" id="readout"></div><div id="compare" class="chart"></div>
+<div class="scorebox"><h3>结构化模型的三个分量</h3><div id="parts" class="parts"></div></div>
+<div class="scorebox"><h3>病程信息怎样改变结果</h3><p id="adjust" class="desc"></p>
+<details><summary>逐项查看计算与病程依据</summary><div id="detail"></div></details></div>
+<div class="callout">本页只计算一个时间点的风险。改变输入可观察模型对记录的反应，不能推断干预效果。单个病例不能确定是否排进全队列前 20%。</div>
+</div></div></div>
+</section>
+<section class="pages" hidden id="design">
+<div class="intro"><h1>从疑似感染到复核名单</h1><p class="desc">评分只利用当时已可见的资料。临床人员定义候选项和时间窗，训练数据决定系数、树分裂和病程校正。</p></div>
+<div class="layout"><article class="pane"><h2>如何得到 137 项结构化输入</h2>
+<ol><li>按静脉抗感染给药与血培养配对识别成人 ICU 疑似感染。较早事件记作起点，24 小时后仍符合条件者进入分析。入组不要求已经确诊脓毒症。</li>
+<li>汇总年龄 1 项、生命体征 10 项、41 种器官相关测量的 102 项摘要、治疗及反应 24 项。未把 SOFA 或 SOFA-2 总分直接输入模型。</li>
+<li>每个训练折要求至少 20 个有效值，且至少 10 个有效值不同于众数。4 次划分各 5 个外层训练折均保留 137 项。无单变量 P 值筛选。</li>
+<li>全样本拟合时，逻辑回归与极端随机树额外使用 112 个缺失标志，共 249 列。直方图梯度提升直接处理缺失。</li></ol></article>
+<article class="pane"><h2>怎样加入病程信息</h2><p>按 45%、30%、25% 加权三个结构化模型的概率，得到基础风险 p₀。文本规则只读取 24 小时内已记录且当时可用的英文片段。</p>
+<p>感染部位、病原体和治疗反应分别有 14、14、18 项规则。冻结的 DeepSeek-R1-Distill-Qwen-1.5B 为每个有证据的主题生成 1,536 维向量，缺失主题的语义块不校正。</p>
+<p>用内层 3 折预测拟合带惩罚的文本校正，外层 5 折评估。没有合格病程就沿用 p₀。对所有折外预测统一排序，复核风险最高的 781 人。</p>
+<div class="callout">最终风险 = logistic [ logit(p₀) + 规则校正 + 语义校正 ]。大语言模型承担文本编码，风险由统计模型计算。</div></article></div>
+<article class="pane"><h2>共线性与去重</h2><p>在 9,316 对可估计的结构化特征中，44 对的 |Spearman ρ| ≥ 0.80。乳酸末次值与最大值的 ρ 为 0.846，共同观测 2,481 人。主模型保留这些特征。</p>
+<p>另做事后敏感性分析。每个训练折内在共同观测 ≥100 人、|ρ| ≥0.80 时优先保留覆盖面广的字段，同覆盖时按原顺序。全样本保留 101 项，五个外层训练折分别保留 102、101、102、101、101 项。</p>
+<div class="scroll"><table><thead><tr><th>预处理后的矩阵</th><th>原版 VIF ≥ 10</th><th>去重后 VIF ≥ 10</th><th>完全线性依赖的列</th></tr></thead><tbody>
+<tr><td>仅数值输入</td><td>38 / 137</td><td>1 / 101</td><td>0 → 0</td></tr>
+<tr><td>含缺失指示</td><td>125 / 249</td><td>61 / 185</td><td>37 → 11</td></tr></tbody></table></div>
+<p class="hint">VIF 反映线性依赖。去重后仍有冗余，个别回归系数很难单独解读。此分析不以 VIF 决定变量去留。</p></article>
+<article class="pane"><h2>输入定义与去留记录</h2><p class="hint">原始值范围用于筛查源记录，不能直接套用到差值。VIF 取自全样本数值矩阵。去重列给出与保留字段的相关系数。</p>
+<div class="filter"><input id="lookup" placeholder="搜索乳酸、GCS、creatinine 或病原体" aria-label="指标检索"><select aria-label="选择字段范围" id="listFilter"><option value="all">137 项结构化输入</option><option value="drop">去重时删除的 36 项</option><option value="keep">去重后保留的 101 项</option><option value="flags">112 项缺失标志</option><option value="text">46 项病程规则</option></select></div><p id="matches" class="hint"></p><div class="scroll full"><table id="dict"></table></div></article></section>
+<section id="explain" class="pages" hidden><div class="intro"><h1>哪些信息对风险估计影响最大？</h1><p class="desc">MIMIC-III 全部 3,909 人的折外预测。按平均绝对贡献排序，单位为对数优势，横轴统一为 0 至 0.50。</p></div>
+<div class="layout"><article class="pane"><h2>结构化输入的分组 SHAP</h2><div id="shap"></div></article>
+<article class="pane"><h2>病程的分块贡献</h2><div id="textContr"></div><p>先对每个人的六项文本校正求和，再取绝对值，最后对所有人取均值，结果为 0.082。不同方向的贡献可以相互抵消。</p>
+<div class="sep"></div><h3>如何解读</h3><p>将相关指标按临床含义归入 14 组。各折抽取 32 个训练样本作背景，用 64 个排列近似计算结构化模型的分组 SHAP。文本项在对数优势尺度直接相加。</p><p>以意识状态为例，贡献取自 GCS 各项及其时间摘要。它反映模型对这组信息的依赖，不能解释成死亡率变化，也不能区分镇静与真实神经功能恶化。</p>
+<div class="callout">分组贡献大小与新增检出人数回答不同问题。要判断加入病程是否值得，需要在同一批人、同样的复核名额下比较。</div></article></div></section>
+<section id="validation" class="pages" hidden><div class="intro"><h1>复核 781 人，加入病程后净多覆盖 1 例死亡</h1>
+<p class="desc">MIMIC-III MetaVision 中 3,909 人符合条件，445 人在评分后 7 天内于同次住院期间死亡。合成病例不参与性能评估。</p></div>
+<article class="pane"><h2>相同名额下的模型比较</h2><div class="scroll"><table><thead><tr><th>模型</th><th>AUROC</th><th>覆盖死亡</th><th>未覆盖</th><th>名单内未见结局</th><th>复核人数</th></tr></thead><tbody>
+<tr><td>纯结构化</td><td>0.8511</td><td>290 / 445</td><td>155</td><td>491</td><td>781</td></tr>
+<tr><td>结构化 + 病程规则</td><td>0.8507</td><td>289 / 445</td><td>156</td><td>492</td><td>781</td></tr>
+<tr class="focus"><td>结构化 + 规则 + DeepSeek 向量</td><td>0.8507</td><td>291 / 445</td><td>154</td><td>490</td><td>781</td></tr>
+<tr><td>去重后纯结构化</td><td>0.8525</td><td>288 / 445</td><td>157</td><td>493</td><td>781</td></tr>
+<tr><td>去重后联合</td><td>0.8517</td><td>288 / 445</td><td>157</td><td>493</td><td>781</td></tr></tbody></table></div>
+<p>联合模型与结构化模型相比，各有 34 人进出名单。新进入者中有 5 人死亡，移出者中有 4 人死亡。四次数据划分的净变化为 +1、+2、+1、−2。只有 1,655 人有合格病程，另外 2,254 人沿用结构化评分。</p><div class="callout">联合模型有一定风险排序能力，仍漏掉约三分之一的死亡。当前数据未证实病程编码能稳定改善检出。</div></article>
+<div class="layout"><article class="pane"><h2>把“准确”拆开看</h2><table><tbody><tr><td>敏感度</td><td>291 / 445</td><td>65.39%</td></tr><tr><td>特异度</td><td>2,974 / 3,464</td><td>85.85%</td></tr><tr><td>阳性预测值</td><td>291 / 781</td><td>37.26%</td></tr><tr><td>阴性预测值</td><td>2,974 / 3,128</td><td>95.08%</td></tr><tr><td>准确率</td><td>3,265 / 3,909</td><td>83.53%</td></tr></tbody></table><p>若无人进入名单，准确率为 88.62%，但覆盖死亡为零。评价复核价值时，要同时看检出、遗漏和工作量。</p></article>
+<article class="pane"><h2>校准和跨库复核</h2><p>联合模型的平均精确率为 0.4709，Brier 分数为 0.0783，常数风险参照为 0.1009。校准回归截距 0.401、斜率 1.229，风险概率仍有偏差。</p>
+<p>AmsterdamUMCdb 中没有可用的同类英文病程，使用结构化模型。792 人中有 130 例在结局窗内记录 ICU 出科死亡。复核 158 人，覆盖 72 例，漏掉 58 例，AUROC 为 0.7875。</p>
+<p class="hint">该库用培养申请和 ICU 出科死亡作为代理，无法验证病程校正。下一步应在延世用时间戳完整的当地病程和同次住院结局独立验证，并先盲审文本抽取质量。</p></article></div></section>
+</main><footer class="pair"><span>仅限研究演示　·　六个合成病例　·　不用于诊断、预警或治疗决策</span><a href="https://github.com/ccmzhangrui/sepsis-llm/tree/reproducibility/nejm-ai-2026-11-15/sepsis_reproducibility/llm_increment_20261215" target="_blank" rel="noopener noreferrer">模型代码与汇总数据 ↗</a></footer>
+<script>
+'use strict';
+/*ENGINE*/
+const DATA=/*DATA*/null, MODEL=/*MODEL*/null;
+const $=id=>document.getElementById(id), set=(id,v)=>$(id).textContent=v, keys=Object.keys(DATA.fields),
+names=['入 ICU 年龄','平均动脉压','心率','呼吸频率','末次乳酸'],units=['岁','mmHg','次/分','次/分','mmol/L'],
+tasks=['感染部位','病原体','治疗反应'], pct=v=>(v*100).toFixed(2)+'%',sg=(v,n=3)=>(v>0?'+':'')+v.toFixed(n),
+esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),
+local=!!MODEL&&location.hostname==='127.0.0.1'&&location.protocol==='http:';
+const preset=()=>DATA.cases[idx];
+let idx=0, vals={}, rec=[], dirty=false, generation=0;
+const navs=[...document.querySelectorAll('[data-panel]')];
+navs.forEach(btn=>btn.onclick=()=>{navs.forEach(b=>{const yes=b===btn; b.classList.toggle('on',yes);b.setAttribute('aria-pressed',yes);$(b.dataset.panel).hidden=!yes});window.scrollTo(0,0)});
+set('mode',local?'本机模型 · 现场编码':MODEL?'本机模型 · 离线版':'在线版 · 合成数据');
+set('fieldHelp','血压、心率和呼吸频率取末 6 小时中位数。'+(MODEL?'留空代表缺失，可在下方编辑全部字段。':'五项可选，另联动乳酸峰值与变化量。每例 540 种组合，均由冻结模型预先计算。'));
+set('editHelp',MODEL?'这里输入已按规定时间窗汇总的特征。使用合成数据，请保持时间摘要和极值相容。主面板修改乳酸时默认前半窗末次为 3.6 mmol/L，峰值及差值随之更新，可在表中单独调整。':'可检查全部 137 项输入。除上方可选项外，其余值取合成病例预设，空值按模型缺失规则处理。首半窗乳酸假设为 3.6 mmol/L，选缺失时三项乳酸全部缺失。');
+$('clear').hidden=!MODEL;$('custom').hidden=!local;
+function stale(){
+ generation++;$('out').classList.add('stale');$('pending').hidden=false;set('error','')
+}
+function count(){
+ set('howmany','查看'+(MODEL?'与编辑':'')+'全部输入　'+Object.values(vals).filter(v=>v!=null).length+' / 137 项有值')
+}
+function capture(k,v,link){
+ if(v===''||v==null)delete vals[k];else vals[k]=Number(v);
+ if(link&&k==='mv_lactate_last'){
+  if(vals[k]==null){delete vals.mv_lactate_max;delete vals.mv_lactate_delta}
+  else{vals.mv_lactate_max=Math.max(3.6,vals[k]);vals.mv_lactate_delta=Number((vals[k]-3.6).toFixed(5))}
+ }
+ count();stale()
+}
+function fields(){
+ $('fields').innerHTML=keys.map((k,i)=>'<label><span>'+names[i]+'<small>'+units[i]+'</small></span>'+(MODEL?'<input type="number" id="f'+i+'" placeholder="缺失" step="any" value="'+(vals[k]??'')+'">':'<select id="f'+i+'">'+DATA.fields[k].map(v=>'<option value="'+(v??'')+'" '+((vals[k]??null)===v?'selected':'')+'>'+(v??'缺失')+'</option>').join('')+'</select>')+'</label>').join('');
+ $('fields').insertAdjacentHTML('beforeend','<button id="quick" class="solid" style="align-self:end;padding:8px 2px" type="button">更新结果　→</button>');
+ $('quick').onclick=()=>score();
+ keys.forEach((k,i)=>$('f'+i).oninput=e=>{capture(k,e.target.value,true);more()})
+}
+function more(){
+ const q=$('filter').value.toLowerCase().trim();
+ $('more').innerHTML=DATA.defs.filter(r=>r.slice(0,4).join(' ').toLowerCase().includes(q)).map(r=>'<tr><td>'+esc(r[1])+'<code>'+esc(r[2])+'</code><small>'+esc(r[3])+'</small></td><td>'+(MODEL?'<input type="number" step="any" aria-label="'+r[2]+'" data-id="'+r[2]+'" value="'+(vals[r[2]]??'')+'" placeholder="缺失">':esc(vals[r[2]]??'缺失'))+'</td><td>'+esc(r[4])+'</td></tr>').join('');
+ $('more').querySelectorAll('input').forEach(x=>x.oninput=()=>{capture(x.dataset.id,x.value,false);let i=keys.indexOf(x.dataset.id);if(i>=0)$('f'+i).value=x.value})
+}
+$('filter').oninput=more;
+function note(){
+ $('note').innerHTML=rec.map(([t,a,b])=>'<div><b>'+esc(t)+' h</b>　'+esc(b)+' <small>（'+esc(a)+' h 可见'+(a>=24||t<0||a<t?'，排除':'')+'）</small></div>').join('')||'无可用英文病程，沿用结构化预测。';
+ set('noteHint',local?'自填英文片段由本机 DeepSeek 编码。仅限合成病例。':MODEL?'预设病程已在本机编码。要改写英文病程，请打开本机启动器。':'预设病程的规则和语义校正已离线计算。网页不会向外传送输入。')
+}
+function editor(){
+ if(!local)return;
+ $('noteRows').replaceChildren();
+ rec.forEach((row,i)=>{
+  let el=document.createElement('div');el.className='noteRow';
+  el.innerHTML='<input type="number" step="any" aria-label="发生小时"><input type="number" step="any" aria-label="可见小时"><textarea aria-label="英文合成病程" rows="2"></textarea><button class="text" aria-label="删除">×</button>';
+  el.querySelectorAll('input,textarea').forEach((z,j)=>{z.value=row[j];z.oninput=()=>{row[j]=j===2?z.value:(z.value===''?null:+z.value);note();dirty=true;$('include').checked=true;stale()}});
+  el.querySelector('button').onclick=()=>{rec.splice(i,1);dirty=true;editor();note();stale()};
+  $('noteRows').appendChild(el)
+ })
+}
+$('add').onclick=()=>{rec.push([1,2,'']);dirty=true;$('include').checked=true;note();editor();stale()};
+function pick(i){
+ idx=i;const c=preset();vals={...c.values};rec=c.notes.map(r=>r.slice());dirty=false;$('include').checked=!!c.eligible;
+ $('edit').open=false;$('custom').open=false;$('filter').value='';
+ $('cases').querySelectorAll('button').forEach((x,j)=>{x.classList.toggle('on',j===idx);x.setAttribute('aria-pressed',j===idx)});
+ set('profile','病例 '+String(i+1).padStart(2,'0')+'　'+c.name);set('summary','初始记录 · '+c.summary);
+ fields();more();note();editor();count();score(false)
+}
+$('cases').innerHTML=DATA.cases.map((c,i)=>'<button><span>0'+(i+1)+'</span>'+esc(c.name)+'</button>').join('');
+$('cases').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>pick(i));
+$('reset').onclick=()=>pick(idx);$('clear').onclick=()=>{vals={};$('include').checked=false;rec=[];dirty=true;fields();more();editor();note();count();set('profile','自填合成病例');set('summary','所有未填写的内容按缺失处理。');stale()};
+
+function numeric(){
+ if(document.querySelector('#fields input:invalid,#more input:invalid'))throw Error('请检查数值格式。');
+ if(!Object.keys(vals).length)throw Error('请至少填写一项观测值。');
+ if(MODEL){
+  for(const r of DATA.defs){
+   const [,,k,,,range]=r, v=vals[k];
+   if(v==null)continue;
+   if(!Number.isFinite(v))throw Error('请输入有效数值。');
+   if(k==='age'&&(v<18||v>90))throw Error('本演示的成人入科年龄范围为 18 至 90。');
+   if(range&&!k.includes('delta')&&!k.includes('urine')&&range.includes(' 至 ')){
+    const [lo,hi]=range.split(' 至 ').map(Number);
+    if(v<lo||v>hi)throw Error(r[1]+'（'+k+'）超出筛查范围 '+range+' '+r[4]+'。')
+   }
+  }
+  if(vals.mv_lactate_max<vals.mv_lactate_last)throw Error('乳酸峰值低于末次值，请检查。');
+  return predict(MODEL,vals)
+ }
+ const index=keys.reduce((n,k)=>{const arr=DATA.fields[k];const j=arr.indexOf(vals[k]??null);if(j<0)throw Error('请重新选择数值。');return n*arr.length+j},0);
+ const components=preset().grid[index];return {components,risk:components[0]*.45+components[1]*.3+components[2]*.25}
+}
+function bar(name,value,scale,display,style=''){
+ return '<div class="row '+style+'"><span>'+esc(name)+'</span><div class="rail"><i style="width:'+Math.min(100,100*value/scale)+'%"></i></div><span>'+esc(display)+'</span></div>'
+}
+function render(base,adj,flags,docs,eligible,enabled){
+ const p=base.risk,rule=adj.slice(0,3).reduce((a,b)=>a+b,0),emb=adj.slice(3).reduce((a,b)=>a+b,0),z=Math.log(p/(1-p));
+ const final=enabled&&eligible?1/(1+Math.exp(-(z+rule+emb))):p;
+ set('risk',pct(final));set('impact',enabled&&eligible?sg((final-p)*100,2)+' 个百分点':'沿用结构化结果');
+ set('modelType',enabled&&eligible?'结构化 + 病程':'纯结构化');
+ set('readout',enabled&&eligible?'纳入 '+eligible+' 条合格病程，与纯结构化结果比较。':enabled?'没有合格病程，文本校正置零。':'已关闭文本校正。');
+ $('compare').innerHTML=bar('纯结构化',p,1,pct(p))+bar('当前输出',final,1,pct(final),'bar2');
+ $('parts').innerHTML=base.components.map((v,i)=>'<div><span>'+['梯度提升 · 45%','岭逻辑回归 · 30%','极端随机树 · 25%'][i]+'</span><b>'+pct(v)+'</b></div>').join('');
+ set('adjust',eligible&&enabled?'规则贡献 '+sg(rule)+'，DeepSeek 向量贡献 '+sg(emb)+'。两者合计将对数优势改变 '+sg(rule+emb)+'。':'当前校正量为零。风险取三个模型概率的加权平均。');
+ $('detail').innerHTML='<p class="hint">logit(p₀) = '+z.toFixed(4)+'，合并后的 logit = '+(z+rule+emb).toFixed(4)+'。表内数值为对数优势变化。</p><table><thead><tr><th>主题</th><th>规则</th><th>语义向量</th></tr></thead><tbody>'+tasks.map((t,i)=>'<tr><td>'+t+'</td><td>'+sg(adj[i],4)+'</td><td>'+sg(adj[i+3],4)+'</td></tr>').join('')+'</tbody></table>'+(flags.length?'<p class="hint">触发规则<br>'+flags.map(k=>esc(DATA.rules.find(r=>r[2]===k)?.[1]??k)).join('、')+'</p>':'')+docs.map((t,i)=>t?'<div class="example"><strong>'+tasks[i]+'</strong><br>'+esc(t)+'</div>':'').join('');
+ $('out').classList.remove('stale');$('pending').hidden=true;
+}
+async function score(scroll=true){
+ const id=++generation;set('error','');const c=preset(), enabled=$('include').checked;
+ $('score').disabled=false;set('score','计算风险　→');
+ try{
+  const base=numeric();
+  let a={adjustments:[0,0,0,0,0,0],eligible:0,docs:[],flags:[]};
+  if(enabled&&local&&dirty){
+   if(rec.some(r=>r[0]==null||r[1]==null))throw Error('请补齐病程发生和可见时刻。');
+   $('score').disabled=true;set('score','本机编码中…');set('quick','编码中…');$('quick').disabled=true;
+   const res=await fetch('/encode',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({notes:rec.map(([observed_hour,available_hour,text])=>({observed_hour,available_hour,text}))})});
+   a=await res.json();if(!res.ok)throw Error(a.error||'请检查本机编码器和病程格式。')
+  }else if(enabled&&!dirty){
+   a={adjustments:['rule_source','rule_pathogen','rule_response','vector_source','vector_pathogen','vector_response'].map(k=>c.log_odds_adjustments[k]??0),eligible:c.eligible,docs:c.actual_input_text,flags:c.rule_flags_set}
+  }
+  if(id!==generation)return;
+  render(base,a.adjustments,a.flags,a.docs,a.eligible,enabled);
+  if(scroll&&window.innerWidth<=1020)$('out').scrollIntoView({behavior:'smooth'});
+ }catch(e){if(id===generation){set('error',e.message);$('out').classList.add('stale');$('pending').hidden=false}}
+ finally{$('quick').disabled=false;set('quick','更新结果　→');$('score').disabled=false;set('score','计算风险　→')}
+}
+$('score').onclick=()=>score();$('include').onchange=()=>score(false);
+$('switch').onclick=()=>{$('include').checked=!$('include').checked;score()};
+const cn={age:'年龄',hemodynamics:'血流动力学',oxygenation_breathing:'氧合及呼吸',temperature_wbc:'体温及白细胞',consciousness:'意识状态 / GCS',renal_urine:'肾功能及尿量',lactate:'乳酸',acid_base:'酸碱状态',blood_coagulation:'血液及凝血',hepatic_albumin:'肝功能及白蛋白',metabolic:'代谢',pressor:'升压药',bolus:'补液',antimicrobial:'抗感染治疗',rule_source:'部位规则',rule_pathogen:'病原规则',rule_response:'反应规则',embedding_source:'部位向量',embedding_pathogen:'病原向量',embedding_response:'反应向量'};
+for(const [k,v] of Object.entries(DATA.shap).sort((a,b)=>b[1]-a[1])){
+ const text=/^(rule|embedding)_/.test(k);$(text?'textContr':'shap').insertAdjacentHTML('beforeend',bar(cn[k]??k,v,.5,v.toFixed(3),text?'bar3':'bar2'))
+}
+function dictionary(){
+ const mode=$('listFilter').value, q=$('lookup').value.toLowerCase().trim(), txt=mode==='text', flag=mode==='flags';
+ const rows=(txt?DATA.rules:DATA.defs).filter(r=>r.join(' ').toLowerCase().includes(q)&&(!flag||r[11]==='是')&&(mode!=='drop'||DATA.dropped[r[2]])&&(mode!=='keep'||!DATA.dropped[r[2]]));
+ const vf=x=>x==='Inf'?'∞':!x?'—':Number(x).toFixed(2);
+ const head=txt?['主题','规则','字段','满足 / 有病程']:flag?['字段','缺失指示定义','原版 VIF','去重后 VIF']:['指标','定义及原始值范围','可得 / 3,909','原版 VIF','去重处理'];
+ $('dict').innerHTML='<thead><tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{
+  const k=r[2],d=DATA.dropped[k],v=DATA.vif[(flag?'missing_':'')+k]||[];
+  const cells=txt?[r[0],r[1],k,r[3]+' / '+r[4]]:flag?[r[1]+'<code>missing_'+k+'</code>','该值缺失记 1，有效记 0',vf(v[2]),vf(v[3])]:[esc(r[1])+'<code>'+esc(k)+'</code>',esc(r[3])+'<br><small>'+esc([r[5],r[4]].filter(Boolean).join(' '))+'</small>',r[6],vf(v[0]),d?'删去，ρ = '+d.rho.toFixed(3)+'，n = '+d.n+'<code>保留 '+esc(d.with_field)+'</code>':'保留'];
+  return '<tr>'+cells.map(x=>'<td>'+x+'</td>').join('')+'</tr>'
+ }).join('')+'</tbody>';set('matches','符合条件 '+rows.length+' 项')
+}
+$('lookup').oninput=dictionary;$('listFilter').onchange=dictionary;dictionary();pick(0);
+</script></body></html>

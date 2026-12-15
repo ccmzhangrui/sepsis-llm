@@ -32,3 +32,7 @@ mkdir -p "$D/four" "$W" "$U" "$R"
 "$P" amsterdam/check.py "$D" "$U" "$A" "$R"
 
 "$P" correlations.py --mimic "$D" --amsterdam "$U" --increment "$W" --output "$R/correlations.json" --pairs "$R/correlation_pairs.csv"
+"$P" selection.py "$D" "$R/selection.json"
+"$P" redundancy.py "$DIR" "$R"
+"$P" grouped_shap.py "$D" "$W" "$R/grouped_shap.json"
+"$P" example.py "$W/mimic_only_local.pkl" "$WEIGHT" "$R/synthetic_trace.json"

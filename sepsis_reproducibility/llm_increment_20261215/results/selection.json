@@ -1,0 +1,5192 @@
+{
+  "full_mimic_fit": {
+    "n": 3909,
+    "retained": 137,
+    "extra_indicators": 112,
+    "excluded": [],
+    "dimensions": [
+      137,
+      249,
+      249
+    ],
+    "features": {
+      "age": {
+        "n": 3909,
+        "outside_mode": 3718,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "map_median_6h": {
+        "n": 3875,
+        "outside_mode": 3767,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "hr_median_6h": {
+        "n": 3889,
+        "outside_mode": 3816,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "rr_median_6h": {
+        "n": 3879,
+        "outside_mode": 3626,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "spo2_median_6h": {
+        "n": 3842,
+        "outside_mode": 3194,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "temp_c_median_6h": {
+        "n": 1861,
+        "outside_mode": 1828,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "map_min_24h": {
+        "n": 3909,
+        "outside_mode": 3745,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "spo2_min_24h": {
+        "n": 3907,
+        "outside_mode": 3422,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "hr_max_24h": {
+        "n": 3909,
+        "outside_mode": 3818,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "rr_max_24h": {
+        "n": 3908,
+        "outside_mode": 3643,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "temp_c_max_24h": {
+        "n": 3825,
+        "outside_mode": 3720,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_map_late": {
+        "n": 3906,
+        "outside_mode": 3799,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_map_delta": {
+        "n": 3903,
+        "outside_mode": 3784,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_map_min": {
+        "n": 3909,
+        "outside_mode": 3747,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_sbp_late": {
+        "n": 3907,
+        "outside_mode": 3835,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_sbp_delta": {
+        "n": 3904,
+        "outside_mode": 3817,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_sbp_min": {
+        "n": 3909,
+        "outside_mode": 3769,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_dbp_late": {
+        "n": 3907,
+        "outside_mode": 3778,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_dbp_delta": {
+        "n": 3904,
+        "outside_mode": 3778,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_dbp_min": {
+        "n": 3909,
+        "outside_mode": 3744,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_hr_late": {
+        "n": 3908,
+        "outside_mode": 3839,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_hr_delta": {
+        "n": 3907,
+        "outside_mode": 3759,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_hr_max": {
+        "n": 3909,
+        "outside_mode": 3817,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_rr_late": {
+        "n": 3901,
+        "outside_mode": 3637,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_rr_delta": {
+        "n": 3900,
+        "outside_mode": 3436,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_rr_max": {
+        "n": 3908,
+        "outside_mode": 3640,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_spo2_late": {
+        "n": 3889,
+        "outside_mode": 3222,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_spo2_delta": {
+        "n": 3883,
+        "outside_mode": 2933,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_spo2_min": {
+        "n": 3907,
+        "outside_mode": 3423,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_temp_c_late": {
+        "n": 3728,
+        "outside_mode": 3635,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_temp_c_delta": {
+        "n": 3677,
+        "outside_mode": 3593,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_temp_c_min": {
+        "n": 3825,
+        "outside_mode": 3676,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_temp_c_max": {
+        "n": 3825,
+        "outside_mode": 3720,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_fio2_late": {
+        "n": 2262,
+        "outside_mode": 1483,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_fio2_delta": {
+        "n": 2089,
+        "outside_mode": 1033,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_fio2_max": {
+        "n": 2552,
+        "outside_mode": 1850,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_peep_late": {
+        "n": 1878,
+        "outside_mode": 790,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_peep_delta": {
+        "n": 1726,
+        "outside_mode": 493,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_peep_max": {
+        "n": 2133,
+        "outside_mode": 931,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_peak_insp_late": {
+        "n": 1812,
+        "outside_mode": 1635,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_peak_insp_delta": {
+        "n": 1631,
+        "outside_mode": 1398,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_peak_insp_max": {
+        "n": 2091,
+        "outside_mode": 1960,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_plateau_late": {
+        "n": 1069,
+        "outside_mode": 986,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_tidal_set_late": {
+        "n": 1319,
+        "outside_mode": 924,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_rr_set_late": {
+        "n": 1332,
+        "outside_mode": 1104,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_minute_vol_late": {
+        "n": 1864,
+        "outside_mode": 1835,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_gcs_eye_late": {
+        "n": 3800,
+        "outside_mode": 1923,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_gcs_eye_delta": {
+        "n": 3752,
+        "outside_mode": 1504,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_gcs_eye_min": {
+        "n": 3904,
+        "outside_mode": 2682,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_gcs_motor_late": {
+        "n": 3793,
+        "outside_mode": 1346,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_gcs_motor_delta": {
+        "n": 3743,
+        "outside_mode": 1043,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_gcs_motor_min": {
+        "n": 3903,
+        "outside_mode": 1963,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "mv_gcs_verbal_late": {
+        "n": 2380,
+        "outside_mode": 741,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_gcs_verbal_delta": {
+        "n": 2081,
+        "outside_mode": 410,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_gcs_verbal_min": {
+        "n": 2714,
+        "outside_mode": 1177,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_urine_ml_late": {
+        "n": 3119,
+        "outside_mode": 3094,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_urine_ml_total": {
+        "n": 2905,
+        "outside_mode": 2893,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_urine_ml_delta": {
+        "n": 2905,
+        "outside_mode": 2882,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_lactate_last": {
+        "n": 2481,
+        "outside_mode": 2307,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_lactate_delta": {
+        "n": 1108,
+        "outside_mode": 1036,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_lactate_max": {
+        "n": 2481,
+        "outside_mode": 2340,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_arterial_ph_last": {
+        "n": 2367,
+        "outside_mode": 2212,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_arterial_ph_delta": {
+        "n": 1408,
+        "outside_mode": 1296,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_arterial_ph_min": {
+        "n": 2367,
+        "outside_mode": 2225,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_pao2_last": {
+        "n": 2358,
+        "outside_mode": 2321,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_pao2_delta": {
+        "n": 1397,
+        "outside_mode": 1376,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_paco2_last": {
+        "n": 2358,
+        "outside_mode": 2221,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_paco2_delta": {
+        "n": 1396,
+        "outside_mode": 1288,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_paco2_max": {
+        "n": 2358,
+        "outside_mode": 2237,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_bun_last": {
+        "n": 3831,
+        "outside_mode": 3688,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_bun_delta": {
+        "n": 1963,
+        "outside_mode": 1736,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_bun_max": {
+        "n": 3831,
+        "outside_mode": 3691,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_anion_gap_last": {
+        "n": 3825,
+        "outside_mode": 3320,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_anion_gap_delta": {
+        "n": 1937,
+        "outside_mode": 1649,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_anion_gap_max": {
+        "n": 3825,
+        "outside_mode": 3370,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_inr_last": {
+        "n": 3015,
+        "outside_mode": 2527,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_inr_delta": {
+        "n": 903,
+        "outside_mode": 641,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_inr_max": {
+        "n": 3015,
+        "outside_mode": 2558,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_platelets_last": {
+        "n": 3803,
+        "outside_mode": 3780,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_platelets_delta": {
+        "n": 1452,
+        "outside_mode": 1419,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_platelets_min": {
+        "n": 3803,
+        "outside_mode": 3781,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_creatinine_last": {
+        "n": 3831,
+        "outside_mode": 3482,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_creatinine_delta": {
+        "n": 1973,
+        "outside_mode": 1489,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_creatinine_max": {
+        "n": 3831,
+        "outside_mode": 3501,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_bilirubin_last": {
+        "n": 2043,
+        "outside_mode": 1862,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_bilirubin_delta": {
+        "n": 412,
+        "outside_mode": 368,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_bilirubin_max": {
+        "n": 2043,
+        "outside_mode": 1870,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_albumin_last": {
+        "n": 1323,
+        "outside_mode": 1220,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_wbc_last": {
+        "n": 3801,
+        "outside_mode": 3761,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_wbc_delta": {
+        "n": 1426,
+        "outside_mode": 1394,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_ast_last": {
+        "n": 2025,
+        "outside_mode": 1981,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_ast_delta": {
+        "n": 397,
+        "outside_mode": 385,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_ast_max": {
+        "n": 2025,
+        "outside_mode": 1985,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_hco3_last": {
+        "n": 3830,
+        "outside_mode": 3478,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_hco3_delta": {
+        "n": 1944,
+        "outside_mode": 1615,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_hco3_min": {
+        "n": 3830,
+        "outside_mode": 3515,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_hemoglobin_last": {
+        "n": 3802,
+        "outside_mode": 3690,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_hemoglobin_delta": {
+        "n": 1466,
+        "outside_mode": 1394,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_hemoglobin_min": {
+        "n": 3802,
+        "outside_mode": 3704,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_base_excess_last": {
+        "n": 2356,
+        "outside_mode": 1896,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_base_excess_delta": {
+        "n": 1394,
+        "outside_mode": 1130,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_base_excess_min": {
+        "n": 2356,
+        "outside_mode": 1942,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_sodium_last": {
+        "n": 3841,
+        "outside_mode": 3460,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_potassium_last": {
+        "n": 3843,
+        "outside_mode": 3512,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_glucose_last": {
+        "n": 3820,
+        "outside_mode": 3763,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_ptt_last": {
+        "n": 2983,
+        "outside_mode": 2942,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_alt_last": {
+        "n": 2024,
+        "outside_mode": 1969,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_sf_late": {
+        "n": 1539,
+        "outside_mode": 1393,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_sf_delta": {
+        "n": 1155,
+        "outside_mode": 1039,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_sf_min": {
+        "n": 1980,
+        "outside_mode": 1868,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_pf_late": {
+        "n": 629,
+        "outside_mode": 623,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_pf_delta": {
+        "n": 289,
+        "outside_mode": 284,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "mv_pf_min": {
+        "n": 1215,
+        "outside_mode": 1202,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "pressor_first_h": {
+        "n": 1392,
+        "outside_mode": 1353,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "pressor_agents_n": {
+        "n": 1392,
+        "outside_mode": 476,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "pressor_chart_hours_n": {
+        "n": 1392,
+        "outside_mode": 1272,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "pressor_ne_log10_median": {
+        "n": 922,
+        "outside_mode": 877,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "pressor_baseline_map": {
+        "n": 851,
+        "outside_mode": 825,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "pressor_delta_map": {
+        "n": 828,
+        "outside_mode": 797,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "pressor_baseline_hr": {
+        "n": 853,
+        "outside_mode": 835,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "pressor_delta_hr": {
+        "n": 833,
+        "outside_mode": 802,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "bolus_first_h": {
+        "n": 1902,
+        "outside_mode": 1855,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "bolus_starts_n": {
+        "n": 1902,
+        "outside_mode": 1280,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "bolus_baseline_map": {
+        "n": 1454,
+        "outside_mode": 1413,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "bolus_delta_map": {
+        "n": 1399,
+        "outside_mode": 1362,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "bolus_baseline_hr": {
+        "n": 1458,
+        "outside_mode": 1433,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "bolus_delta_hr": {
+        "n": 1405,
+        "outside_mode": 1348,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "abx_first_h": {
+        "n": 3907,
+        "outside_mode": 2222,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "abx_items_n": {
+        "n": 3907,
+        "outside_mode": 2521,
+        "retained": true,
+        "missing_indicator": false
+      },
+      "abx_delta_pre_map": {
+        "n": 1504,
+        "outside_mode": 1467,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "abx_delta_early_map": {
+        "n": 3657,
+        "outside_mode": 3560,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "abx_delta_pre_hr": {
+        "n": 1526,
+        "outside_mode": 1479,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "abx_delta_early_hr": {
+        "n": 3670,
+        "outside_mode": 3539,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "abx_delta_pre_rr": {
+        "n": 1555,
+        "outside_mode": 1410,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "abx_delta_early_rr": {
+        "n": 3667,
+        "outside_mode": 3270,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "abx_delta_pre_temp_c": {
+        "n": 670,
+        "outside_mode": 637,
+        "retained": true,
+        "missing_indicator": true
+      },
+      "abx_delta_early_temp_c": {
+        "n": 1806,
+        "outside_mode": 1740,
+        "retained": true,
+        "missing_indicator": true
+      }
+    }
+  },
+  "outer_folds": {
+    "2407": [
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ],
+        "features": {
+          "age": {
+            "n": 3127,
+            "outside_mode": 2967,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "map_median_6h": {
+            "n": 3097,
+            "outside_mode": 3012,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "hr_median_6h": {
+            "n": 3110,
+            "outside_mode": 3050,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "rr_median_6h": {
+            "n": 3102,
+            "outside_mode": 2898,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "spo2_median_6h": {
+            "n": 3076,
+            "outside_mode": 2548,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "temp_c_median_6h": {
+            "n": 1472,
+            "outside_mode": 1444,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "map_min_24h": {
+            "n": 3127,
+            "outside_mode": 2999,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "spo2_min_24h": {
+            "n": 3125,
+            "outside_mode": 2740,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "hr_max_24h": {
+            "n": 3127,
+            "outside_mode": 3056,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "rr_max_24h": {
+            "n": 3126,
+            "outside_mode": 2915,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "temp_c_max_24h": {
+            "n": 3066,
+            "outside_mode": 2983,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_map_late": {
+            "n": 3124,
+            "outside_mode": 3036,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_delta": {
+            "n": 3121,
+            "outside_mode": 3024,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_min": {
+            "n": 3127,
+            "outside_mode": 3001,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_late": {
+            "n": 3125,
+            "outside_mode": 3066,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_delta": {
+            "n": 3122,
+            "outside_mode": 3044,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_min": {
+            "n": 3127,
+            "outside_mode": 3017,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_late": {
+            "n": 3125,
+            "outside_mode": 3022,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_delta": {
+            "n": 3122,
+            "outside_mode": 3015,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_min": {
+            "n": 3127,
+            "outside_mode": 2993,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_late": {
+            "n": 3126,
+            "outside_mode": 3067,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_delta": {
+            "n": 3125,
+            "outside_mode": 3005,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_max": {
+            "n": 3127,
+            "outside_mode": 3056,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_late": {
+            "n": 3120,
+            "outside_mode": 2907,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_delta": {
+            "n": 3119,
+            "outside_mode": 2763,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_max": {
+            "n": 3126,
+            "outside_mode": 2911,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_late": {
+            "n": 3110,
+            "outside_mode": 2574,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_delta": {
+            "n": 3107,
+            "outside_mode": 2362,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_spo2_min": {
+            "n": 3125,
+            "outside_mode": 2742,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_temp_c_late": {
+            "n": 2985,
+            "outside_mode": 2910,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_delta": {
+            "n": 2946,
+            "outside_mode": 2880,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_min": {
+            "n": 3066,
+            "outside_mode": 2947,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_max": {
+            "n": 3066,
+            "outside_mode": 2979,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_late": {
+            "n": 1800,
+            "outside_mode": 1202,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_delta": {
+            "n": 1651,
+            "outside_mode": 814,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_max": {
+            "n": 2033,
+            "outside_mode": 1470,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_late": {
+            "n": 1481,
+            "outside_mode": 617,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_delta": {
+            "n": 1359,
+            "outside_mode": 393,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_max": {
+            "n": 1684,
+            "outside_mode": 726,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_late": {
+            "n": 1426,
+            "outside_mode": 1291,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_delta": {
+            "n": 1282,
+            "outside_mode": 1100,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_max": {
+            "n": 1647,
+            "outside_mode": 1541,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_plateau_late": {
+            "n": 850,
+            "outside_mode": 783,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_tidal_set_late": {
+            "n": 1043,
+            "outside_mode": 723,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_rr_set_late": {
+            "n": 1053,
+            "outside_mode": 864,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_minute_vol_late": {
+            "n": 1467,
+            "outside_mode": 1442,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_late": {
+            "n": 3036,
+            "outside_mode": 1544,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_delta": {
+            "n": 2996,
+            "outside_mode": 1185,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_min": {
+            "n": 3122,
+            "outside_mode": 2135,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_motor_late": {
+            "n": 3031,
+            "outside_mode": 1062,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_delta": {
+            "n": 2989,
+            "outside_mode": 819,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_min": {
+            "n": 3122,
+            "outside_mode": 1555,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_verbal_late": {
+            "n": 1925,
+            "outside_mode": 610,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_delta": {
+            "n": 1689,
+            "outside_mode": 332,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_min": {
+            "n": 2188,
+            "outside_mode": 948,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_late": {
+            "n": 2504,
+            "outside_mode": 2481,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_total": {
+            "n": 2335,
+            "outside_mode": 2324,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_delta": {
+            "n": 2335,
+            "outside_mode": 2318,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_last": {
+            "n": 1985,
+            "outside_mode": 1840,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_delta": {
+            "n": 891,
+            "outside_mode": 833,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_max": {
+            "n": 1985,
+            "outside_mode": 1866,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_last": {
+            "n": 1879,
+            "outside_mode": 1753,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_delta": {
+            "n": 1112,
+            "outside_mode": 1019,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_min": {
+            "n": 1879,
+            "outside_mode": 1764,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_last": {
+            "n": 1872,
+            "outside_mode": 1841,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_delta": {
+            "n": 1102,
+            "outside_mode": 1083,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_last": {
+            "n": 1872,
+            "outside_mode": 1761,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_delta": {
+            "n": 1101,
+            "outside_mode": 1013,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_max": {
+            "n": 1872,
+            "outside_mode": 1770,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_last": {
+            "n": 3068,
+            "outside_mode": 2948,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_delta": {
+            "n": 1590,
+            "outside_mode": 1406,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_max": {
+            "n": 3068,
+            "outside_mode": 2952,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_last": {
+            "n": 3064,
+            "outside_mode": 2659,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_delta": {
+            "n": 1573,
+            "outside_mode": 1331,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_max": {
+            "n": 3064,
+            "outside_mode": 2692,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_last": {
+            "n": 2410,
+            "outside_mode": 2012,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_delta": {
+            "n": 722,
+            "outside_mode": 509,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_max": {
+            "n": 2410,
+            "outside_mode": 2038,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_last": {
+            "n": 3046,
+            "outside_mode": 3026,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_delta": {
+            "n": 1166,
+            "outside_mode": 1136,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_min": {
+            "n": 3046,
+            "outside_mode": 3028,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_last": {
+            "n": 3068,
+            "outside_mode": 2793,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_delta": {
+            "n": 1601,
+            "outside_mode": 1220,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_max": {
+            "n": 3068,
+            "outside_mode": 2800,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_last": {
+            "n": 1641,
+            "outside_mode": 1489,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_delta": {
+            "n": 323,
+            "outside_mode": 294,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_max": {
+            "n": 1641,
+            "outside_mode": 1492,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_albumin_last": {
+            "n": 1068,
+            "outside_mode": 980,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_last": {
+            "n": 3045,
+            "outside_mode": 3011,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_delta": {
+            "n": 1143,
+            "outside_mode": 1114,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_last": {
+            "n": 1626,
+            "outside_mode": 1587,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_delta": {
+            "n": 313,
+            "outside_mode": 302,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_max": {
+            "n": 1626,
+            "outside_mode": 1592,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_last": {
+            "n": 3067,
+            "outside_mode": 2790,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_delta": {
+            "n": 1580,
+            "outside_mode": 1306,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_min": {
+            "n": 3067,
+            "outside_mode": 2812,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_last": {
+            "n": 3045,
+            "outside_mode": 2964,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_delta": {
+            "n": 1178,
+            "outside_mode": 1126,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_min": {
+            "n": 3045,
+            "outside_mode": 2969,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_last": {
+            "n": 1870,
+            "outside_mode": 1501,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_delta": {
+            "n": 1100,
+            "outside_mode": 895,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_min": {
+            "n": 1870,
+            "outside_mode": 1545,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sodium_last": {
+            "n": 3074,
+            "outside_mode": 2762,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_potassium_last": {
+            "n": 3076,
+            "outside_mode": 2815,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_glucose_last": {
+            "n": 3058,
+            "outside_mode": 3007,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ptt_last": {
+            "n": 2379,
+            "outside_mode": 2343,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_alt_last": {
+            "n": 1625,
+            "outside_mode": 1579,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_late": {
+            "n": 1237,
+            "outside_mode": 1119,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_delta": {
+            "n": 918,
+            "outside_mode": 826,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_min": {
+            "n": 1583,
+            "outside_mode": 1491,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_late": {
+            "n": 498,
+            "outside_mode": 492,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_delta": {
+            "n": 223,
+            "outside_mode": 220,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_min": {
+            "n": 963,
+            "outside_mode": 953,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_first_h": {
+            "n": 1095,
+            "outside_mode": 1064,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_agents_n": {
+            "n": 1095,
+            "outside_mode": 359,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_chart_hours_n": {
+            "n": 1095,
+            "outside_mode": 998,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_ne_log10_median": {
+            "n": 722,
+            "outside_mode": 688,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_map": {
+            "n": 674,
+            "outside_mode": 651,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_map": {
+            "n": 654,
+            "outside_mode": 633,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_hr": {
+            "n": 679,
+            "outside_mode": 665,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_hr": {
+            "n": 661,
+            "outside_mode": 634,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_first_h": {
+            "n": 1509,
+            "outside_mode": 1469,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_starts_n": {
+            "n": 1509,
+            "outside_mode": 1010,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_map": {
+            "n": 1162,
+            "outside_mode": 1132,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_map": {
+            "n": 1116,
+            "outside_mode": 1086,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_hr": {
+            "n": 1169,
+            "outside_mode": 1149,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_hr": {
+            "n": 1125,
+            "outside_mode": 1079,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_first_h": {
+            "n": 3125,
+            "outside_mode": 1789,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_items_n": {
+            "n": 3125,
+            "outside_mode": 2004,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_delta_pre_map": {
+            "n": 1227,
+            "outside_mode": 1198,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_map": {
+            "n": 2915,
+            "outside_mode": 2829,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_hr": {
+            "n": 1237,
+            "outside_mode": 1197,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_hr": {
+            "n": 2925,
+            "outside_mode": 2825,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_rr": {
+            "n": 1256,
+            "outside_mode": 1146,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_rr": {
+            "n": 2925,
+            "outside_mode": 2612,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_temp_c": {
+            "n": 537,
+            "outside_mode": 515,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_temp_c": {
+            "n": 1435,
+            "outside_mode": 1383,
+            "retained": true,
+            "missing_indicator": true
+          }
+        }
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 109,
+        "excluded": [],
+        "dimensions": [
+          137,
+          246,
+          246
+        ],
+        "features": {
+          "age": {
+            "n": 3127,
+            "outside_mode": 2973,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "map_median_6h": {
+            "n": 3101,
+            "outside_mode": 3018,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "hr_median_6h": {
+            "n": 3113,
+            "outside_mode": 3056,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "rr_median_6h": {
+            "n": 3106,
+            "outside_mode": 2902,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "spo2_median_6h": {
+            "n": 3082,
+            "outside_mode": 2566,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "temp_c_median_6h": {
+            "n": 1489,
+            "outside_mode": 1461,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "map_min_24h": {
+            "n": 3127,
+            "outside_mode": 2995,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "spo2_min_24h": {
+            "n": 3127,
+            "outside_mode": 2742,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "hr_max_24h": {
+            "n": 3127,
+            "outside_mode": 3050,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "rr_max_24h": {
+            "n": 3126,
+            "outside_mode": 2912,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "temp_c_max_24h": {
+            "n": 3059,
+            "outside_mode": 2976,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_map_late": {
+            "n": 3125,
+            "outside_mode": 3039,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_delta": {
+            "n": 3123,
+            "outside_mode": 3020,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_min": {
+            "n": 3127,
+            "outside_mode": 2997,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_late": {
+            "n": 3126,
+            "outside_mode": 3069,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_delta": {
+            "n": 3124,
+            "outside_mode": 3054,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_min": {
+            "n": 3127,
+            "outside_mode": 3018,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_late": {
+            "n": 3126,
+            "outside_mode": 3021,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_delta": {
+            "n": 3124,
+            "outside_mode": 3022,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_min": {
+            "n": 3127,
+            "outside_mode": 2996,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_late": {
+            "n": 3127,
+            "outside_mode": 3069,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_delta": {
+            "n": 3126,
+            "outside_mode": 3002,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_max": {
+            "n": 3127,
+            "outside_mode": 3049,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_late": {
+            "n": 3121,
+            "outside_mode": 2908,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_delta": {
+            "n": 3120,
+            "outside_mode": 2739,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_max": {
+            "n": 3126,
+            "outside_mode": 2911,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_late": {
+            "n": 3115,
+            "outside_mode": 2588,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_delta": {
+            "n": 3110,
+            "outside_mode": 2358,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_min": {
+            "n": 3127,
+            "outside_mode": 2743,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_temp_c_late": {
+            "n": 2986,
+            "outside_mode": 2905,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_delta": {
+            "n": 2947,
+            "outside_mode": 2878,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_min": {
+            "n": 3059,
+            "outside_mode": 2936,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_max": {
+            "n": 3059,
+            "outside_mode": 2977,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_late": {
+            "n": 1803,
+            "outside_mode": 1181,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_delta": {
+            "n": 1663,
+            "outside_mode": 805,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_max": {
+            "n": 2036,
+            "outside_mode": 1470,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_late": {
+            "n": 1495,
+            "outside_mode": 622,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_delta": {
+            "n": 1376,
+            "outside_mode": 390,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_max": {
+            "n": 1692,
+            "outside_mode": 745,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_late": {
+            "n": 1450,
+            "outside_mode": 1305,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_delta": {
+            "n": 1304,
+            "outside_mode": 1119,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_max": {
+            "n": 1658,
+            "outside_mode": 1557,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_plateau_late": {
+            "n": 835,
+            "outside_mode": 770,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_tidal_set_late": {
+            "n": 1039,
+            "outside_mode": 733,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_rr_set_late": {
+            "n": 1050,
+            "outside_mode": 877,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_minute_vol_late": {
+            "n": 1485,
+            "outside_mode": 1463,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_late": {
+            "n": 3042,
+            "outside_mode": 1539,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_delta": {
+            "n": 3003,
+            "outside_mode": 1205,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_min": {
+            "n": 3122,
+            "outside_mode": 2146,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_motor_late": {
+            "n": 3032,
+            "outside_mode": 1079,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_delta": {
+            "n": 2991,
+            "outside_mode": 818,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_min": {
+            "n": 3121,
+            "outside_mode": 1551,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_verbal_late": {
+            "n": 1905,
+            "outside_mode": 592,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_delta": {
+            "n": 1670,
+            "outside_mode": 333,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_min": {
+            "n": 2164,
+            "outside_mode": 944,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_late": {
+            "n": 2494,
+            "outside_mode": 2474,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_total": {
+            "n": 2322,
+            "outside_mode": 2313,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_delta": {
+            "n": 2322,
+            "outside_mode": 2301,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_last": {
+            "n": 1984,
+            "outside_mode": 1837,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_delta": {
+            "n": 868,
+            "outside_mode": 814,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_max": {
+            "n": 1984,
+            "outside_mode": 1874,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_last": {
+            "n": 1891,
+            "outside_mode": 1766,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_delta": {
+            "n": 1115,
+            "outside_mode": 1028,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_min": {
+            "n": 1891,
+            "outside_mode": 1780,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_last": {
+            "n": 1884,
+            "outside_mode": 1855,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_delta": {
+            "n": 1110,
+            "outside_mode": 1090,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_last": {
+            "n": 1884,
+            "outside_mode": 1772,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_delta": {
+            "n": 1109,
+            "outside_mode": 1017,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_max": {
+            "n": 1884,
+            "outside_mode": 1785,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_last": {
+            "n": 3060,
+            "outside_mode": 2946,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_delta": {
+            "n": 1537,
+            "outside_mode": 1351,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_max": {
+            "n": 3060,
+            "outside_mode": 2948,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_last": {
+            "n": 3056,
+            "outside_mode": 2652,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_delta": {
+            "n": 1516,
+            "outside_mode": 1295,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_max": {
+            "n": 3056,
+            "outside_mode": 2688,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_last": {
+            "n": 2409,
+            "outside_mode": 2014,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_delta": {
+            "n": 725,
+            "outside_mode": 525,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_max": {
+            "n": 2409,
+            "outside_mode": 2042,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_last": {
+            "n": 3041,
+            "outside_mode": 3021,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_delta": {
+            "n": 1150,
+            "outside_mode": 1122,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_min": {
+            "n": 3041,
+            "outside_mode": 3022,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_last": {
+            "n": 3060,
+            "outside_mode": 2775,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_delta": {
+            "n": 1542,
+            "outside_mode": 1155,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_max": {
+            "n": 3060,
+            "outside_mode": 2791,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_last": {
+            "n": 1622,
+            "outside_mode": 1481,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_delta": {
+            "n": 327,
+            "outside_mode": 292,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_max": {
+            "n": 1622,
+            "outside_mode": 1485,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_albumin_last": {
+            "n": 1050,
+            "outside_mode": 970,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_last": {
+            "n": 3038,
+            "outside_mode": 3000,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_delta": {
+            "n": 1130,
+            "outside_mode": 1103,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_last": {
+            "n": 1605,
+            "outside_mode": 1572,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_delta": {
+            "n": 311,
+            "outside_mode": 301,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_max": {
+            "n": 1605,
+            "outside_mode": 1573,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_last": {
+            "n": 3060,
+            "outside_mode": 2772,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_delta": {
+            "n": 1522,
+            "outside_mode": 1265,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_min": {
+            "n": 3060,
+            "outside_mode": 2807,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_last": {
+            "n": 3038,
+            "outside_mode": 2945,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_delta": {
+            "n": 1159,
+            "outside_mode": 1104,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_min": {
+            "n": 3038,
+            "outside_mode": 2957,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_last": {
+            "n": 1882,
+            "outside_mode": 1517,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_delta": {
+            "n": 1107,
+            "outside_mode": 891,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_min": {
+            "n": 1882,
+            "outside_mode": 1550,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sodium_last": {
+            "n": 3069,
+            "outside_mode": 2757,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_potassium_last": {
+            "n": 3071,
+            "outside_mode": 2805,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_glucose_last": {
+            "n": 3050,
+            "outside_mode": 3005,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ptt_last": {
+            "n": 2387,
+            "outside_mode": 2358,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_alt_last": {
+            "n": 1605,
+            "outside_mode": 1563,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_late": {
+            "n": 1231,
+            "outside_mode": 1113,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_delta": {
+            "n": 926,
+            "outside_mode": 839,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_min": {
+            "n": 1583,
+            "outside_mode": 1494,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_late": {
+            "n": 491,
+            "outside_mode": 486,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_delta": {
+            "n": 227,
+            "outside_mode": 222,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_min": {
+            "n": 959,
+            "outside_mode": 949,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_first_h": {
+            "n": 1103,
+            "outside_mode": 1073,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_agents_n": {
+            "n": 1103,
+            "outside_mode": 373,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_chart_hours_n": {
+            "n": 1103,
+            "outside_mode": 1011,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_ne_log10_median": {
+            "n": 740,
+            "outside_mode": 702,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_map": {
+            "n": 674,
+            "outside_mode": 652,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_map": {
+            "n": 659,
+            "outside_mode": 632,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_hr": {
+            "n": 671,
+            "outside_mode": 655,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_hr": {
+            "n": 659,
+            "outside_mode": 634,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_first_h": {
+            "n": 1517,
+            "outside_mode": 1485,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_starts_n": {
+            "n": 1517,
+            "outside_mode": 1015,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_map": {
+            "n": 1155,
+            "outside_mode": 1121,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_map": {
+            "n": 1113,
+            "outside_mode": 1082,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_hr": {
+            "n": 1158,
+            "outside_mode": 1136,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_hr": {
+            "n": 1117,
+            "outside_mode": 1071,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_first_h": {
+            "n": 3125,
+            "outside_mode": 1794,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_items_n": {
+            "n": 3125,
+            "outside_mode": 2032,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_delta_pre_map": {
+            "n": 1213,
+            "outside_mode": 1183,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_map": {
+            "n": 2930,
+            "outside_mode": 2849,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_hr": {
+            "n": 1237,
+            "outside_mode": 1199,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_hr": {
+            "n": 2940,
+            "outside_mode": 2829,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_rr": {
+            "n": 1260,
+            "outside_mode": 1153,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_rr": {
+            "n": 2937,
+            "outside_mode": 2628,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_temp_c": {
+            "n": 544,
+            "outside_mode": 516,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_temp_c": {
+            "n": 1463,
+            "outside_mode": 1413,
+            "retained": true,
+            "missing_indicator": true
+          }
+        }
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ],
+        "features": {
+          "age": {
+            "n": 3127,
+            "outside_mode": 2987,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "map_median_6h": {
+            "n": 3100,
+            "outside_mode": 3006,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "hr_median_6h": {
+            "n": 3111,
+            "outside_mode": 3057,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "rr_median_6h": {
+            "n": 3102,
+            "outside_mode": 2888,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "spo2_median_6h": {
+            "n": 3075,
+            "outside_mode": 2567,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "temp_c_median_6h": {
+            "n": 1499,
+            "outside_mode": 1475,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "map_min_24h": {
+            "n": 3127,
+            "outside_mode": 2994,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "spo2_min_24h": {
+            "n": 3125,
+            "outside_mode": 2736,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "hr_max_24h": {
+            "n": 3127,
+            "outside_mode": 3056,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "rr_max_24h": {
+            "n": 3126,
+            "outside_mode": 2911,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "temp_c_max_24h": {
+            "n": 3059,
+            "outside_mode": 2974,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_map_late": {
+            "n": 3125,
+            "outside_mode": 3038,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_delta": {
+            "n": 3123,
+            "outside_mode": 3021,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_min": {
+            "n": 3127,
+            "outside_mode": 2994,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_late": {
+            "n": 3126,
+            "outside_mode": 3071,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_delta": {
+            "n": 3124,
+            "outside_mode": 3054,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_min": {
+            "n": 3127,
+            "outside_mode": 3012,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_late": {
+            "n": 3126,
+            "outside_mode": 3011,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_delta": {
+            "n": 3124,
+            "outside_mode": 3018,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_min": {
+            "n": 3127,
+            "outside_mode": 2995,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_late": {
+            "n": 3126,
+            "outside_mode": 3068,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_delta": {
+            "n": 3125,
+            "outside_mode": 3019,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_max": {
+            "n": 3127,
+            "outside_mode": 3055,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_late": {
+            "n": 3120,
+            "outside_mode": 2905,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_delta": {
+            "n": 3119,
+            "outside_mode": 2733,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_max": {
+            "n": 3126,
+            "outside_mode": 2909,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_late": {
+            "n": 3111,
+            "outside_mode": 2574,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_delta": {
+            "n": 3105,
+            "outside_mode": 2338,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_spo2_min": {
+            "n": 3125,
+            "outside_mode": 2736,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_temp_c_late": {
+            "n": 2980,
+            "outside_mode": 2910,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_delta": {
+            "n": 2940,
+            "outside_mode": 2875,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_min": {
+            "n": 3059,
+            "outside_mode": 2936,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_max": {
+            "n": 3059,
+            "outside_mode": 2975,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_late": {
+            "n": 1832,
+            "outside_mode": 1185,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_delta": {
+            "n": 1706,
+            "outside_mode": 840,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_max": {
+            "n": 2064,
+            "outside_mode": 1497,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_late": {
+            "n": 1538,
+            "outside_mode": 641,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_delta": {
+            "n": 1420,
+            "outside_mode": 403,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_max": {
+            "n": 1753,
+            "outside_mode": 767,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_late": {
+            "n": 1483,
+            "outside_mode": 1336,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_delta": {
+            "n": 1343,
+            "outside_mode": 1152,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_max": {
+            "n": 1716,
+            "outside_mode": 1614,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_plateau_late": {
+            "n": 885,
+            "outside_mode": 815,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_tidal_set_late": {
+            "n": 1084,
+            "outside_mode": 765,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_rr_set_late": {
+            "n": 1094,
+            "outside_mode": 910,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_minute_vol_late": {
+            "n": 1528,
+            "outside_mode": 1502,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_late": {
+            "n": 3038,
+            "outside_mode": 1563,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_delta": {
+            "n": 2998,
+            "outside_mode": 1220,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_min": {
+            "n": 3125,
+            "outside_mode": 2157,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_motor_late": {
+            "n": 3032,
+            "outside_mode": 1109,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_delta": {
+            "n": 2991,
+            "outside_mode": 855,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_min": {
+            "n": 3124,
+            "outside_mode": 1609,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_verbal_late": {
+            "n": 1873,
+            "outside_mode": 575,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_delta": {
+            "n": 1633,
+            "outside_mode": 309,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_min": {
+            "n": 2141,
+            "outside_mode": 925,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_late": {
+            "n": 2508,
+            "outside_mode": 2489,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_total": {
+            "n": 2334,
+            "outside_mode": 2323,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_delta": {
+            "n": 2334,
+            "outside_mode": 2314,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_last": {
+            "n": 1974,
+            "outside_mode": 1840,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_delta": {
+            "n": 899,
+            "outside_mode": 844,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_max": {
+            "n": 1974,
+            "outside_mode": 1870,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_last": {
+            "n": 1927,
+            "outside_mode": 1794,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_delta": {
+            "n": 1145,
+            "outside_mode": 1049,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_min": {
+            "n": 1927,
+            "outside_mode": 1805,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_last": {
+            "n": 1918,
+            "outside_mode": 1882,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_delta": {
+            "n": 1136,
+            "outside_mode": 1118,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_last": {
+            "n": 1918,
+            "outside_mode": 1807,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_delta": {
+            "n": 1136,
+            "outside_mode": 1050,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_max": {
+            "n": 1918,
+            "outside_mode": 1820,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_last": {
+            "n": 3065,
+            "outside_mode": 2952,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_delta": {
+            "n": 1579,
+            "outside_mode": 1408,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_max": {
+            "n": 3065,
+            "outside_mode": 2955,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_last": {
+            "n": 3059,
+            "outside_mode": 2647,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_delta": {
+            "n": 1557,
+            "outside_mode": 1321,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_max": {
+            "n": 3059,
+            "outside_mode": 2701,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_last": {
+            "n": 2413,
+            "outside_mode": 2025,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_delta": {
+            "n": 737,
+            "outside_mode": 522,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_max": {
+            "n": 2413,
+            "outside_mode": 2054,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_last": {
+            "n": 3044,
+            "outside_mode": 3025,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_delta": {
+            "n": 1177,
+            "outside_mode": 1147,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_min": {
+            "n": 3044,
+            "outside_mode": 3024,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_last": {
+            "n": 3065,
+            "outside_mode": 2779,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_delta": {
+            "n": 1585,
+            "outside_mode": 1189,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_max": {
+            "n": 3065,
+            "outside_mode": 2797,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_last": {
+            "n": 1646,
+            "outside_mode": 1497,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_delta": {
+            "n": 340,
+            "outside_mode": 301,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_max": {
+            "n": 1646,
+            "outside_mode": 1503,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_albumin_last": {
+            "n": 1070,
+            "outside_mode": 987,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_last": {
+            "n": 3045,
+            "outside_mode": 3013,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_delta": {
+            "n": 1159,
+            "outside_mode": 1134,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_last": {
+            "n": 1631,
+            "outside_mode": 1594,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_delta": {
+            "n": 328,
+            "outside_mode": 318,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_max": {
+            "n": 1631,
+            "outside_mode": 1597,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_last": {
+            "n": 3064,
+            "outside_mode": 2767,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_delta": {
+            "n": 1563,
+            "outside_mode": 1299,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_min": {
+            "n": 3064,
+            "outside_mode": 2803,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_last": {
+            "n": 3046,
+            "outside_mode": 2955,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_delta": {
+            "n": 1185,
+            "outside_mode": 1119,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_min": {
+            "n": 3046,
+            "outside_mode": 2961,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_last": {
+            "n": 1916,
+            "outside_mode": 1536,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_delta": {
+            "n": 1133,
+            "outside_mode": 927,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_min": {
+            "n": 1916,
+            "outside_mode": 1574,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sodium_last": {
+            "n": 3074,
+            "outside_mode": 2768,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_potassium_last": {
+            "n": 3075,
+            "outside_mode": 2818,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_glucose_last": {
+            "n": 3057,
+            "outside_mode": 3006,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ptt_last": {
+            "n": 2385,
+            "outside_mode": 2351,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_alt_last": {
+            "n": 1630,
+            "outside_mode": 1583,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_late": {
+            "n": 1241,
+            "outside_mode": 1126,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_delta": {
+            "n": 939,
+            "outside_mode": 841,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_min": {
+            "n": 1596,
+            "outside_mode": 1502,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_late": {
+            "n": 515,
+            "outside_mode": 509,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_delta": {
+            "n": 239,
+            "outside_mode": 234,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_min": {
+            "n": 986,
+            "outside_mode": 976,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_first_h": {
+            "n": 1118,
+            "outside_mode": 1086,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_agents_n": {
+            "n": 1118,
+            "outside_mode": 398,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_chart_hours_n": {
+            "n": 1118,
+            "outside_mode": 1023,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_ne_log10_median": {
+            "n": 733,
+            "outside_mode": 697,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_map": {
+            "n": 683,
+            "outside_mode": 659,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_map": {
+            "n": 663,
+            "outside_mode": 637,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_hr": {
+            "n": 686,
+            "outside_mode": 672,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_hr": {
+            "n": 668,
+            "outside_mode": 642,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_first_h": {
+            "n": 1528,
+            "outside_mode": 1489,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_starts_n": {
+            "n": 1528,
+            "outside_mode": 1030,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_map": {
+            "n": 1156,
+            "outside_mode": 1121,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_map": {
+            "n": 1112,
+            "outside_mode": 1082,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_hr": {
+            "n": 1154,
+            "outside_mode": 1132,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_hr": {
+            "n": 1112,
+            "outside_mode": 1070,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_first_h": {
+            "n": 3126,
+            "outside_mode": 1756,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_items_n": {
+            "n": 3126,
+            "outside_mode": 2025,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_delta_pre_map": {
+            "n": 1183,
+            "outside_mode": 1153,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_map": {
+            "n": 2932,
+            "outside_mode": 2856,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_hr": {
+            "n": 1201,
+            "outside_mode": 1163,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_hr": {
+            "n": 2943,
+            "outside_mode": 2843,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_rr": {
+            "n": 1220,
+            "outside_mode": 1102,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_rr": {
+            "n": 2939,
+            "outside_mode": 2616,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_temp_c": {
+            "n": 524,
+            "outside_mode": 497,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_temp_c": {
+            "n": 1446,
+            "outside_mode": 1387,
+            "retained": true,
+            "missing_indicator": true
+          }
+        }
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 111,
+        "excluded": [],
+        "dimensions": [
+          137,
+          248,
+          248
+        ],
+        "features": {
+          "age": {
+            "n": 3127,
+            "outside_mode": 2975,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "map_median_6h": {
+            "n": 3096,
+            "outside_mode": 3010,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "hr_median_6h": {
+            "n": 3107,
+            "outside_mode": 3046,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "rr_median_6h": {
+            "n": 3099,
+            "outside_mode": 2905,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "spo2_median_6h": {
+            "n": 3062,
+            "outside_mode": 2537,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "temp_c_median_6h": {
+            "n": 1502,
+            "outside_mode": 1476,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "map_min_24h": {
+            "n": 3127,
+            "outside_mode": 2991,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "spo2_min_24h": {
+            "n": 3125,
+            "outside_mode": 2741,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "hr_max_24h": {
+            "n": 3127,
+            "outside_mode": 3051,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "rr_max_24h": {
+            "n": 3126,
+            "outside_mode": 2912,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "temp_c_max_24h": {
+            "n": 3057,
+            "outside_mode": 2973,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_map_late": {
+            "n": 3124,
+            "outside_mode": 3035,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_delta": {
+            "n": 3121,
+            "outside_mode": 3022,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_min": {
+            "n": 3127,
+            "outside_mode": 2991,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_late": {
+            "n": 3125,
+            "outside_mode": 3061,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_delta": {
+            "n": 3122,
+            "outside_mode": 3058,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_min": {
+            "n": 3127,
+            "outside_mode": 3012,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_late": {
+            "n": 3125,
+            "outside_mode": 3029,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_delta": {
+            "n": 3122,
+            "outside_mode": 3017,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_min": {
+            "n": 3127,
+            "outside_mode": 2990,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_late": {
+            "n": 3126,
+            "outside_mode": 3069,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_delta": {
+            "n": 3125,
+            "outside_mode": 3005,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_max": {
+            "n": 3127,
+            "outside_mode": 3050,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_late": {
+            "n": 3121,
+            "outside_mode": 2911,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_delta": {
+            "n": 3120,
+            "outside_mode": 2753,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_max": {
+            "n": 3126,
+            "outside_mode": 2909,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_late": {
+            "n": 3108,
+            "outside_mode": 2572,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_delta": {
+            "n": 3102,
+            "outside_mode": 2333,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_spo2_min": {
+            "n": 3125,
+            "outside_mode": 2742,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_temp_c_late": {
+            "n": 2983,
+            "outside_mode": 2907,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_delta": {
+            "n": 2940,
+            "outside_mode": 2877,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_min": {
+            "n": 3057,
+            "outside_mode": 2930,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_max": {
+            "n": 3057,
+            "outside_mode": 2973,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_late": {
+            "n": 1795,
+            "outside_mode": 1185,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_delta": {
+            "n": 1653,
+            "outside_mode": 837,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_max": {
+            "n": 2036,
+            "outside_mode": 1469,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_late": {
+            "n": 1483,
+            "outside_mode": 628,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_delta": {
+            "n": 1356,
+            "outside_mode": 384,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_max": {
+            "n": 1682,
+            "outside_mode": 721,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_late": {
+            "n": 1430,
+            "outside_mode": 1297,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_delta": {
+            "n": 1281,
+            "outside_mode": 1098,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_max": {
+            "n": 1653,
+            "outside_mode": 1544,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_plateau_late": {
+            "n": 851,
+            "outside_mode": 784,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_tidal_set_late": {
+            "n": 1049,
+            "outside_mode": 740,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_rr_set_late": {
+            "n": 1060,
+            "outside_mode": 869,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_minute_vol_late": {
+            "n": 1472,
+            "outside_mode": 1446,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_late": {
+            "n": 3038,
+            "outside_mode": 1512,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_delta": {
+            "n": 2998,
+            "outside_mode": 1193,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_min": {
+            "n": 3124,
+            "outside_mode": 2122,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_motor_late": {
+            "n": 3033,
+            "outside_mode": 1063,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_delta": {
+            "n": 2993,
+            "outside_mode": 842,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_min": {
+            "n": 3122,
+            "outside_mode": 1561,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_verbal_late": {
+            "n": 1913,
+            "outside_mode": 599,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_delta": {
+            "n": 1680,
+            "outside_mode": 347,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_min": {
+            "n": 2192,
+            "outside_mode": 965,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_late": {
+            "n": 2480,
+            "outside_mode": 2460,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_total": {
+            "n": 2314,
+            "outside_mode": 2305,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_delta": {
+            "n": 2314,
+            "outside_mode": 2295,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_last": {
+            "n": 1988,
+            "outside_mode": 1843,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_delta": {
+            "n": 880,
+            "outside_mode": 817,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_max": {
+            "n": 1988,
+            "outside_mode": 1868,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_last": {
+            "n": 1873,
+            "outside_mode": 1746,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_delta": {
+            "n": 1097,
+            "outside_mode": 1016,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_min": {
+            "n": 1873,
+            "outside_mode": 1761,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_last": {
+            "n": 1868,
+            "outside_mode": 1837,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_delta": {
+            "n": 1088,
+            "outside_mode": 1069,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_last": {
+            "n": 1868,
+            "outside_mode": 1758,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_delta": {
+            "n": 1087,
+            "outside_mode": 1001,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_max": {
+            "n": 1868,
+            "outside_mode": 1768,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_last": {
+            "n": 3069,
+            "outside_mode": 2956,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_delta": {
+            "n": 1573,
+            "outside_mode": 1388,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_max": {
+            "n": 3069,
+            "outside_mode": 2961,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_last": {
+            "n": 3063,
+            "outside_mode": 2664,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_delta": {
+            "n": 1551,
+            "outside_mode": 1319,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_max": {
+            "n": 3063,
+            "outside_mode": 2696,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_last": {
+            "n": 2418,
+            "outside_mode": 2036,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_delta": {
+            "n": 715,
+            "outside_mode": 506,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_max": {
+            "n": 2418,
+            "outside_mode": 2053,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_last": {
+            "n": 3042,
+            "outside_mode": 3023,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_delta": {
+            "n": 1155,
+            "outside_mode": 1127,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_min": {
+            "n": 3042,
+            "outside_mode": 3022,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_last": {
+            "n": 3069,
+            "outside_mode": 2799,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_delta": {
+            "n": 1582,
+            "outside_mode": 1189,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_max": {
+            "n": 3069,
+            "outside_mode": 2809,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_last": {
+            "n": 1625,
+            "outside_mode": 1481,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_delta": {
+            "n": 330,
+            "outside_mode": 292,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_max": {
+            "n": 1625,
+            "outside_mode": 1489,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_albumin_last": {
+            "n": 1047,
+            "outside_mode": 968,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_last": {
+            "n": 3039,
+            "outside_mode": 3008,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_delta": {
+            "n": 1137,
+            "outside_mode": 1115,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_last": {
+            "n": 1609,
+            "outside_mode": 1575,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_delta": {
+            "n": 317,
+            "outside_mode": 306,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_max": {
+            "n": 1609,
+            "outside_mode": 1577,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_last": {
+            "n": 3068,
+            "outside_mode": 2785,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_delta": {
+            "n": 1556,
+            "outside_mode": 1287,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_min": {
+            "n": 3068,
+            "outside_mode": 2808,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_last": {
+            "n": 3040,
+            "outside_mode": 2944,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_delta": {
+            "n": 1172,
+            "outside_mode": 1114,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_min": {
+            "n": 3040,
+            "outside_mode": 2961,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_last": {
+            "n": 1866,
+            "outside_mode": 1500,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_delta": {
+            "n": 1085,
+            "outside_mode": 881,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_min": {
+            "n": 1866,
+            "outside_mode": 1531,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sodium_last": {
+            "n": 3077,
+            "outside_mode": 2767,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_potassium_last": {
+            "n": 3078,
+            "outside_mode": 2799,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_glucose_last": {
+            "n": 3060,
+            "outside_mode": 3017,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ptt_last": {
+            "n": 2396,
+            "outside_mode": 2364,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_alt_last": {
+            "n": 1608,
+            "outside_mode": 1565,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_late": {
+            "n": 1214,
+            "outside_mode": 1091,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_delta": {
+            "n": 908,
+            "outside_mode": 817,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_min": {
+            "n": 1571,
+            "outside_mode": 1477,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_late": {
+            "n": 504,
+            "outside_mode": 499,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_delta": {
+            "n": 232,
+            "outside_mode": 228,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_min": {
+            "n": 964,
+            "outside_mode": 955,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_first_h": {
+            "n": 1111,
+            "outside_mode": 1083,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_agents_n": {
+            "n": 1111,
+            "outside_mode": 383,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_chart_hours_n": {
+            "n": 1111,
+            "outside_mode": 1012,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_ne_log10_median": {
+            "n": 732,
+            "outside_mode": 697,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_map": {
+            "n": 686,
+            "outside_mode": 665,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_map": {
+            "n": 668,
+            "outside_mode": 642,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_hr": {
+            "n": 687,
+            "outside_mode": 673,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_hr": {
+            "n": 671,
+            "outside_mode": 647,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_first_h": {
+            "n": 1506,
+            "outside_mode": 1472,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_starts_n": {
+            "n": 1506,
+            "outside_mode": 1012,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_map": {
+            "n": 1166,
+            "outside_mode": 1131,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_map": {
+            "n": 1123,
+            "outside_mode": 1093,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_hr": {
+            "n": 1172,
+            "outside_mode": 1152,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_hr": {
+            "n": 1130,
+            "outside_mode": 1086,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_first_h": {
+            "n": 3125,
+            "outside_mode": 1774,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_items_n": {
+            "n": 3125,
+            "outside_mode": 2011,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_delta_pre_map": {
+            "n": 1201,
+            "outside_mode": 1169,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_map": {
+            "n": 2927,
+            "outside_mode": 2849,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_hr": {
+            "n": 1218,
+            "outside_mode": 1176,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_hr": {
+            "n": 2937,
+            "outside_mode": 2825,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_rr": {
+            "n": 1245,
+            "outside_mode": 1122,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_rr": {
+            "n": 2934,
+            "outside_mode": 2601,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_temp_c": {
+            "n": 538,
+            "outside_mode": 510,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_temp_c": {
+            "n": 1448,
+            "outside_mode": 1399,
+            "retained": true,
+            "missing_indicator": true
+          }
+        }
+      },
+      {
+        "n": 3128,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ],
+        "features": {
+          "age": {
+            "n": 3128,
+            "outside_mode": 2970,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "map_median_6h": {
+            "n": 3106,
+            "outside_mode": 3022,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "hr_median_6h": {
+            "n": 3115,
+            "outside_mode": 3052,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "rr_median_6h": {
+            "n": 3107,
+            "outside_mode": 2902,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "spo2_median_6h": {
+            "n": 3073,
+            "outside_mode": 2558,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "temp_c_median_6h": {
+            "n": 1482,
+            "outside_mode": 1456,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "map_min_24h": {
+            "n": 3128,
+            "outside_mode": 2987,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "spo2_min_24h": {
+            "n": 3126,
+            "outside_mode": 2729,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "hr_max_24h": {
+            "n": 3128,
+            "outside_mode": 3059,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "rr_max_24h": {
+            "n": 3128,
+            "outside_mode": 2911,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "temp_c_max_24h": {
+            "n": 3059,
+            "outside_mode": 2974,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_map_late": {
+            "n": 3126,
+            "outside_mode": 3039,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_delta": {
+            "n": 3124,
+            "outside_mode": 3030,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_map_min": {
+            "n": 3128,
+            "outside_mode": 2989,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_late": {
+            "n": 3126,
+            "outside_mode": 3067,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_delta": {
+            "n": 3124,
+            "outside_mode": 3054,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_sbp_min": {
+            "n": 3128,
+            "outside_mode": 3010,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_late": {
+            "n": 3126,
+            "outside_mode": 3029,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_delta": {
+            "n": 3124,
+            "outside_mode": 3023,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_dbp_min": {
+            "n": 3128,
+            "outside_mode": 2990,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_late": {
+            "n": 3127,
+            "outside_mode": 3070,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_delta": {
+            "n": 3127,
+            "outside_mode": 3005,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_hr_max": {
+            "n": 3128,
+            "outside_mode": 3058,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_late": {
+            "n": 3122,
+            "outside_mode": 2914,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_delta": {
+            "n": 3122,
+            "outside_mode": 2756,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_rr_max": {
+            "n": 3128,
+            "outside_mode": 2907,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_late": {
+            "n": 3112,
+            "outside_mode": 2580,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_spo2_delta": {
+            "n": 3108,
+            "outside_mode": 2341,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_spo2_min": {
+            "n": 3126,
+            "outside_mode": 2729,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_temp_c_late": {
+            "n": 2978,
+            "outside_mode": 2904,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_delta": {
+            "n": 2935,
+            "outside_mode": 2862,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_min": {
+            "n": 3059,
+            "outside_mode": 2941,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_temp_c_max": {
+            "n": 3059,
+            "outside_mode": 2976,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_late": {
+            "n": 1818,
+            "outside_mode": 1179,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_delta": {
+            "n": 1683,
+            "outside_mode": 836,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_fio2_max": {
+            "n": 2039,
+            "outside_mode": 1463,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_late": {
+            "n": 1515,
+            "outside_mode": 652,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_delta": {
+            "n": 1393,
+            "outside_mode": 402,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peep_max": {
+            "n": 1721,
+            "outside_mode": 765,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_late": {
+            "n": 1459,
+            "outside_mode": 1311,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_delta": {
+            "n": 1314,
+            "outside_mode": 1123,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_peak_insp_max": {
+            "n": 1690,
+            "outside_mode": 1583,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_plateau_late": {
+            "n": 855,
+            "outside_mode": 790,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_tidal_set_late": {
+            "n": 1061,
+            "outside_mode": 735,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_rr_set_late": {
+            "n": 1071,
+            "outside_mode": 896,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_minute_vol_late": {
+            "n": 1504,
+            "outside_mode": 1478,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_late": {
+            "n": 3046,
+            "outside_mode": 1534,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_delta": {
+            "n": 3013,
+            "outside_mode": 1213,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_eye_min": {
+            "n": 3123,
+            "outside_mode": 2156,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_motor_late": {
+            "n": 3044,
+            "outside_mode": 1071,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_delta": {
+            "n": 3008,
+            "outside_mode": 838,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_motor_min": {
+            "n": 3123,
+            "outside_mode": 1576,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "mv_gcs_verbal_late": {
+            "n": 1904,
+            "outside_mode": 588,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_delta": {
+            "n": 1652,
+            "outside_mode": 319,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_gcs_verbal_min": {
+            "n": 2171,
+            "outside_mode": 926,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_late": {
+            "n": 2490,
+            "outside_mode": 2470,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_total": {
+            "n": 2315,
+            "outside_mode": 2304,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_urine_ml_delta": {
+            "n": 2315,
+            "outside_mode": 2300,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_last": {
+            "n": 1993,
+            "outside_mode": 1853,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_delta": {
+            "n": 894,
+            "outside_mode": 836,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_lactate_max": {
+            "n": 1993,
+            "outside_mode": 1882,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_last": {
+            "n": 1898,
+            "outside_mode": 1783,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_delta": {
+            "n": 1163,
+            "outside_mode": 1072,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_arterial_ph_min": {
+            "n": 1898,
+            "outside_mode": 1790,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_last": {
+            "n": 1890,
+            "outside_mode": 1859,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pao2_delta": {
+            "n": 1152,
+            "outside_mode": 1135,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_last": {
+            "n": 1890,
+            "outside_mode": 1785,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_delta": {
+            "n": 1151,
+            "outside_mode": 1061,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_paco2_max": {
+            "n": 1890,
+            "outside_mode": 1796,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_last": {
+            "n": 3062,
+            "outside_mode": 2950,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_delta": {
+            "n": 1573,
+            "outside_mode": 1391,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bun_max": {
+            "n": 3062,
+            "outside_mode": 2948,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_last": {
+            "n": 3058,
+            "outside_mode": 2658,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_delta": {
+            "n": 1551,
+            "outside_mode": 1318,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_anion_gap_max": {
+            "n": 3058,
+            "outside_mode": 2690,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_last": {
+            "n": 2410,
+            "outside_mode": 2021,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_delta": {
+            "n": 713,
+            "outside_mode": 502,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_inr_max": {
+            "n": 2410,
+            "outside_mode": 2045,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_last": {
+            "n": 3039,
+            "outside_mode": 3021,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_delta": {
+            "n": 1160,
+            "outside_mode": 1132,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_platelets_min": {
+            "n": 3039,
+            "outside_mode": 3021,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_last": {
+            "n": 3062,
+            "outside_mode": 2782,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_delta": {
+            "n": 1582,
+            "outside_mode": 1203,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_creatinine_max": {
+            "n": 3062,
+            "outside_mode": 2798,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_last": {
+            "n": 1638,
+            "outside_mode": 1494,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_delta": {
+            "n": 328,
+            "outside_mode": 293,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_bilirubin_max": {
+            "n": 1638,
+            "outside_mode": 1496,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_albumin_last": {
+            "n": 1057,
+            "outside_mode": 975,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_last": {
+            "n": 3037,
+            "outside_mode": 3005,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_wbc_delta": {
+            "n": 1135,
+            "outside_mode": 1110,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_last": {
+            "n": 1629,
+            "outside_mode": 1593,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_delta": {
+            "n": 319,
+            "outside_mode": 308,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ast_max": {
+            "n": 1629,
+            "outside_mode": 1594,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_last": {
+            "n": 3061,
+            "outside_mode": 2776,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_delta": {
+            "n": 1555,
+            "outside_mode": 1294,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hco3_min": {
+            "n": 3061,
+            "outside_mode": 2808,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_last": {
+            "n": 3039,
+            "outside_mode": 2951,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_delta": {
+            "n": 1170,
+            "outside_mode": 1113,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_hemoglobin_min": {
+            "n": 3039,
+            "outside_mode": 2959,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_last": {
+            "n": 1890,
+            "outside_mode": 1530,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_delta": {
+            "n": 1151,
+            "outside_mode": 926,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_base_excess_min": {
+            "n": 1890,
+            "outside_mode": 1568,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sodium_last": {
+            "n": 3070,
+            "outside_mode": 2786,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_potassium_last": {
+            "n": 3072,
+            "outside_mode": 2811,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_glucose_last": {
+            "n": 3055,
+            "outside_mode": 3012,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_ptt_last": {
+            "n": 2385,
+            "outside_mode": 2352,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_alt_last": {
+            "n": 1628,
+            "outside_mode": 1583,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_late": {
+            "n": 1233,
+            "outside_mode": 1123,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_delta": {
+            "n": 929,
+            "outside_mode": 833,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_sf_min": {
+            "n": 1587,
+            "outside_mode": 1492,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_late": {
+            "n": 508,
+            "outside_mode": 502,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_delta": {
+            "n": 235,
+            "outside_mode": 232,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "mv_pf_min": {
+            "n": 988,
+            "outside_mode": 975,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_first_h": {
+            "n": 1141,
+            "outside_mode": 1106,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_agents_n": {
+            "n": 1141,
+            "outside_mode": 391,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_chart_hours_n": {
+            "n": 1141,
+            "outside_mode": 1044,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_ne_log10_median": {
+            "n": 761,
+            "outside_mode": 720,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_map": {
+            "n": 687,
+            "outside_mode": 665,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_map": {
+            "n": 668,
+            "outside_mode": 644,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_baseline_hr": {
+            "n": 689,
+            "outside_mode": 673,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "pressor_delta_hr": {
+            "n": 673,
+            "outside_mode": 647,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_first_h": {
+            "n": 1548,
+            "outside_mode": 1505,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_starts_n": {
+            "n": 1548,
+            "outside_mode": 1053,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_map": {
+            "n": 1177,
+            "outside_mode": 1144,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_map": {
+            "n": 1132,
+            "outside_mode": 1101,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_baseline_hr": {
+            "n": 1179,
+            "outside_mode": 1157,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "bolus_delta_hr": {
+            "n": 1136,
+            "outside_mode": 1086,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_first_h": {
+            "n": 3127,
+            "outside_mode": 1775,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_items_n": {
+            "n": 3127,
+            "outside_mode": 2012,
+            "retained": true,
+            "missing_indicator": false
+          },
+          "abx_delta_pre_map": {
+            "n": 1192,
+            "outside_mode": 1163,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_map": {
+            "n": 2924,
+            "outside_mode": 2843,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_hr": {
+            "n": 1211,
+            "outside_mode": 1176,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_hr": {
+            "n": 2935,
+            "outside_mode": 2834,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_rr": {
+            "n": 1239,
+            "outside_mode": 1117,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_rr": {
+            "n": 2933,
+            "outside_mode": 2623,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_pre_temp_c": {
+            "n": 537,
+            "outside_mode": 510,
+            "retained": true,
+            "missing_indicator": true
+          },
+          "abx_delta_early_temp_c": {
+            "n": 1432,
+            "outside_mode": 1378,
+            "retained": true,
+            "missing_indicator": true
+          }
+        }
+      }
+    ],
+    "1987": [
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 109,
+        "excluded": [],
+        "dimensions": [
+          137,
+          246,
+          246
+        ]
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 109,
+        "excluded": [],
+        "dimensions": [
+          137,
+          246,
+          246
+        ]
+      },
+      {
+        "n": 3128,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      }
+    ],
+    "4242": [
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 109,
+        "excluded": [],
+        "dimensions": [
+          137,
+          246,
+          246
+        ]
+      },
+      {
+        "n": 3128,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      }
+    ],
+    "7511": [
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 109,
+        "excluded": [],
+        "dimensions": [
+          137,
+          246,
+          246
+        ]
+      },
+      {
+        "n": 3127,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      },
+      {
+        "n": 3128,
+        "retained": 137,
+        "extra_indicators": 110,
+        "excluded": [],
+        "dimensions": [
+          137,
+          247,
+          247
+        ]
+      }
+    ]
+  },
+  "model_order": [
+    "HistGradientBoosting",
+    "L2 logistic",
+    "ExtraTrees"
+  ]
+}

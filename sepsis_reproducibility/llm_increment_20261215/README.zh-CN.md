@@ -33,3 +33,13 @@ PYTHON=/absolute/path/to/python bash reproduce.sh /absolute/path/mimic-iii /abso
 ## 字段资料
 
 [AmsterdamUMCdb 数据字典](https://github.com/AmsterdamUMC/AmsterdamUMCdb/wiki)　[用药筛查参考](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304133)　[MIMIC-III 数据表](https://mimic.mit.edu/docs/iii/tables/)　[实验室单位换算表](https://pmc.ncbi.nlm.nih.gov/articles/PMC7167523/pdf/#page=15)
+
+## 本次补充分析与演示
+
+[合成病例路演](https://ccmzhangrui.github.io/sepsis-llm/twin-24h/) · [详细中文报告](report.zh.html) · [137 项指标定义](results/structured_zh.csv) · [46 项文本规则](results/rules_zh.csv) · [VIF](results/vif.csv) · [分组贡献](results/grouped_shap.json) · [去重及准确性](results/diagnostics.json)
+
+原分析不按相关性删项。每个训练折只要求有效值至少 20 个、其中不同于众数的至少 10 个，四轮五折均保留 137 项。事后分析在各训练折内独立去重。全样本 101 项用于展示清单，实际五个外层折保留 102、101、102、101、101 项。仅数值列 VIF ≥10 的从 38 项降到 1 项。包含缺失标志后从 125/249 降为 61/185。共线性依然存在。分组 SHAP 和文本校正项均按对数优势报告。
+
+固定复核 781 人，原联合模型命中 291/445，去重版本 288/445，差异区间跨零。原版用于演示和主报告。相对纯结构化模型净多 1 例，未证实文本增益。准确率 83.53%，若全判阴性则为 88.62%，但会遗漏全部死亡。此处为研究性复核名单，没有临床阈值。
+
+[英文说明](README.md) 末尾提供演示生成命令。公开演示只用六个虚构病例的预计算组合。本机版另含拟合参数，不得公开托管。动态输入病程仅限回环服务和虚构英文记录。两版均只做单时点评分，不模拟治疗效果。
