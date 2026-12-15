@@ -35,6 +35,9 @@ if a.private_model:
     for c in data['cases']:c.pop('grid')
 template=(P/'website.template.html').read_text()
 page=template.replace('/*ENGINE*/',code).replace('/*MODEL*/null',embed(m)).replace('/*DATA*/null',embed(data))
+panel=(P/'curve_panel.html').read_text().replace('/*CURVE_DATA*/null',embed(read(P/'results/curves.json')))
+page=page.replace('</section>\n</main>', '<article class="pane">'+panel+'</article></section>\n</main>')
+assert page.count('id="dcChart"')==1
 if not m:assert 'sepsis-structured-24h-v1' not in page and 'forest":' not in page
 with a.output.open('x',encoding='utf-8') as f:f.write(page)
 print('LOCAL ONLY' if m else 'Synthetic scenarios only',a.output,len(page.encode()))

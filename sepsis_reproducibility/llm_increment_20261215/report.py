@@ -136,5 +136,6 @@ q.oninput=filter;el('clear').onclick=()=>{q.value='';filter()};el('open').onclic
 let prev='',opened=[];window.addEventListener('beforeprint',()=>{prev=q.value;opened=ds.map(d=>d.open);q.value='';filter();ds.forEach(d=>d.open=true)});
 window.addEventListener('afterprint',()=>{q.value=prev;filter();ds.forEach((d,i)=>d.open=opened[i])});
 </script></html>''')
-out.write_text(''.join(o))
+panel=(root.parent/'curve_panel.html').read_text().replace('/*CURVE_DATA*/null',json.dumps(j('curves'),separators=(',',':'),allow_nan=False))
+out.write_text(''.join(o).replace('<h2 id="col">',panel+'<h2 id="col">').replace('<a href="#col">','<a href="#curves">决策曲线</a><a href="#col">'))
 print(out,out.stat().st_size)

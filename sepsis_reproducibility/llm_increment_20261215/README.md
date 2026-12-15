@@ -73,3 +73,7 @@ python3 notes_server.py --html "$RUN/local.html" --bundle "$BUNDLE" --bundle-sha
 ```
 
 The public version contains 6 fictional cases × 540 precomputed combinations of five inputs, with linked lactate summaries and synthetic text adjustments. Local HTML embeds a fitted structured ensemble for all 137 inputs. Use the loopback address printed by the optional server to edit fictional English notes. No real clinical data should be entered. The case display is a one-time input sensitivity exercise. No longitudinal simulation, causal inference, clinical alert or treatment response prediction is validated here.
+
+### Discrimination, calibration and exploratory net benefit
+
+[Curve data](results/curves.json) and [analysis](curves.py) compare the two primary models on the same 3,909 out-of-fold predictions. The interactive demo and Chinese report have a threshold slider. At a hypothetical 20% risk cut-off the combined model flags 641 admissions (262 events) and the structured model flags 634 (261 events). These are different workloads from the top 781. Per 100 patients the estimated net benefits are 4.279 and 4.291. The paired difference is −0.013 (pointwise 95% interval −0.147 to +0.128). All 26 pointwise difference intervals for thresholds 5%–30% include zero. This post hoc exercise uses 2,000 paired resamples holding predictions fixed. It does not establish a treatment benefit, clinical utility at a chosen site or a recommended threshold. [Methods](https://www.bmj.com/content/384/bmj-2023-074820). Node.js is required for the optional JavaScript export check.
