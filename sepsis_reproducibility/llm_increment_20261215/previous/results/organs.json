@@ -1,0 +1,1551 @@
+{
+  "scope": "Exploratory MIMIC-III MetaVision organ features. No SOFA or SOFA-2 score, outcomes or LABEVENTS values.",
+  "n_stays": 3909,
+  "n_features": 102,
+  "scan": {
+    "chartevents": {
+      "matched_rows": 7049527,
+      "unflagged_numeric": 7041857,
+      "chart_in_window": 1106602,
+      "both_in_window": 973281,
+      "stored_before_chart": 36614
+    },
+    "outputevents": {
+      "matched_rows": 401390,
+      "unflagged_numeric": 401390,
+      "chart_in_window": 60753,
+      "both_in_window": 59271,
+      "stored_before_chart": 8787
+    }
+  },
+  "time": "anchor_time <= charttime <= storetime < anchor_time + 24 h. Hours use elapsed charttime. A first-half result entered in the second half can contribute to retrospective change at the 24 h landmark only.",
+  "quality": "Unflagged numeric entries, unit check and inclusive study QC bounds. No zero filling, imputation or carry-forward.",
+  "aggregation": "Pool invasive and cuff readings for each pressure. Pool measured and total respiratory rates. Except urine, take medians within elapsed-hour bins before all summaries. GCS components exclude untestable verbal responses, without correction for sedation.",
+  "change": "Subtract the first 12 h from the second, and leave missing if either half is not evaluable. Laboratory changes use the final available hourly median in each half. Other measures use medians across measured hours with the minimum number stated for each late level. Urine uses documented sums.",
+  "urine": "Foley, void, condom catheter, right/left nephrostomy and straight catheter only. Latest stored record per device and time. Irrigant or mixed output excluded. A documented zero counts. Missing hours remain unobserved. Recorded totals are neither complete balances nor weight-normalized rates.",
+  "ratios": "223835: 21 to 100 divided by 100 or 0.21 to 1 retained. Exclude other values. For S/F use SpO2 <=97%; for P/F use chart item labelled arterial. Divide each by the most recent FiO2 at or before the numerator within 60 min in the same stay. Median at tied times. Source labels do not establish specimen provenance. No verification of an unchanged oxygen setting between readings.",
+  "units": "223761 converted from F to C. GCS is a point scale and INR a unitless ratio. Only these scales and item 223835 admit blank native units. Physical units otherwise required.",
+  "references": {
+    "fio2_conversion": "https://github.com/MIT-LCP/mimic-code/blob/main/mimic-iii/concepts/firstday/blood_gas_first_day_arterial.sql",
+    "gcs_item_mapping": "https://github.com/MIT-LCP/mimic-code/blob/main/mimic-iii/concepts/firstday/gcs_first_day.sql"
+  },
+  "measurements": {
+    "map": {
+      "source": "chartevents",
+      "items": {
+        "220052": "Arterial Blood Pressure mean",
+        "225312": "ART BP mean",
+        "220181": "Non Invasive Blood Pressure mean"
+      },
+      "unit": "mmHg",
+      "qc_inclusive": [
+        20,
+        180
+      ],
+      "both_in_window": 111408,
+      "inverted_timestamps": 1937,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 648,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 108823,
+      "observed_stays": 3909
+    },
+    "sbp": {
+      "source": "chartevents",
+      "items": {
+        "220050": "Arterial Blood Pressure systolic",
+        "225309": "ART BP Systolic",
+        "220179": "Non Invasive Blood Pressure systolic"
+      },
+      "unit": "mmHg",
+      "qc_inclusive": [
+        30,
+        300
+      ],
+      "both_in_window": 110944,
+      "inverted_timestamps": 2015,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 6,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 108923,
+      "observed_stays": 3909
+    },
+    "dbp": {
+      "source": "chartevents",
+      "items": {
+        "220051": "Arterial Blood Pressure diastolic",
+        "225310": "ART BP Diastolic",
+        "220180": "Non Invasive Blood Pressure diastolic"
+      },
+      "unit": "mmHg",
+      "qc_inclusive": [
+        10,
+        200
+      ],
+      "both_in_window": 110917,
+      "inverted_timestamps": 2013,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 18,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 108886,
+      "observed_stays": 3909
+    },
+    "hr": {
+      "source": "chartevents",
+      "items": {
+        "220045": "Heart Rate"
+      },
+      "unit": "bpm",
+      "qc_inclusive": [
+        20,
+        300
+      ],
+      "both_in_window": 104050,
+      "inverted_timestamps": 1666,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 7,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 102377,
+      "observed_stays": 3909
+    },
+    "rr": {
+      "source": "chartevents",
+      "items": {
+        "220210": "Respiratory Rate",
+        "224690": "Respiratory Rate (Total)"
+      },
+      "unit": "insp/min",
+      "qc_inclusive": [
+        3,
+        100
+      ],
+      "both_in_window": 113154,
+      "inverted_timestamps": 2984,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 441,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 109729,
+      "observed_stays": 3908
+    },
+    "spo2": {
+      "source": "chartevents",
+      "items": {
+        "220277": "O2 saturation pulseoxymetry"
+      },
+      "unit": "%",
+      "qc_inclusive": [
+        40,
+        100
+      ],
+      "both_in_window": 102482,
+      "inverted_timestamps": 1834,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 15,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 100633,
+      "observed_stays": 3907
+    },
+    "temp_c": {
+      "source": "chartevents",
+      "items": {
+        "223761": "Temperature Fahrenheit",
+        "223762": "Temperature Celsius"
+      },
+      "unit": "C",
+      "qc_inclusive": [
+        25,
+        45
+      ],
+      "both_in_window": 29353,
+      "inverted_timestamps": 4035,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 26,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 25292,
+      "observed_stays": 3825
+    },
+    "fio2": {
+      "source": "chartevents",
+      "items": {
+        "223835": "Inspired O2 Fraction"
+      },
+      "unit": "fraction",
+      "qc_inclusive": [
+        0.21,
+        1
+      ],
+      "both_in_window": 16741,
+      "inverted_timestamps": 2551,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 71,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 14119,
+      "observed_stays": 2552
+    },
+    "peep": {
+      "source": "chartevents",
+      "items": {
+        "220339": "PEEP set"
+      },
+      "unit": "cmH2O",
+      "qc_inclusive": [
+        0,
+        40
+      ],
+      "both_in_window": 13287,
+      "inverted_timestamps": 2028,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 1,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 11258,
+      "observed_stays": 2133
+    },
+    "peak_insp": {
+      "source": "chartevents",
+      "items": {
+        "224695": "Peak Insp. Pressure"
+      },
+      "unit": "cmH2O",
+      "qc_inclusive": [
+        1,
+        100
+      ],
+      "both_in_window": 11932,
+      "inverted_timestamps": 1809,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 65,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 10058,
+      "observed_stays": 2091
+    },
+    "plateau": {
+      "source": "chartevents",
+      "items": {
+        "224696": "Plateau Pressure"
+      },
+      "unit": "cmH2O",
+      "qc_inclusive": [
+        1,
+        90
+      ],
+      "both_in_window": 5572,
+      "inverted_timestamps": 806,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 17,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 4749,
+      "observed_stays": 1488
+    },
+    "tidal_set": {
+      "source": "chartevents",
+      "items": {
+        "224684": "Tidal Volume (set)"
+      },
+      "unit": "mL",
+      "qc_inclusive": [
+        50,
+        2000
+      ],
+      "both_in_window": 8597,
+      "inverted_timestamps": 1241,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 57,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 7299,
+      "observed_stays": 1714
+    },
+    "rr_set": {
+      "source": "chartevents",
+      "items": {
+        "224688": "Respiratory Rate (Set)"
+      },
+      "unit": "insp/min",
+      "qc_inclusive": [
+        1,
+        80
+      ],
+      "both_in_window": 9014,
+      "inverted_timestamps": 1309,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 80,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 7625,
+      "observed_stays": 1723
+    },
+    "minute_vol": {
+      "source": "chartevents",
+      "items": {
+        "224687": "Minute Volume"
+      },
+      "unit": "L/min",
+      "qc_inclusive": [
+        0.1,
+        60
+      ],
+      "both_in_window": 12545,
+      "inverted_timestamps": 1932,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 7,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 10606,
+      "observed_stays": 2117
+    },
+    "gcs_eye": {
+      "source": "chartevents",
+      "items": {
+        "220739": "GCS - Eye Opening"
+      },
+      "unit": "points",
+      "qc_inclusive": [
+        1,
+        4
+      ],
+      "both_in_window": 25505,
+      "inverted_timestamps": 2807,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 22698,
+      "observed_stays": 3904
+    },
+    "gcs_motor": {
+      "source": "chartevents",
+      "items": {
+        "223901": "GCS - Motor Response"
+      },
+      "unit": "points",
+      "qc_inclusive": [
+        1,
+        6
+      ],
+      "both_in_window": 25381,
+      "inverted_timestamps": 2795,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 22586,
+      "observed_stays": 3903
+    },
+    "gcs_verbal": {
+      "source": "chartevents",
+      "items": {
+        "223900": "GCS - Verbal Response"
+      },
+      "unit": "points",
+      "qc_inclusive": [
+        1,
+        5
+      ],
+      "both_in_window": 25404,
+      "inverted_timestamps": 2799,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 10682,
+      "accepted_rows": 11923,
+      "observed_stays": 2714
+    },
+    "urine_ml": {
+      "source": "outputevents",
+      "items": {
+        "226559": "Foley",
+        "226560": "Void",
+        "226561": "Condom Cath",
+        "226564": "R Nephrostomy",
+        "226565": "L Nephrostomy",
+        "226567": "Straight Cath"
+      },
+      "unit": "mL",
+      "qc_inclusive": [
+        0,
+        5000
+      ],
+      "both_in_window": 59271,
+      "inverted_timestamps": 8787,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 50484,
+      "observed_stays": 3777,
+      "unique_source_times": 50484
+    },
+    "lactate": {
+      "source": "chartevents",
+      "items": {
+        "225668": "Lactic Acid"
+      },
+      "unit": "mmol/L",
+      "qc_inclusive": [
+        0.1,
+        40
+      ],
+      "dictionary_only": {
+        "50813": "Lactate"
+      },
+      "both_in_window": 6623,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 2,
+      "invalid_value_after_unit": 1,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 6620,
+      "observed_stays": 2481
+    },
+    "arterial_ph": {
+      "source": "chartevents",
+      "items": {
+        "223830": "PH (Arterial)"
+      },
+      "unit": "units",
+      "qc_inclusive": [
+        6.5,
+        8
+      ],
+      "dictionary_only": {
+        "50820": "pH"
+      },
+      "both_in_window": 8379,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 17,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 8362,
+      "observed_stays": 2367
+    },
+    "pao2": {
+      "source": "chartevents",
+      "items": {
+        "220224": "Arterial O2 pressure"
+      },
+      "unit": "mmHg",
+      "qc_inclusive": [
+        1,
+        800
+      ],
+      "dictionary_only": {
+        "50821": "pO2"
+      },
+      "both_in_window": 8258,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 8258,
+      "observed_stays": 2358
+    },
+    "paco2": {
+      "source": "chartevents",
+      "items": {
+        "220235": "Arterial CO2 Pressure"
+      },
+      "unit": "mmHg",
+      "qc_inclusive": [
+        1,
+        300
+      ],
+      "dictionary_only": {
+        "50818": "pCO2"
+      },
+      "both_in_window": 8256,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 8256,
+      "observed_stays": 2358
+    },
+    "bun": {
+      "source": "chartevents",
+      "items": {
+        "225624": "BUN"
+      },
+      "unit": "mg/dL",
+      "qc_inclusive": [
+        0,
+        500
+      ],
+      "dictionary_only": {
+        "51006": "Urea Nitrogen"
+      },
+      "both_in_window": 7832,
+      "inverted_timestamps": 2,
+      "invalid_unit_after_time": 3,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 7827,
+      "observed_stays": 3831
+    },
+    "anion_gap": {
+      "source": "chartevents",
+      "items": {
+        "227073": "Anion gap"
+      },
+      "unit": "mEq/L",
+      "qc_inclusive": [
+        -30,
+        100
+      ],
+      "dictionary_only": {
+        "50868": "Anion Gap"
+      },
+      "both_in_window": 7812,
+      "inverted_timestamps": 2,
+      "invalid_unit_after_time": 1,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 7809,
+      "observed_stays": 3825
+    },
+    "inr": {
+      "source": "chartevents",
+      "items": {
+        "227467": "INR"
+      },
+      "unit": "ratio",
+      "qc_inclusive": [
+        0.1,
+        50
+      ],
+      "dictionary_only": {
+        "51237": "INR(PT)"
+      },
+      "both_in_window": 5141,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 5141,
+      "observed_stays": 3015
+    },
+    "platelets": {
+      "source": "chartevents",
+      "items": {
+        "227457": "Platelet Count"
+      },
+      "unit": "K/uL",
+      "qc_inclusive": [
+        0,
+        10000
+      ],
+      "dictionary_only": {
+        "51265": "Platelet Count"
+      },
+      "both_in_window": 6952,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 3,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 6949,
+      "observed_stays": 3803
+    },
+    "creatinine": {
+      "source": "chartevents",
+      "items": {
+        "220615": "Creatinine"
+      },
+      "unit": "mg/dL",
+      "qc_inclusive": [
+        0.1,
+        50
+      ],
+      "dictionary_only": {
+        "50912": "Creatinine"
+      },
+      "both_in_window": 7860,
+      "inverted_timestamps": 3,
+      "invalid_unit_after_time": 4,
+      "invalid_value_after_unit": 2,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 7851,
+      "observed_stays": 3831
+    },
+    "bilirubin": {
+      "source": "chartevents",
+      "items": {
+        "225690": "Total Bilirubin"
+      },
+      "unit": "mg/dL",
+      "qc_inclusive": [
+        0,
+        150
+      ],
+      "dictionary_only": {
+        "50885": "Bilirubin, Total"
+      },
+      "both_in_window": 2889,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 1,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 2888,
+      "observed_stays": 2043
+    },
+    "albumin": {
+      "source": "chartevents",
+      "items": {
+        "227456": "Albumin"
+      },
+      "unit": "g/dL",
+      "qc_inclusive": [
+        0.1,
+        10
+      ],
+      "dictionary_only": {
+        "50862": "Albumin"
+      },
+      "both_in_window": 1601,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 1,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 1600,
+      "observed_stays": 1323
+    },
+    "wbc": {
+      "source": "chartevents",
+      "items": {
+        "220546": "WBC"
+      },
+      "unit": "K/uL",
+      "qc_inclusive": [
+        0,
+        1000
+      ],
+      "dictionary_only": {
+        "51301": "White Blood Cells"
+      },
+      "both_in_window": 6810,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 3,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 6807,
+      "observed_stays": 3801
+    },
+    "ast": {
+      "source": "chartevents",
+      "items": {
+        "220587": "AST"
+      },
+      "unit": "IU/L",
+      "qc_inclusive": [
+        0,
+        100000
+      ],
+      "dictionary_only": {
+        "50878": "Asparate Aminotransferase (AST)"
+      },
+      "both_in_window": 2845,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 1,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 2844,
+      "observed_stays": 2025
+    },
+    "hco3": {
+      "source": "chartevents",
+      "items": {
+        "227443": "HCO3 (serum)"
+      },
+      "unit": "mEq/L",
+      "qc_inclusive": [
+        1,
+        80
+      ],
+      "dictionary_only": {
+        "50882": "Bicarbonate"
+      },
+      "both_in_window": 7840,
+      "inverted_timestamps": 2,
+      "invalid_unit_after_time": 4,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 7834,
+      "observed_stays": 3830
+    },
+    "hemoglobin": {
+      "source": "chartevents",
+      "items": {
+        "220228": "Hemoglobin"
+      },
+      "unit": "g/dL",
+      "qc_inclusive": [
+        0.1,
+        30
+      ],
+      "dictionary_only": {
+        "51222": "Hemoglobin"
+      },
+      "both_in_window": 6971,
+      "inverted_timestamps": 2,
+      "invalid_unit_after_time": 0,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 6969,
+      "observed_stays": 3802
+    },
+    "base_excess": {
+      "source": "chartevents",
+      "items": {
+        "224828": "Arterial Base Excess"
+      },
+      "unit": "mEq/L",
+      "qc_inclusive": [
+        -60,
+        60
+      ],
+      "dictionary_only": {
+        "50802": "Base Excess"
+      },
+      "both_in_window": 8255,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 14,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 8241,
+      "observed_stays": 2356
+    },
+    "sodium": {
+      "source": "chartevents",
+      "items": {
+        "220645": "Sodium (serum)"
+      },
+      "unit": "mEq/L",
+      "qc_inclusive": [
+        80,
+        200
+      ],
+      "dictionary_only": {
+        "50983": "Sodium"
+      },
+      "both_in_window": 8221,
+      "inverted_timestamps": 3,
+      "invalid_unit_after_time": 6,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 8212,
+      "observed_stays": 3841
+    },
+    "potassium": {
+      "source": "chartevents",
+      "items": {
+        "227442": "Potassium (serum)"
+      },
+      "unit": "mEq/L",
+      "qc_inclusive": [
+        0.5,
+        15
+      ],
+      "dictionary_only": {
+        "50971": "Potassium"
+      },
+      "both_in_window": 8304,
+      "inverted_timestamps": 2,
+      "invalid_unit_after_time": 3,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 8299,
+      "observed_stays": 3843
+    },
+    "glucose": {
+      "source": "chartevents",
+      "items": {
+        "220621": "Glucose (serum)"
+      },
+      "unit": "mg/dL",
+      "qc_inclusive": [
+        1,
+        2000
+      ],
+      "dictionary_only": {
+        "50931": "Glucose"
+      },
+      "both_in_window": 7968,
+      "inverted_timestamps": 37,
+      "invalid_unit_after_time": 164,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 7767,
+      "observed_stays": 3820
+    },
+    "ptt": {
+      "source": "chartevents",
+      "items": {
+        "227466": "PTT"
+      },
+      "unit": "sec",
+      "qc_inclusive": [
+        1,
+        500
+      ],
+      "dictionary_only": {
+        "51275": "PTT"
+      },
+      "both_in_window": 5336,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 2,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 5334,
+      "observed_stays": 2983
+    },
+    "alt": {
+      "source": "chartevents",
+      "items": {
+        "220644": "ALT"
+      },
+      "unit": "IU/L",
+      "qc_inclusive": [
+        0,
+        100000
+      ],
+      "dictionary_only": {
+        "50861": "Alanine Aminotransferase (ALT)"
+      },
+      "both_in_window": 2842,
+      "inverted_timestamps": 0,
+      "invalid_unit_after_time": 2,
+      "invalid_value_after_unit": 0,
+      "untestable_verbal_after_qc": 0,
+      "accepted_rows": 2840,
+      "observed_stays": 2024
+    },
+    "sf": {
+      "derived_from": [
+        "spo2",
+        "fio2"
+      ],
+      "unit": "SpO2 % / FiO2 fraction",
+      "eligible_numerators": 50762,
+      "accepted_rows": 10860,
+      "observed_stays": 1980
+    },
+    "pf": {
+      "derived_from": [
+        "pao2",
+        "fio2"
+      ],
+      "unit": "mmHg",
+      "eligible_numerators": 8239,
+      "accepted_rows": 2071,
+      "observed_stays": 1215
+    }
+  },
+  "columns": {
+    "mv_map_late": {
+      "measure": "map",
+      "unit": "mmHg",
+      "statistic": "Median of hourly medians in [12,24), >= 2 hours.",
+      "n_non_missing": 3906
+    },
+    "mv_map_delta": {
+      "measure": "map",
+      "unit": "mmHg",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 3903
+    },
+    "mv_map_min": {
+      "measure": "map",
+      "unit": "mmHg",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3909
+    },
+    "mv_sbp_late": {
+      "measure": "sbp",
+      "unit": "mmHg",
+      "statistic": "Median of hourly medians in [12,24), >= 2 hours.",
+      "n_non_missing": 3907
+    },
+    "mv_sbp_delta": {
+      "measure": "sbp",
+      "unit": "mmHg",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 3904
+    },
+    "mv_sbp_min": {
+      "measure": "sbp",
+      "unit": "mmHg",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3909
+    },
+    "mv_dbp_late": {
+      "measure": "dbp",
+      "unit": "mmHg",
+      "statistic": "Median of hourly medians in [12,24), >= 2 hours.",
+      "n_non_missing": 3907
+    },
+    "mv_dbp_delta": {
+      "measure": "dbp",
+      "unit": "mmHg",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 3904
+    },
+    "mv_dbp_min": {
+      "measure": "dbp",
+      "unit": "mmHg",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3909
+    },
+    "mv_hr_late": {
+      "measure": "hr",
+      "unit": "bpm",
+      "statistic": "Median of hourly medians in [12,24), >= 2 hours.",
+      "n_non_missing": 3908
+    },
+    "mv_hr_delta": {
+      "measure": "hr",
+      "unit": "bpm",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 3907
+    },
+    "mv_hr_max": {
+      "measure": "hr",
+      "unit": "bpm",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 3909
+    },
+    "mv_rr_late": {
+      "measure": "rr",
+      "unit": "insp/min",
+      "statistic": "Median of hourly medians in [12,24), >= 2 hours.",
+      "n_non_missing": 3901
+    },
+    "mv_rr_delta": {
+      "measure": "rr",
+      "unit": "insp/min",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 3900
+    },
+    "mv_rr_max": {
+      "measure": "rr",
+      "unit": "insp/min",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 3908
+    },
+    "mv_spo2_late": {
+      "measure": "spo2",
+      "unit": "%",
+      "statistic": "Median of hourly medians in [12,24), >= 2 hours.",
+      "n_non_missing": 3889
+    },
+    "mv_spo2_delta": {
+      "measure": "spo2",
+      "unit": "%",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 3883
+    },
+    "mv_spo2_min": {
+      "measure": "spo2",
+      "unit": "%",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3907
+    },
+    "mv_temp_c_late": {
+      "measure": "temp_c",
+      "unit": "C",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 3728
+    },
+    "mv_temp_c_delta": {
+      "measure": "temp_c",
+      "unit": "C",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 3677
+    },
+    "mv_temp_c_min": {
+      "measure": "temp_c",
+      "unit": "C",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3825
+    },
+    "mv_temp_c_max": {
+      "measure": "temp_c",
+      "unit": "C",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 3825
+    },
+    "mv_fio2_late": {
+      "measure": "fio2",
+      "unit": "fraction",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 2262
+    },
+    "mv_fio2_delta": {
+      "measure": "fio2",
+      "unit": "fraction",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 2089
+    },
+    "mv_fio2_max": {
+      "measure": "fio2",
+      "unit": "fraction",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 2552
+    },
+    "mv_peep_late": {
+      "measure": "peep",
+      "unit": "cmH2O",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 1878
+    },
+    "mv_peep_delta": {
+      "measure": "peep",
+      "unit": "cmH2O",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1726
+    },
+    "mv_peep_max": {
+      "measure": "peep",
+      "unit": "cmH2O",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 2133
+    },
+    "mv_peak_insp_late": {
+      "measure": "peak_insp",
+      "unit": "cmH2O",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 1812
+    },
+    "mv_peak_insp_delta": {
+      "measure": "peak_insp",
+      "unit": "cmH2O",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1631
+    },
+    "mv_peak_insp_max": {
+      "measure": "peak_insp",
+      "unit": "cmH2O",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 2091
+    },
+    "mv_plateau_late": {
+      "measure": "plateau",
+      "unit": "cmH2O",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 1069
+    },
+    "mv_tidal_set_late": {
+      "measure": "tidal_set",
+      "unit": "mL",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 1319
+    },
+    "mv_rr_set_late": {
+      "measure": "rr_set",
+      "unit": "insp/min",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 1332
+    },
+    "mv_minute_vol_late": {
+      "measure": "minute_vol",
+      "unit": "L/min",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 1864
+    },
+    "mv_gcs_eye_late": {
+      "measure": "gcs_eye",
+      "unit": "points",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 3800
+    },
+    "mv_gcs_eye_delta": {
+      "measure": "gcs_eye",
+      "unit": "points",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 3752
+    },
+    "mv_gcs_eye_min": {
+      "measure": "gcs_eye",
+      "unit": "points",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3904
+    },
+    "mv_gcs_motor_late": {
+      "measure": "gcs_motor",
+      "unit": "points",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 3793
+    },
+    "mv_gcs_motor_delta": {
+      "measure": "gcs_motor",
+      "unit": "points",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 3743
+    },
+    "mv_gcs_motor_min": {
+      "measure": "gcs_motor",
+      "unit": "points",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3903
+    },
+    "mv_gcs_verbal_late": {
+      "measure": "gcs_verbal",
+      "unit": "points",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 2380
+    },
+    "mv_gcs_verbal_delta": {
+      "measure": "gcs_verbal",
+      "unit": "points",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 2081
+    },
+    "mv_gcs_verbal_min": {
+      "measure": "gcs_verbal",
+      "unit": "points",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 2714
+    },
+    "mv_urine_ml_late": {
+      "measure": "urine_ml",
+      "unit": "mL",
+      "statistic": "Recorded volume [12,24), at least 4 distinct chart hours.",
+      "n_non_missing": 3119
+    },
+    "mv_urine_ml_total": {
+      "measure": "urine_ml",
+      "unit": "mL",
+      "statistic": "Total recorded volume [0,24), at least 4 hours per half.",
+      "n_non_missing": 2905
+    },
+    "mv_urine_ml_delta": {
+      "measure": "urine_ml",
+      "unit": "mL",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 2905
+    },
+    "mv_lactate_last": {
+      "measure": "lactate",
+      "unit": "mmol/L",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 2481
+    },
+    "mv_lactate_delta": {
+      "measure": "lactate",
+      "unit": "mmol/L",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1108
+    },
+    "mv_lactate_max": {
+      "measure": "lactate",
+      "unit": "mmol/L",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 2481
+    },
+    "mv_arterial_ph_last": {
+      "measure": "arterial_ph",
+      "unit": "units",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 2367
+    },
+    "mv_arterial_ph_delta": {
+      "measure": "arterial_ph",
+      "unit": "units",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1408
+    },
+    "mv_arterial_ph_min": {
+      "measure": "arterial_ph",
+      "unit": "units",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 2367
+    },
+    "mv_pao2_last": {
+      "measure": "pao2",
+      "unit": "mmHg",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 2358
+    },
+    "mv_pao2_delta": {
+      "measure": "pao2",
+      "unit": "mmHg",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1397
+    },
+    "mv_paco2_last": {
+      "measure": "paco2",
+      "unit": "mmHg",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 2358
+    },
+    "mv_paco2_delta": {
+      "measure": "paco2",
+      "unit": "mmHg",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1396
+    },
+    "mv_paco2_max": {
+      "measure": "paco2",
+      "unit": "mmHg",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 2358
+    },
+    "mv_bun_last": {
+      "measure": "bun",
+      "unit": "mg/dL",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3831
+    },
+    "mv_bun_delta": {
+      "measure": "bun",
+      "unit": "mg/dL",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1963
+    },
+    "mv_bun_max": {
+      "measure": "bun",
+      "unit": "mg/dL",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 3831
+    },
+    "mv_anion_gap_last": {
+      "measure": "anion_gap",
+      "unit": "mEq/L",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3825
+    },
+    "mv_anion_gap_delta": {
+      "measure": "anion_gap",
+      "unit": "mEq/L",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1937
+    },
+    "mv_anion_gap_max": {
+      "measure": "anion_gap",
+      "unit": "mEq/L",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 3825
+    },
+    "mv_inr_last": {
+      "measure": "inr",
+      "unit": "ratio",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3015
+    },
+    "mv_inr_delta": {
+      "measure": "inr",
+      "unit": "ratio",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 903
+    },
+    "mv_inr_max": {
+      "measure": "inr",
+      "unit": "ratio",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 3015
+    },
+    "mv_platelets_last": {
+      "measure": "platelets",
+      "unit": "K/uL",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3803
+    },
+    "mv_platelets_delta": {
+      "measure": "platelets",
+      "unit": "K/uL",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1452
+    },
+    "mv_platelets_min": {
+      "measure": "platelets",
+      "unit": "K/uL",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3803
+    },
+    "mv_creatinine_last": {
+      "measure": "creatinine",
+      "unit": "mg/dL",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3831
+    },
+    "mv_creatinine_delta": {
+      "measure": "creatinine",
+      "unit": "mg/dL",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1973
+    },
+    "mv_creatinine_max": {
+      "measure": "creatinine",
+      "unit": "mg/dL",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 3831
+    },
+    "mv_bilirubin_last": {
+      "measure": "bilirubin",
+      "unit": "mg/dL",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 2043
+    },
+    "mv_bilirubin_delta": {
+      "measure": "bilirubin",
+      "unit": "mg/dL",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 412
+    },
+    "mv_bilirubin_max": {
+      "measure": "bilirubin",
+      "unit": "mg/dL",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 2043
+    },
+    "mv_albumin_last": {
+      "measure": "albumin",
+      "unit": "g/dL",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 1323
+    },
+    "mv_wbc_last": {
+      "measure": "wbc",
+      "unit": "K/uL",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3801
+    },
+    "mv_wbc_delta": {
+      "measure": "wbc",
+      "unit": "K/uL",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1426
+    },
+    "mv_ast_last": {
+      "measure": "ast",
+      "unit": "IU/L",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 2025
+    },
+    "mv_ast_delta": {
+      "measure": "ast",
+      "unit": "IU/L",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 397
+    },
+    "mv_ast_max": {
+      "measure": "ast",
+      "unit": "IU/L",
+      "statistic": "Maximum hourly median [0,24).",
+      "n_non_missing": 2025
+    },
+    "mv_hco3_last": {
+      "measure": "hco3",
+      "unit": "mEq/L",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3830
+    },
+    "mv_hco3_delta": {
+      "measure": "hco3",
+      "unit": "mEq/L",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1944
+    },
+    "mv_hco3_min": {
+      "measure": "hco3",
+      "unit": "mEq/L",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3830
+    },
+    "mv_hemoglobin_last": {
+      "measure": "hemoglobin",
+      "unit": "g/dL",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3802
+    },
+    "mv_hemoglobin_delta": {
+      "measure": "hemoglobin",
+      "unit": "g/dL",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1466
+    },
+    "mv_hemoglobin_min": {
+      "measure": "hemoglobin",
+      "unit": "g/dL",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 3802
+    },
+    "mv_base_excess_last": {
+      "measure": "base_excess",
+      "unit": "mEq/L",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 2356
+    },
+    "mv_base_excess_delta": {
+      "measure": "base_excess",
+      "unit": "mEq/L",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1394
+    },
+    "mv_base_excess_min": {
+      "measure": "base_excess",
+      "unit": "mEq/L",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 2356
+    },
+    "mv_sodium_last": {
+      "measure": "sodium",
+      "unit": "mEq/L",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3841
+    },
+    "mv_potassium_last": {
+      "measure": "potassium",
+      "unit": "mEq/L",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3843
+    },
+    "mv_glucose_last": {
+      "measure": "glucose",
+      "unit": "mg/dL",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 3820
+    },
+    "mv_ptt_last": {
+      "measure": "ptt",
+      "unit": "sec",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 2983
+    },
+    "mv_alt_last": {
+      "measure": "alt",
+      "unit": "IU/L",
+      "statistic": "Last observed hourly median in [0,24).",
+      "n_non_missing": 2024
+    },
+    "mv_sf_late": {
+      "measure": "sf",
+      "unit": "SpO2 % / FiO2 fraction",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 1539
+    },
+    "mv_sf_delta": {
+      "measure": "sf",
+      "unit": "SpO2 % / FiO2 fraction",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 1155
+    },
+    "mv_sf_min": {
+      "measure": "sf",
+      "unit": "SpO2 % / FiO2 fraction",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 1980
+    },
+    "mv_pf_late": {
+      "measure": "pf",
+      "unit": "mmHg",
+      "statistic": "Median of hourly medians in [12,24), >= 1 hours.",
+      "n_non_missing": 629
+    },
+    "mv_pf_delta": {
+      "measure": "pf",
+      "unit": "mmHg",
+      "statistic": "[12,24) minus [0,12). See change definition for this measure.",
+      "n_non_missing": 289
+    },
+    "mv_pf_min": {
+      "measure": "pf",
+      "unit": "mmHg",
+      "statistic": "Minimum hourly median [0,24).",
+      "n_non_missing": 1215
+    }
+  },
+  "non_missing": {
+    "mv_map_late": 3906,
+    "mv_map_delta": 3903,
+    "mv_map_min": 3909,
+    "mv_sbp_late": 3907,
+    "mv_sbp_delta": 3904,
+    "mv_sbp_min": 3909,
+    "mv_dbp_late": 3907,
+    "mv_dbp_delta": 3904,
+    "mv_dbp_min": 3909,
+    "mv_hr_late": 3908,
+    "mv_hr_delta": 3907,
+    "mv_hr_max": 3909,
+    "mv_rr_late": 3901,
+    "mv_rr_delta": 3900,
+    "mv_rr_max": 3908,
+    "mv_spo2_late": 3889,
+    "mv_spo2_delta": 3883,
+    "mv_spo2_min": 3907,
+    "mv_temp_c_late": 3728,
+    "mv_temp_c_delta": 3677,
+    "mv_temp_c_min": 3825,
+    "mv_temp_c_max": 3825,
+    "mv_fio2_late": 2262,
+    "mv_fio2_delta": 2089,
+    "mv_fio2_max": 2552,
+    "mv_peep_late": 1878,
+    "mv_peep_delta": 1726,
+    "mv_peep_max": 2133,
+    "mv_peak_insp_late": 1812,
+    "mv_peak_insp_delta": 1631,
+    "mv_peak_insp_max": 2091,
+    "mv_plateau_late": 1069,
+    "mv_tidal_set_late": 1319,
+    "mv_rr_set_late": 1332,
+    "mv_minute_vol_late": 1864,
+    "mv_gcs_eye_late": 3800,
+    "mv_gcs_eye_delta": 3752,
+    "mv_gcs_eye_min": 3904,
+    "mv_gcs_motor_late": 3793,
+    "mv_gcs_motor_delta": 3743,
+    "mv_gcs_motor_min": 3903,
+    "mv_gcs_verbal_late": 2380,
+    "mv_gcs_verbal_delta": 2081,
+    "mv_gcs_verbal_min": 2714,
+    "mv_urine_ml_late": 3119,
+    "mv_urine_ml_total": 2905,
+    "mv_urine_ml_delta": 2905,
+    "mv_lactate_last": 2481,
+    "mv_lactate_delta": 1108,
+    "mv_lactate_max": 2481,
+    "mv_arterial_ph_last": 2367,
+    "mv_arterial_ph_delta": 1408,
+    "mv_arterial_ph_min": 2367,
+    "mv_pao2_last": 2358,
+    "mv_pao2_delta": 1397,
+    "mv_paco2_last": 2358,
+    "mv_paco2_delta": 1396,
+    "mv_paco2_max": 2358,
+    "mv_bun_last": 3831,
+    "mv_bun_delta": 1963,
+    "mv_bun_max": 3831,
+    "mv_anion_gap_last": 3825,
+    "mv_anion_gap_delta": 1937,
+    "mv_anion_gap_max": 3825,
+    "mv_inr_last": 3015,
+    "mv_inr_delta": 903,
+    "mv_inr_max": 3015,
+    "mv_platelets_last": 3803,
+    "mv_platelets_delta": 1452,
+    "mv_platelets_min": 3803,
+    "mv_creatinine_last": 3831,
+    "mv_creatinine_delta": 1973,
+    "mv_creatinine_max": 3831,
+    "mv_bilirubin_last": 2043,
+    "mv_bilirubin_delta": 412,
+    "mv_bilirubin_max": 2043,
+    "mv_albumin_last": 1323,
+    "mv_wbc_last": 3801,
+    "mv_wbc_delta": 1426,
+    "mv_ast_last": 2025,
+    "mv_ast_delta": 397,
+    "mv_ast_max": 2025,
+    "mv_hco3_last": 3830,
+    "mv_hco3_delta": 1944,
+    "mv_hco3_min": 3830,
+    "mv_hemoglobin_last": 3802,
+    "mv_hemoglobin_delta": 1466,
+    "mv_hemoglobin_min": 3802,
+    "mv_base_excess_last": 2356,
+    "mv_base_excess_delta": 1394,
+    "mv_base_excess_min": 2356,
+    "mv_sodium_last": 3841,
+    "mv_potassium_last": 3843,
+    "mv_glucose_last": 3820,
+    "mv_ptt_last": 2983,
+    "mv_alt_last": 2024,
+    "mv_sf_late": 1539,
+    "mv_sf_delta": 1155,
+    "mv_sf_min": 1980,
+    "mv_pf_late": 629,
+    "mv_pf_delta": 289,
+    "mv_pf_min": 1215
+  }
+}

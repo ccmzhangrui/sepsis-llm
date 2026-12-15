@@ -1,0 +1,138 @@
+﻿Feature,MIMIC definition,Target unit,Amsterdam mapped item IDs or method,MIMIC available of 3909,Amsterdam available of 792,Amsterdam missing of 792
+age,"At ICU admission, capped at 90",years,"Age band midpoints, 80+ mapped to 85",3909,792,0
+map_median_6h,"Median of hourly medians in [18,24), at least two hours.",mmHg,6642 / 6679 / 8843,3875,789,3
+hr_median_6h,"Median of hourly medians in [18,24), at least two hours.",bpm,6640,3889,788,4
+rr_median_6h,"Median of hourly medians in [18,24), at least two hours.",insp/min,8874 / 12266 / 8873,3879,764,28
+spo2_median_6h,"Median of hourly medians in [18,24), at least two hours.",%,6709,3842,767,25
+temp_c_median_6h,"Median of hourly medians in [18,24), at least two hours.",C,8658 / 13952 / 16110 / 13058 / 13060 / 13062,1861,252,540
+map_min_24h,"Min of hourly medians in [0,24).",mmHg,6642 / 6679 / 8843,3909,792,0
+spo2_min_24h,"Min of hourly medians in [0,24).",%,6709,3907,792,0
+hr_max_24h,"Max of hourly medians in [0,24).",bpm,6640,3909,792,0
+rr_max_24h,"Max of hourly medians in [0,24).",insp/min,8874 / 12266 / 8873,3908,790,2
+temp_c_max_24h,"Max of hourly medians in [0,24).",C,8658 / 13952 / 16110 / 13058 / 13060 / 13062,3825,499,293
+mv_map_late,"Median of hourly medians in [12,24), >= 2 hours.",mmHg,6642 / 6679 / 8843,3906,791,1
+mv_map_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 2 hours.",mmHg,6642 / 6679 / 8843,3903,791,1
+mv_map_min,"Minimum hourly median [0,24).",mmHg,6642 / 6679 / 8843,3909,792,0
+mv_sbp_late,"Median of hourly medians in [12,24), >= 2 hours.",mmHg,6641 / 6678 / 8841,3907,791,1
+mv_sbp_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 2 hours.",mmHg,6641 / 6678 / 8841,3904,791,1
+mv_sbp_min,"Minimum hourly median [0,24).",mmHg,6641 / 6678 / 8841,3909,792,0
+mv_dbp_late,"Median of hourly medians in [12,24), >= 2 hours.",mmHg,6643 / 6680 / 8842,3907,791,1
+mv_dbp_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 2 hours.",mmHg,6643 / 6680 / 8842,3904,791,1
+mv_dbp_min,"Minimum hourly median [0,24).",mmHg,6643 / 6680 / 8842,3909,792,0
+mv_hr_late,"Median of hourly medians in [12,24), >= 2 hours.",bpm,6640,3908,791,1
+mv_hr_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 2 hours.",bpm,6640,3907,791,1
+mv_hr_max,"Maximum hourly median [0,24).",bpm,6640,3909,792,0
+mv_rr_late,"Median of hourly medians in [12,24), >= 2 hours.",insp/min,8874 / 12266 / 8873,3901,782,10
+mv_rr_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 2 hours.",insp/min,8874 / 12266 / 8873,3900,780,12
+mv_rr_max,"Maximum hourly median [0,24).",insp/min,8874 / 12266 / 8873,3908,790,2
+mv_spo2_late,"Median of hourly medians in [12,24), >= 2 hours.",%,6709,3889,787,5
+mv_spo2_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 2 hours.",%,6709,3883,786,6
+mv_spo2_min,"Minimum hourly median [0,24).",%,6709,3907,792,0
+mv_temp_c_late,"Median of hourly medians in [12,24), >= 1 hours.",C,8658 / 13952 / 16110 / 13058 / 13060 / 13062,3728,447,345
+mv_temp_c_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 1 hour.",C,8658 / 13952 / 16110 / 13058 / 13060 / 13062,3677,410,382
+mv_temp_c_min,"Minimum hourly median [0,24).",C,8658 / 13952 / 16110 / 13058 / 13060 / 13062,3825,499,293
+mv_temp_c_max,"Maximum hourly median [0,24).",C,8658 / 13952 / 16110 / 13058 / 13060 / 13062,3825,499,293
+mv_fio2_late,"Median of hourly medians in [12,24), >= 1 hours.",fraction,12282 / 6699,2262,669,123
+mv_fio2_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 1 hour.",fraction,12282 / 6699,2089,648,144
+mv_fio2_max,"Maximum hourly median [0,24).",fraction,12282 / 6699,2552,698,94
+mv_peep_late,"Median of hourly medians in [12,24), >= 1 hours.",cmH2O,12284 / 8862,1878,668,124
+mv_peep_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 1 hour.",cmH2O,12284 / 8862,1726,648,144
+mv_peep_max,"Maximum hourly median [0,24).",cmH2O,12284 / 8862,2133,699,93
+mv_peak_insp_late,"Median of hourly medians in [12,24), >= 1 hours.",cmH2O,12281 / 8877,1812,667,125
+mv_peak_insp_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 1 hour.",cmH2O,12281 / 8877,1631,647,145
+mv_peak_insp_max,"Maximum hourly median [0,24).",cmH2O,12281 / 8877,2091,696,96
+mv_plateau_late,"Median of hourly medians in [12,24), >= 1 hours.",cmH2O,8878,1069,36,756
+mv_tidal_set_late,"Median of hourly medians in [12,24), >= 1 hours.",mL,12291,1319,20,772
+mv_rr_set_late,"Median of hourly medians in [12,24), >= 1 hours.",insp/min,12283,1332,436,356
+mv_minute_vol_late,"Median of hourly medians in [12,24), >= 1 hours.",L/min,12273,1864,614,178
+mv_gcs_eye_late,"Median of hourly medians in [12,24), >= 1 hours.",points,6732,3800,235,557
+mv_gcs_eye_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 1 hour.",points,6732,3752,174,618
+mv_gcs_eye_min,"Minimum hourly median [0,24).",points,6732,3904,332,460
+mv_gcs_motor_late,"Median of hourly medians in [12,24), >= 1 hours.",points,6734,3793,231,561
+mv_gcs_motor_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 1 hour.",points,6734,3743,168,624
+mv_gcs_motor_min,"Minimum hourly median [0,24).",points,6734,3903,326,466
+mv_gcs_verbal_late,"Median of hourly medians in [12,24), >= 1 hours.",points,6735,2380,75,717
+mv_gcs_verbal_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 1 hour.",points,6735,2081,49,743
+mv_gcs_verbal_min,"Minimum hourly median [0,24).",points,6735,2714,115,677
+mv_urine_ml_late,"Recorded volume [12,24), at least 4 distinct chart hours.",mL,8794 / 8796 / 8798 / 8800 / 8803 / 19921 / 19922,3119,717,75
+mv_urine_ml_total,"Total recorded volume [0,24), at least 4 hours per half.",mL,8794 / 8796 / 8798 / 8800 / 8803 / 19921 / 19922,2905,697,95
+mv_urine_ml_delta,"[12,24) minus [0,12). See change definition for this measure. Urine totals need 4 distinct hours in each half.",mL,8794 / 8796 / 8798 / 8800 / 8803 / 19921 / 19922,2905,697,95
+mv_lactate_last,"Last observed hourly median in [0,24).",mmol/L,10053,2481,369,423
+mv_lactate_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",mmol/L,10053,1108,166,626
+mv_lactate_max,"Maximum hourly median [0,24).",mmol/L,10053,2481,369,423
+mv_arterial_ph_last,"Last observed hourly median in [0,24).",units,12310 / 6848 and arterial flag 11646,2367,360,432
+mv_arterial_ph_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",units,12310 / 6848 and arterial flag 11646,1408,247,545
+mv_arterial_ph_min,"Minimum hourly median [0,24).",units,12310 / 6848 and arterial flag 11646,2367,360,432
+mv_pao2_last,"Last observed hourly median in [0,24).",mmHg,9996 / 7433 / 21214 and arterial flag 11646,2358,360,432
+mv_pao2_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",mmHg,9996 / 7433 / 21214 and arterial flag 11646,1397,247,545
+mv_paco2_last,"Last observed hourly median in [0,24).",mmHg,9990 / 6846 / 21213 and arterial flag 11646,2358,360,432
+mv_paco2_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",mmHg,9990 / 6846 / 21213 and arterial flag 11646,1396,247,545
+mv_paco2_max,"Maximum hourly median [0,24).",mmHg,9990 / 6846 / 21213 and arterial flag 11646,2358,360,432
+mv_bun_last,"Last observed hourly median in [0,24).",mg/dL,9943 / 6850,3831,345,447
+mv_bun_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",mg/dL,9943 / 6850,1963,77,715
+mv_bun_max,"Maximum hourly median [0,24).",mg/dL,9943 / 6850,3831,345,447
+mv_anion_gap_last,"Last observed hourly median in [0,24).",mEq/L,9559,3825,447,345
+mv_anion_gap_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",mEq/L,9559,1937,356,436
+mv_anion_gap_max,"Maximum hourly median [0,24).",mEq/L,9559,3825,447,345
+mv_inr_last,"Last observed hourly median in [0,24).",ratio,No validated INR mapping,3015,0,792
+mv_inr_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",ratio,No validated INR mapping,903,0,792
+mv_inr_max,"Maximum hourly median [0,24).",ratio,No validated INR mapping,3015,0,792
+mv_platelets_last,"Last observed hourly median in [0,24).",K/uL,9964 / 6797,3803,512,280
+mv_platelets_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",K/uL,9964 / 6797,1452,150,642
+mv_platelets_min,"Minimum hourly median [0,24).",K/uL,9964 / 6797,3803,512,280
+mv_creatinine_last,"Last observed hourly median in [0,24).",mg/dL,9941 / 6836 / 14216,3831,508,284
+mv_creatinine_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",mg/dL,9941 / 6836 / 14216,1973,150,642
+mv_creatinine_max,"Maximum hourly median [0,24).",mg/dL,9941 / 6836 / 14216,3831,508,284
+mv_bilirubin_last,"Last observed hourly median in [0,24).",mg/dL,9945 / 6813,2043,284,508
+mv_bilirubin_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",mg/dL,9945 / 6813,412,40,752
+mv_bilirubin_max,"Maximum hourly median [0,24).",mg/dL,9945 / 6813,2043,284,508
+mv_albumin_last,"Last observed hourly median in [0,24).",g/dL,9937 / 6801,1323,378,414
+mv_wbc_last,"Last observed hourly median in [0,24).",K/uL,9965 / 6779,3801,508,284
+mv_wbc_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",K/uL,9965 / 6779,1426,131,661
+mv_ast_last,"Last observed hourly median in [0,24).",IU/L,11990,2025,324,468
+mv_ast_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",IU/L,11990,397,93,699
+mv_ast_max,"Maximum hourly median [0,24).",IU/L,11990,2025,324,468
+mv_hco3_last,"Last observed hourly median in [0,24).",mEq/L,9992 / 6810,3830,692,100
+mv_hco3_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",mEq/L,9992 / 6810,1944,566,226
+mv_hco3_min,"Minimum hourly median [0,24).",mEq/L,9992 / 6810,3830,692,100
+mv_hemoglobin_last,"Last observed hourly median in [0,24).",g/dL,9960 / 6778,3802,512,280
+mv_hemoglobin_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",g/dL,9960 / 6778,1466,153,639
+mv_hemoglobin_min,"Minimum hourly median [0,24).",g/dL,9960 / 6778,3802,512,280
+mv_base_excess_last,"Last observed hourly median in [0,24).",mEq/L,9994 / 6807,2356,691,101
+mv_base_excess_delta,"[12,24) minus [0,12). See change definition for this measure. Use last hourly median in each half.",mEq/L,9994 / 6807,1394,564,228
+mv_base_excess_min,"Minimum hourly median [0,24).",mEq/L,9994 / 6807,2356,691,101
+mv_sodium_last,"Last observed hourly median in [0,24).",mEq/L,9924 / 6840,3841,499,293
+mv_potassium_last,"Last observed hourly median in [0,24).",mEq/L,9927 / 6835,3843,500,292
+mv_glucose_last,"Last observed hourly median in [0,24).",mg/dL,9947 / 6833,3820,710,82
+mv_ptt_last,"Last observed hourly median in [0,24).",sec,11944 / 17982,2983,583,209
+mv_alt_last,"Last observed hourly median in [0,24).",IU/L,11978,2024,323,469
+mv_sf_late,"Median of hourly medians in [12,24), >= 1 hours.",SpO2 % / FiO2 fraction,"SpO2 ≤97 / FiO2, preceding ≤60 min",1539,512,280
+mv_sf_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 1 hour.",SpO2 % / FiO2 fraction,"SpO2 ≤97 / FiO2, preceding ≤60 min",1155,436,356
+mv_sf_min,"Minimum hourly median [0,24).",SpO2 % / FiO2 fraction,"SpO2 ≤97 / FiO2, preceding ≤60 min",1980,629,163
+mv_pf_late,"Median of hourly medians in [12,24), >= 1 hours.",mmHg,"Arterial PaO2 / FiO2, preceding ≤60 min",629,193,599
+mv_pf_delta,"[12,24) minus [0,12). See change definition for this measure. Median of hourly medians per half, at least 1 hour.",mmHg,"Arterial PaO2 / FiO2, preceding ≤60 min",289,182,610
+mv_pf_min,"Minimum hourly median [0,24).",mmHg,"Arterial PaO2 / FiO2, preceding ≤60 min",1215,298,494
+pressor_first_h,First qualifying recorded start in hours from anchor.,In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1392,599,193
+pressor_agents_n,"Distinct pressor items recorded anywhere in the window, not concurrent agents.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1392,599,193
+pressor_chart_hours_n,"Distinct anchor-relative hour bins with a pressor start or rate entry. A recording intensity proxy, not hours on therapy.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1392,599,193
+pressor_ne_log10_median,Log10 of median positive original norepinephrine setting in mcg/kg/min across distinct starts. Keep the latest saved setting per start and omit unresolved ties. No rate conversions or cumulative dose.,In definition,Unavailable on comparable dose scale,922,0,792
+pressor_baseline_map,"Pre-event median map in [-2,0) h, mmHg.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",851,386,406
+pressor_delta_map,"Median map in [0.5,2.5) h minus [-2,0) h, mmHg.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",828,379,413
+pressor_baseline_hr,"Pre-event median hr in [-2,0) h, beats/min.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",853,383,409
+pressor_delta_hr,"Median hr in [0.5,2.5) h minus [-2,0) h, beats/min.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",833,377,415
+bolus_first_h,First qualifying recorded start in hours from anchor.,In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1902,207,585
+bolus_starts_n,Distinct start times of recorded saline or LR boluses. No volume criterion.,In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1902,207,585
+bolus_baseline_map,"Pre-event median map in [-2,0) h, mmHg.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1454,158,634
+bolus_delta_map,"Median map in [0.5,2.5) h minus [-2,0) h, mmHg.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1399,155,637
+bolus_baseline_hr,"Pre-event median hr in [-2,0) h, beats/min.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1458,157,635
+bolus_delta_hr,"Median hr in [0.5,2.5) h minus [-2,0) h, beats/min.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1405,154,638
+abx_first_h,First qualifying recorded start in hours from anchor.,In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",3907,792,0
+abx_items_n,"Distinct IV antimicrobial item codes within the window, not the number of doses.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",3907,792,0
+abx_delta_pre_map,"Median map in [4,8) h minus [-2,0) h, mmHg.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1504,231,561
+abx_delta_early_map,"Median map in [4,8) h minus [0,2) h, mmHg. Both post-start.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",3657,743,49
+abx_delta_pre_hr,"Median hr in [4,8) h minus [-2,0) h, beats/min.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1526,231,561
+abx_delta_early_hr,"Median hr in [4,8) h minus [0,2) h, beats/min. Both post-start.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",3670,744,48
+abx_delta_pre_rr,"Median rr in [4,8) h minus [-2,0) h, breaths/min.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1555,212,580
+abx_delta_early_rr,"Median rr in [4,8) h minus [0,2) h, breaths/min. Both post-start.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",3667,718,74
+abx_delta_pre_temp_c,"Median temp_c in [4,8) h minus [-2,0) h, degrees Celsius.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",670,62,730
+abx_delta_early_temp_c,"Median temp_c in [4,8) h minus [0,2) h, degrees Celsius. Both post-start.",In definition,"Drug events and paired vital signs, see amsterdam/drugs.py and derive.py",1806,235,557

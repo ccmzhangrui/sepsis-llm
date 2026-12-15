@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>疑似感染后 24 小时风险评估｜Amsterdam 迁移与病程信息增益</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef1f2;color:#203242;font:16px/1.65 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:920px;margin:auto}section{padding:42px 56px;margin:22px 0;background:white}header,footer{display:flex;justify-content:space-between;color:#416272;font:600 13px/1.6 Arial,"PingFang SC",sans-serif;letter-spacing:.04em}header{border-top:3px solid #175569;padding-top:10px}footer{border-top:1px solid #b4c8ca;padding-top:9px;margin-top:25px}h1{font-size:30px;line-height:1.35;font-weight:680;margin:26px 0 12px;letter-spacing:-.02em}h2{font-size:19px;color:#135e65;margin:22px 0 6px}p{margin:8px 0}strong,b{color:#123e51}.lead{font:500 18px/1.65 -apple-system,"PingFang SC",sans-serif}table{width:100%;border-collapse:collapse;text-align:right;margin:12px 0;font-size:15px}td,th{padding:8px 7px;border-bottom:1px solid #dbe2e6}td:first-child,th:first-child{text-align:left}th{color:#3b5668;font-size:14px;border-top:1px solid #849fab}tr.focus{background:#e8f3f1;font-weight:650;color:#165d60}.note,small{font-size:14px;color:#465f6e}aside{border-left:4px solid #c47b36;background:#fbf6ed;padding:12px 17px;margin:18px 0}a{color:#0b6373;text-underline-offset:3px}.track{height:14px;background:#e9eef0;align-self:center}.track i{background:#217b7d;height:100%;display:block}.plot{display:grid;grid-template-columns:114px 1fr 104px;gap:7px 12px;align-items:center;margin-top:14px;font-size:14px}.plot span:nth-child(3n){text-align:right}.plot i.other{background:#96a9b4}.fine{font-size:14px}ul{margin:7px 0;padding-left:21px}li{margin-bottom:4px}
+@media(max-width:650px){section{padding:22px 14px;margin:0 0 12px}h1{font-size:24px}table,th{font-size:12px}td,th{padding:6px 3px}.lead{font-size:16px}.plot{grid-template-columns:90px 1fr 92px;gap:4px;font-size:13px}header,footer{font-size:11px}}
+@page{size:A4;margin:15mm 16mm}@media print{body{background:white;font-size:10.5pt;line-height:1.52}section{padding:0;margin:0;break-after:page}section:last-child{break-after:auto}h1{font-size:19pt;margin-top:16px}h2{font-size:13pt;margin-top:16px}.lead{font-size:12pt}table,th,.plot,.note,.fine{font-size:9.6pt}td,th{padding:5px 6px}header,footer{font-size:9pt}a{text-decoration:none}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style></head><body><main>
+<section>
+<header><span>危重症临床预测研究　 /　AmsterdamUMCdb</span><span>2026.12.15</span></header>
+<h1>复核风险最高的两成人，能覆盖多少死亡病例？</h1>
+<p class="lead">Amsterdam 的 792 名疑似感染患者中，130 人在评分后 7 天内以死亡状态离开本次 ICU。模型将其中 <b>72 人</b>排入前 158 名，另有 <b>58 人</b>没有进入复核名单。</p>
+<h2>01　相同复核比例下的表现</h2>
+<p>AUROC 为 <strong>0.787</strong>（95% CI 0.743–0.831），平均精确率为 0.490。按患者风险排序，取人数的五分之一并向下取整。以下为整批患者的回顾性模拟。</p>
+<table><thead><tr><th>复核人数</th><th>工作量</th><th>覆盖 / 130</th><th>漏掉</th><th>覆盖率</th><th>阳性预测值</th></tr></thead><tbody>
+<tr><td>79</td><td>10.0%</td><td>45</td><td>85</td><td>34.6%</td><td>57.0%</td></tr>
+<tr class="focus"><td>158</td><td>19.9%</td><td>72</td><td>58</td><td>55.4%</td><td>45.6%</td></tr>
+<tr><td>237</td><td>29.9%</td><td>84</td><td>46</td><td>64.6%</td><td>35.4%</td></tr>
+<tr><td>316</td><td>39.9%</td><td>95</td><td>35</td><td>73.1%</td><td>30.1%</td></tr>
+<tr><td>781</td><td>98.6%</td><td>130</td><td>0</td><td>100%</td><td>16.6%</td></tr>
+</tbody></table>
+<p class="note">覆盖率以全部死亡出科为分母，72/130（95% CI 48.1%–63.4%）。阳性预测值以名单人数为分母，72/158（95% CI 36.7%–53.8%）。其余 86 人未出现目标事件。将名额从 158 增至 237，需多复核 79 人，新增覆盖 12 例。</p>
+<h2>02　按预测风险从低到高分为五组</h2>
+<div class="plot" role="img" aria-label="五组实际死亡出科比例从3.8%升至45.6%，条长以100%为满格">
+<span>最低风险组</span><div class="track"><i style="width:3.77%"></i></div><span>6/159　3.8%</span>
+<span>第二组</span><div class="track"><i style="width:6.29%"></i></div><span>10/159　6.3%</span>
+<span>第三组</span><div class="track"><i style="width:12.03%"></i></div><span>19/158　12.0%</span>
+<span>第四组</span><div class="track"><i style="width:14.56%"></i></div><span>23/158　14.6%</span>
+<span>最高风险组</span><div class="track"><i style="width:45.57%"></i></div><span>72/158　45.6%</span></div>
+<p class="note">条长表示该组实际死亡出科比例，满格为 100%。最高风险组的平均预测值为 32.9%。训练目标是院内死亡，当前观察的是 ICU 死亡出科，两者之差不能直接用来校准模型。</p>
+<aside><b>这批数据能检验什么？</b> 评分前可用的 2,572 条自由文本均为检验记录，792 人都走了无病程分支。两种模型的逐人分数完全一致。这里可以检查结构化模型的跨库表现，无法检验大语言模型对临床病程的解读能力。</aside>
+<footer><span>研究用途　·　未用于床旁预警</span><span>01 / 04</span></footer></section>
+
+<section><header><span>信息增益　 /　同一批患者，同一复核量</span><span>AmsterdamUMCdb</span></header>
+<h1>乳酸相关信息能改变复核名单</h1>
+<p class="lead">在同样的 158 个名额下，与单独训练的不含乳酸模型相比，完整模型多覆盖 <b>9 例</b>死亡出科。两种方法都用 MIMIC-III 训练，Amsterdam 只用于评分。</p>
+<h2>01　用两个对照区分乳酸的作用</h2>
+<table><thead><tr><th>方案</th><th>AUROC</th><th>覆盖 / 130</th><th>漏掉</th><th>覆盖率</th></tr></thead><tbody>
+<tr class="focus"><td>完整输入，137 项</td><td>0.787</td><td>72</td><td>58</td><td>55.4%</td></tr>
+<tr><td>去掉乳酸后重训，134 项</td><td>0.754</td><td>63</td><td>67</td><td>48.5%</td></tr>
+<tr><td>仅在评分时屏蔽乳酸</td><td>0.743</td><td>62</td><td>68</td><td>47.7%</td></tr>
+<tr><td>仅在评分时屏蔽全部检验及 P/F</td><td>0.729</td><td>60</td><td>70</td><td>46.2%</td></tr>
+<tr><td>仅在评分时屏蔽用药及反应</td><td>0.789</td><td>72</td><td>58</td><td>55.4%</td></tr>
+</tbody></table>
+<p><strong>单独重训的对照。</strong> 在看到屏蔽结果后，另用同一 MIMIC-III 队列和算法训练 134 项对照。恢复乳酸后，29 人换入、29 人换出，死亡病例分别为 12 人和 3 人。净增 9 例（配对重抽样 95% 区间 +2 至 +17），AUROC 差 +0.033（+0.014 至 +0.054）。此项属于事后探索。</p>
+<p><strong>仅屏蔽的对照。</strong> 固定模型参数，将乳酸三项统一置为缺失。恢复乳酸后，换入 14 例死亡、换出 4 例，净增 10 例。这反映模型在遇到整组输入缺失时的表现。</p>
+<h2>02　有无乳酸记录，覆盖差距多大？</h2>
+<table><thead><tr><th>原 158 人名单</th><th>人数</th><th>复核</th><th>覆盖 / 事件</th><th>漏掉</th><th>覆盖率</th></tr></thead><tbody>
+<tr><td>有可用乳酸</td><td>369</td><td>115</td><td>56 / 91</td><td>35</td><td>61.5%</td></tr>
+<tr><td>无可用乳酸</td><td>423</td><td>43</td><td>16 / 39</td><td>23</td><td>41.0%</td></tr>
+</tbody></table>
+<p class="note">以起点后 [0,24) 小时为窗。使用乳酸的末次小时中位数、最高小时中位数和后 12 小时末值减前 12 小时末值。369 人至少有一次合格值，166 人可计算变化。无合格值可能是未测、记录不全或更新时间超窗。两组沿用全队列名单，未分别分配名额。</p>
+<aside>乳酸值、检测时机和缺失模式都可能影响预测。现有数据不能说明增加乳酸检测能减少死亡。这里的乳酸指标与早期 48 小时规则中“仅乳酸触发”属于不同定义。</aside>
+<footer><span>仅报告预测与排序的差异</span><span>02 / 04</span></footer></section>
+<section><header><span>病程文本　 /　MIMIC-III MetaVision</span><span>内部交叉验证</span></header>
+<h1>加入病程后，781 个名额净多覆盖 1 例死亡</h1>
+<p class="lead">3,909 名患者中，445 人在评分后 7 天内于同次住院死亡。两份名单各复核 781 人，调整后换入 34 人、换出 34 人。换入者中 5 人死亡，换出者中 4 人死亡。</p>
+<table><thead><tr><th>同一主划分</th><th>AUROC</th><th>覆盖 / 445</th><th>漏掉</th><th>覆盖率</th><th>阳性预测值</th></tr></thead><tbody>
+<tr><td>纯结构化</td><td>0.8511</td><td>290</td><td>155</td><td>65.2%</td><td>37.1%</td></tr>
+<tr><td>加文本规则</td><td>0.8507</td><td>289</td><td>156</td><td>64.9%</td><td>37.0%</td></tr>
+<tr><td>加规则及词频特征</td><td>0.8511</td><td>289</td><td>156</td><td>64.9%</td><td>37.0%</td></tr>
+<tr><td>仅加语义向量</td><td>0.8518</td><td>290</td><td>155</td><td>65.2%</td><td>37.1%</td></tr>
+<tr class="focus"><td>加规则及语义向量</td><td>0.8507</td><td>291</td><td>154</td><td>65.4%</td><td>37.3%</td></tr>
+</tbody></table>
+<p>与纯结构化相比，净增事件数的配对 95% 区间约为 −5 至 +8。AUROC 差为 −0.0004（−0.0030 至 +0.0025）。改变交叉验证划分后，四次净变化为 +1、+2、+1、−2。四次都使用相同患者。</p>
+<h2>去掉哪类病程语义会影响结果？</h2>
+<p>在保留文本规则的条件下，分别去掉感染部位或病原体向量，各覆盖 291 例。去掉治疗反应向量后，覆盖降至 289 例。治疗反应对应的净增 2 例，区间 −3 至 +6，尚不能证明稳定增益。</p>
+<p>1,655 人有合格记录，其中 175 人死亡。把该组的复核名额固定为 312 个，纯结构化覆盖 112 例，联合模型和词频对照均为 113 例。另 2,254 人无病程，保留原分数。全队列统一排序时，两组获得的名额仍可改变。</p>
+<h2>换成与 Amsterdam 接近的结局</h2>
+<p>沿用 781 人的原名单。445 例中 64 例在本次 ICU 转出后死亡，另有 2 例死亡在窗内但出科已超窗。余下 379 例中，纯结构化覆盖 267 例，联合模型覆盖 266 例。这个方向与院内死亡分析相反。</p>
+<aside><b>建议保留结构化主模型。</b> 在有时间戳的中文或韩文病程中，先由独立医生盲法核对部位、病原体证据与治疗变化，再锁定本地文本流程，比较同一复核量下新增覆盖和被挤出的死亡病例。</aside>
+<footer><span>DeepSeek 用于编码临床语境，死亡概率由统计模型估计</span><span>03 / 04</span></footer></section>
+
+<section class="fine"><header><span>研究方法　 /　结果解释范围</span><span>两库的定义与差异</span></header>
+<h1>谁进入研究，何时评分，如何验证</h1>
+<h2>人群与时间起点</h2>
+<p>成人 ICU 疑似感染患者，每人只取首次合格入住。这里用用药和血培养事件筛查，不要求确诊脓毒症。先找合格的首个抗感染药事件，匹配给药前 72 小时至后 24 小时的血培养事件。取合格配对中较早的事件为起点。两项须在起点后 24 小时内出现，实际间隔小于 24 小时。第 24 小时评分一次，随访至第 192 小时，左开右闭。</p>
+<p><b>MIMIC-III。</b> 按静脉抗感染药和血培养标本采样配对，要求给药保存时间也早于评分点。筛查使用完成状态，应用于实时数据前需复核该状态的可见性。3,908 人首剂在评分前结束，另 1 人恰在评分时结束。按 ICUSTAYS 起止时间判断仍在 ICU，其中 15 人在两个病区记录的间隙。结局为同次住院死亡，提前活着出院按无事件处理。</p>
+<p><b>AmsterdamUMCdb。</b> 23,106 次入科中，16,451 次为时间有效的成人单纯 IC 入住。过滤非特异用药与部分预防用药后，5,492 次有合格注射抗感染药，988 次能配对血培养申请，880 次两项均在窗内，811 次到评分时尚未离科，去重后 792 人。申请记录不能证明已采样，用药表无独立保存时间。年龄取年龄段中点，80 岁以上取 85 岁。</p>
+<p>数值记录须满足测量、登记、最后更新时间依次落在窗内。自动检验的登记时间可能等于测量时间，不能完全证实结果当时可见。GCS 只用床旁分项，气管插管无法回答时言语分保留缺失。137 个候选输入有 133 个能在至少一人身上取得，INR 三项及去甲肾上腺素标准化剂量缺失。每人可得项数的中位数为 81.5。</p>
+<h2>模型构建与验证</h2>
+<p>结构化输入包括年龄、10 项生命体征摘要、102 项器官相关特征和 24 项用药与生命体征变化特征。三个模型按 45%、30%、25% 加权，依次为直方图梯度提升树、岭惩罚逻辑回归和极端随机树。未使用 SOFA 总分。用药前后的变化不代表因果疗效。</p>
+<p>在 20,149 份记录中分别提取三类证据。通过过滤后，感染部位、病原体、治疗反应分别有 1,313、466、1,502 人可编码，可重叠。冻结本地 DeepSeek-R1-Distill-Qwen-1.5B，按任务生成 1,536 维向量，与 46 项规则特征共同修正原始对数优势。未验证病原学诊断准确率。MIMIC 采用外层五折、内层三折，文本修正只在有病程者中学习。迁移时用全部 MIMIC 数据估计参数，在 Amsterdam 不调参。区间按患者重抽 1,000 次，固定模型分数，每次重排名单，未包含重训不确定性。</p>
+<h2>死亡时间有多可靠？</h2>
+<p>Amsterdam 采用死亡出科时间代理。130 例中，22 例的死亡日期不晚于评分点，4 例缺日期。事后排除这 26 例，余 766 人按相同比例复核 153 人，覆盖 57/104 例（54.8%），AUROC 0.779。按结局排除可能引入偏倚。两个数据库此前均已用于项目探索，不宜据此宣布完成独立临床验证。</p>
+<p class="note">字段依据　<a href="https://github.com/AmsterdamUMC/AmsterdamUMCdb/wiki/admissions">入科与死亡日期</a>　<a href="https://github.com/AmsterdamUMC/AmsterdamUMCdb/wiki/numericitems">检验时间</a>　<a href="https://github.com/AmsterdamUMC/AmsterdamUMCdb/wiki/freetextitems">检验文本</a>　<a href="https://github.com/AmsterdamUMC/AmsterdamUMCdb/wiki/drugitems">给药记录</a>　<a href="https://github.com/AmsterdamUMC/AmsterdamUMCdb/wiki/procedureorderitems">申请记录</a>　<a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304133">用药筛查参考</a></p>
+<footer><span>细项定义和可得人数见随附的 feature_coverage.csv</span><span>04 / 04</span></footer></section>
+</main></body></html>

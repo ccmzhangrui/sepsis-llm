@@ -1,0 +1,797 @@
+{
+  "scope": "Reused fictional cases for regression testing. Treatment examples were written after rule design. No independent evaluation.",
+  "earlier_cases": 30,
+  "exact": {
+    "source": 29,
+    "pathogen": 30
+  },
+  "therapy_cases": 18,
+  "therapy_correct": 17,
+  "infection": [
+    {
+      "id": "b01",
+      "issue": "template",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b02",
+      "issue": "direct",
+      "source": {
+        "correct": true,
+        "expected": [
+          "respiratory"
+        ],
+        "observed": [
+          "respiratory"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "negative_rods"
+        ],
+        "observed": [
+          "negative_rods"
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "issue": "template_with_illness",
+      "source": {
+        "correct": true,
+        "expected": [
+          "abdominal"
+        ],
+        "observed": [
+          "abdominal"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b04",
+      "issue": "alternative_wording",
+      "source": {
+        "correct": true,
+        "expected": [
+          "skin_soft_tissue"
+        ],
+        "observed": [
+          "skin_soft_tissue"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "positive_cocci"
+        ],
+        "observed": [
+          "positive_cocci"
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "issue": "noninfectious_term",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b06",
+      "issue": "current_positive_no_site",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "fungal"
+        ],
+        "observed": [
+          "fungal"
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "issue": "negative_template",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b08",
+      "issue": "current_site_pending_test",
+      "source": {
+        "correct": true,
+        "expected": [
+          "central_nervous"
+        ],
+        "observed": [
+          "central_nervous"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b09",
+      "issue": "late_entry",
+      "source": {
+        "correct": true,
+        "expected": [
+          "endovascular"
+        ],
+        "observed": [
+          "endovascular"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "positive_cocci"
+        ],
+        "observed": [
+          "positive_cocci"
+        ]
+      }
+    },
+    {
+      "id": "b10",
+      "issue": "prior_episode",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b11",
+      "issue": "two_sites",
+      "source": {
+        "correct": true,
+        "expected": [
+          "respiratory",
+          "skin_soft_tissue"
+        ],
+        "observed": [
+          "respiratory",
+          "skin_soft_tissue"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "viral"
+        ],
+        "observed": [
+          "viral"
+        ]
+      }
+    },
+    {
+      "id": "b12",
+      "issue": "late_correction",
+      "source": {
+        "correct": true,
+        "expected": [
+          "urinary"
+        ],
+        "observed": [
+          "urinary"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "negative_rods"
+        ],
+        "observed": [
+          "negative_rods"
+        ]
+      }
+    },
+    {
+      "id": "b13",
+      "issue": "template_with_history",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b14",
+      "issue": "scope_of_negation",
+      "source": {
+        "correct": false,
+        "expected": [
+          "abdominal"
+        ],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "negative_rods"
+        ],
+        "observed": [
+          "negative_rods"
+        ]
+      }
+    },
+    {
+      "id": "b15",
+      "issue": "active_without_isolate",
+      "source": {
+        "correct": true,
+        "expected": [
+          "endovascular"
+        ],
+        "observed": [
+          "endovascular"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b16",
+      "issue": "alternate_name",
+      "source": {
+        "correct": true,
+        "expected": [
+          "central_nervous"
+        ],
+        "observed": [
+          "central_nervous"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "viral"
+        ],
+        "observed": [
+          "viral"
+        ]
+      }
+    },
+    {
+      "id": "b17",
+      "issue": "colonization",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b18",
+      "issue": "reassessment",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b19",
+      "issue": "common_abbreviation",
+      "source": {
+        "correct": true,
+        "expected": [
+          "respiratory"
+        ],
+        "observed": [
+          "respiratory"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "other"
+        ],
+        "observed": [
+          "other"
+        ]
+      }
+    },
+    {
+      "id": "b20",
+      "issue": "unlinked_pathogen",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "cdiff"
+        ],
+        "observed": [
+          "cdiff"
+        ]
+      }
+    },
+    {
+      "id": "b21",
+      "issue": "template_with_finding",
+      "source": {
+        "correct": true,
+        "expected": [
+          "urinary"
+        ],
+        "observed": [
+          "urinary"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "negative_rods"
+        ],
+        "observed": [
+          "negative_rods"
+        ]
+      }
+    },
+    {
+      "id": "b22",
+      "issue": "future_only",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b23",
+      "issue": "two_organisms",
+      "source": {
+        "correct": true,
+        "expected": [
+          "abdominal"
+        ],
+        "observed": [
+          "abdominal"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "negative_rods",
+          "positive_cocci"
+        ],
+        "observed": [
+          "positive_cocci",
+          "negative_rods"
+        ]
+      }
+    },
+    {
+      "id": "b24",
+      "issue": "noninfectious_term",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b25",
+      "issue": "uncertain_differential",
+      "source": {
+        "correct": true,
+        "expected": [
+          "respiratory",
+          "urinary"
+        ],
+        "observed": [
+          "respiratory",
+          "urinary"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b26",
+      "issue": "screen_and_true_positive",
+      "source": {
+        "correct": true,
+        "expected": [
+          "skin_soft_tissue"
+        ],
+        "observed": [
+          "skin_soft_tissue"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "positive_cocci"
+        ],
+        "observed": [
+          "positive_cocci"
+        ]
+      }
+    },
+    {
+      "id": "b27",
+      "issue": "temporal_exclusion",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b28",
+      "issue": "direct",
+      "source": {
+        "correct": true,
+        "expected": [
+          "respiratory"
+        ],
+        "observed": [
+          "respiratory"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "fungal"
+        ],
+        "observed": [
+          "fungal"
+        ]
+      }
+    },
+    {
+      "id": "b29",
+      "issue": "negated_current",
+      "source": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [],
+        "observed": []
+      }
+    },
+    {
+      "id": "b30",
+      "issue": "template_and_reversal",
+      "source": {
+        "correct": true,
+        "expected": [
+          "respiratory"
+        ],
+        "observed": [
+          "respiratory"
+        ]
+      },
+      "pathogen": {
+        "correct": true,
+        "expected": [
+          "negative_rods"
+        ],
+        "observed": [
+          "negative_rods"
+        ]
+      }
+    }
+  ],
+  "therapy": [
+    {
+      "expected": "refractory",
+      "observed": "refractory",
+      "notes": [
+        [
+          3,
+          4,
+          "Hypotension persisted despite fluids and pressors."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "improving",
+      "observed": "improving",
+      "notes": [
+        [
+          6,
+          6.5,
+          "Improved oxygenation as PEEP was decreased."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "escalating",
+      "observed": "escalating",
+      "notes": [
+        [
+          5,
+          6,
+          "We restarted vasopressors for recurrent hypotension."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "ongoing",
+      "observed": "ongoing",
+      "notes": [
+        [
+          20,
+          20.5,
+          "Patient remains on pressors for low blood pressure."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "improving",
+      "observed": "improving",
+      "notes": [
+        [
+          3,
+          4,
+          "Increased pressors for shock."
+        ],
+        [
+          19,
+          20,
+          "Weaned off pressors. Blood pressure stable."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "refractory",
+      "observed": "refractory",
+      "notes": [
+        [
+          3,
+          21,
+          "Off norepinephrine this morning."
+        ],
+        [
+          17,
+          18,
+          "Persistent shock despite higher pressors."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "improving",
+      "observed": "improving",
+      "notes": [
+        [
+          17,
+          18,
+          "Stable after extubation, on room air."
+        ],
+        [
+          23,
+          27,
+          "Reintubated for worsening hypoxemia."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "none",
+      "observed": "none",
+      "notes": [
+        [
+          18,
+          19,
+          "If hypotension recurs, consider restarting pressors."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "none",
+      "observed": "none",
+      "notes": [
+        [
+          3,
+          3,
+          "Routine ventilator prevention bundle completed."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "none",
+      "observed": "none",
+      "notes": [
+        [
+          5,
+          5.5,
+          "Family meeting to discuss withdrawal of ventilator support."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "none",
+      "observed": "none",
+      "notes": [
+        [
+          22,
+          24,
+          "Antibiotics broadened for recurrent fever."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "none",
+      "observed": "none",
+      "notes": [
+        [
+          4,
+          5,
+          "No increase in oxygen requirement today."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "refractory",
+      "observed": "refractory",
+      "notes": [
+        [
+          9,
+          9.4,
+          "Source control failed after drainage of the infected collection."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "improving",
+      "observed": "improving",
+      "notes": [
+        [
+          11,
+          12,
+          "Patient improved after antibiotic therapy."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "escalating",
+      "observed": "escalating",
+      "notes": [
+        [
+          4,
+          4,
+          "Increased oxygen requirement since this morning."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "none",
+      "observed": "none",
+      "notes": [
+        [
+          0,
+          0,
+          "Will discontinue antibiotics if cultures remain negative."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "none",
+      "observed": "none",
+      "notes": [
+        [
+          4,
+          4,
+          "No pressors required since admission."
+        ]
+      ],
+      "correct": true
+    },
+    {
+      "expected": "ongoing",
+      "observed": "refractory",
+      "notes": [
+        [
+          12,
+          12,
+          "Remains on BiPAP overnight despite no further desaturation."
+        ]
+      ],
+      "correct": false
+    }
+  ]
+}

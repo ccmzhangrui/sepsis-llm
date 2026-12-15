@@ -1,0 +1,335 @@
+{
+  "target": "Death at index ICU exit (24,192] h. Hospital mortality after ICU discharge is unavailable.",
+  "frozen_sha256": "48812634eecc2933d6ab386970adb03a216a79e54c8ce074092d9ed9c5fba8fe",
+  "n_candidates": 137,
+  "n_retained": 137,
+  "excluded_during_mimic_training": [],
+  "ams_nonempty_retained": 133,
+  "primary_replay_error": 0.0,
+  "n_text_adjusted": 0,
+  "max_abs_difference": 0.0,
+  "k": 158,
+  "observed_proxy": 0.16414141414141414,
+  "mean_prediction_for_original_target": 0.13428156856628945,
+  "masks": {
+    "no_labs": [
+      "mv_lactate_last",
+      "mv_lactate_delta",
+      "mv_lactate_max",
+      "mv_arterial_ph_last",
+      "mv_arterial_ph_delta",
+      "mv_arterial_ph_min",
+      "mv_pao2_last",
+      "mv_pao2_delta",
+      "mv_paco2_last",
+      "mv_paco2_delta",
+      "mv_paco2_max",
+      "mv_bun_last",
+      "mv_bun_delta",
+      "mv_bun_max",
+      "mv_anion_gap_last",
+      "mv_anion_gap_delta",
+      "mv_anion_gap_max",
+      "mv_inr_last",
+      "mv_inr_delta",
+      "mv_inr_max",
+      "mv_platelets_last",
+      "mv_platelets_delta",
+      "mv_platelets_min",
+      "mv_creatinine_last",
+      "mv_creatinine_delta",
+      "mv_creatinine_max",
+      "mv_bilirubin_last",
+      "mv_bilirubin_delta",
+      "mv_bilirubin_max",
+      "mv_albumin_last",
+      "mv_wbc_last",
+      "mv_wbc_delta",
+      "mv_ast_last",
+      "mv_ast_delta",
+      "mv_ast_max",
+      "mv_hco3_last",
+      "mv_hco3_delta",
+      "mv_hco3_min",
+      "mv_hemoglobin_last",
+      "mv_hemoglobin_delta",
+      "mv_hemoglobin_min",
+      "mv_base_excess_last",
+      "mv_base_excess_delta",
+      "mv_base_excess_min",
+      "mv_sodium_last",
+      "mv_potassium_last",
+      "mv_glucose_last",
+      "mv_ptt_last",
+      "mv_alt_last",
+      "mv_pf_late",
+      "mv_pf_delta",
+      "mv_pf_min"
+    ],
+    "no_meds": [
+      "pressor_first_h",
+      "pressor_agents_n",
+      "pressor_chart_hours_n",
+      "pressor_ne_log10_median",
+      "pressor_baseline_map",
+      "pressor_delta_map",
+      "pressor_baseline_hr",
+      "pressor_delta_hr",
+      "bolus_first_h",
+      "bolus_starts_n",
+      "bolus_baseline_map",
+      "bolus_delta_map",
+      "bolus_baseline_hr",
+      "bolus_delta_hr",
+      "abx_first_h",
+      "abx_items_n",
+      "abx_delta_pre_map",
+      "abx_delta_early_map",
+      "abx_delta_pre_hr",
+      "abx_delta_early_hr",
+      "abx_delta_pre_rr",
+      "abx_delta_early_rr",
+      "abx_delta_pre_temp_c",
+      "abx_delta_early_temp_c"
+    ],
+    "no_lactate": [
+      "mv_lactate_last",
+      "mv_lactate_delta",
+      "mv_lactate_max"
+    ]
+  },
+  "arms": {
+    "structured": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.7874738554496862,
+      "ap": 0.4901346550934502,
+      "brier": 0.1133146881366208,
+      "alerts": 158.0,
+      "captured": 72.0,
+      "missed": 58.0,
+      "false_positive": 86.0,
+      "coverage": 0.5538461538461539,
+      "ppv": 0.45569620253164556
+    },
+    "full": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.7874738554496862,
+      "ap": 0.4901346550934502,
+      "brier": 0.1133146881366208,
+      "alerts": 158.0,
+      "captured": 72.0,
+      "missed": 58.0,
+      "false_positive": 86.0,
+      "coverage": 0.5538461538461539,
+      "ppv": 0.45569620253164556
+    },
+    "no_labs": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.7292935161515222,
+      "ap": 0.38719022719125556,
+      "brier": 0.12544068836837163,
+      "alerts": 158.0,
+      "captured": 60.0,
+      "missed": 70.0,
+      "false_positive": 98.0,
+      "coverage": 0.46153846153846156,
+      "ppv": 0.379746835443038
+    },
+    "no_meds": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.789425981873112,
+      "ap": 0.4873466165647918,
+      "brier": 0.1135258026443789,
+      "alerts": 158.0,
+      "captured": 72.0,
+      "missed": 58.0,
+      "false_positive": 86.0,
+      "coverage": 0.5538461538461539,
+      "ppv": 0.45569620253164556
+    },
+    "no_lactate": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.7426911457122938,
+      "ap": 0.40087896031845915,
+      "brier": 0.12426038339307592,
+      "alerts": 158.0,
+      "captured": 62.0,
+      "missed": 68.0,
+      "false_positive": 96.0,
+      "coverage": 0.47692307692307695,
+      "ppv": 0.3924050632911392
+    }
+  },
+  "capacity": {
+    "79": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.7874738554496862,
+      "ap": 0.4901346550934502,
+      "brier": 0.1133146881366208,
+      "alerts": 79.0,
+      "captured": 45.0,
+      "missed": 85.0,
+      "false_positive": 34.0,
+      "coverage": 0.34615384615384615,
+      "ppv": 0.569620253164557
+    },
+    "158": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.7874738554496862,
+      "ap": 0.4901346550934502,
+      "brier": 0.1133146881366208,
+      "alerts": 158.0,
+      "captured": 72.0,
+      "missed": 58.0,
+      "false_positive": 86.0,
+      "coverage": 0.5538461538461539,
+      "ppv": 0.45569620253164556
+    },
+    "237": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.7874738554496862,
+      "ap": 0.4901346550934502,
+      "brier": 0.1133146881366208,
+      "alerts": 237.0,
+      "captured": 84.0,
+      "missed": 46.0,
+      "false_positive": 153.0,
+      "coverage": 0.6461538461538462,
+      "ppv": 0.35443037974683544
+    },
+    "316": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.7874738554496862,
+      "ap": 0.4901346550934502,
+      "brier": 0.1133146881366208,
+      "alerts": 316.0,
+      "captured": 95.0,
+      "missed": 35.0,
+      "false_positive": 221.0,
+      "coverage": 0.7307692307692307,
+      "ppv": 0.30063291139240506
+    },
+    "781": {
+      "n": 792,
+      "deaths": 130,
+      "auroc": 0.7874738554496862,
+      "ap": 0.4901346550934502,
+      "brier": 0.1133146881366208,
+      "alerts": 781.0,
+      "captured": 130.0,
+      "missed": 0.0,
+      "false_positive": 651.0,
+      "coverage": 1.0,
+      "ppv": 0.16645326504481434
+    }
+  },
+  "subgroups_original_list": {
+    "lactate": {
+      "n": 369,
+      "deaths": 91,
+      "auroc": 0.7519566764171081,
+      "ap": 0.5493454005705439,
+      "brier": 0.15919103843229557,
+      "alerts": 115.0,
+      "captured": 56.0,
+      "missed": 35.0,
+      "false_positive": 59.0,
+      "coverage": 0.6153846153846154,
+      "ppv": 0.48695652173913045
+    },
+    "missing_lactate": {
+      "n": 423,
+      "deaths": 39,
+      "auroc": 0.7983440170940171,
+      "ap": 0.3655234476147339,
+      "brier": 0.07329489319784066,
+      "alerts": 43.0,
+      "captured": 16.0,
+      "missed": 23.0,
+      "false_positive": 27.0,
+      "coverage": 0.41025641025641024,
+      "ppv": 0.37209302325581395
+    },
+    "2003-2009": {
+      "n": 527,
+      "deaths": 73,
+      "auroc": 0.7991068734536237,
+      "ap": 0.4618338831386728,
+      "brier": 0.09817730926925507,
+      "alerts": 101.0,
+      "captured": 43.0,
+      "missed": 30.0,
+      "false_positive": 58.0,
+      "coverage": 0.589041095890411,
+      "ppv": 0.42574257425742573
+    },
+    "2010-2016": {
+      "n": 265,
+      "deaths": 57,
+      "auroc": 0.7796052631578948,
+      "ap": 0.55199292435551,
+      "brier": 0.1434180793181368,
+      "alerts": 57.0,
+      "captured": 29.0,
+      "missed": 28.0,
+      "false_positive": 28.0,
+      "coverage": 0.5087719298245614,
+      "ppv": 0.5087719298245614
+    }
+  },
+  "paired_to_full": {
+    "no_labs": {
+      "exchanged": 43,
+      "deaths_gained": 19,
+      "deaths_lost": 7,
+      "net": 12
+    },
+    "no_meds": {
+      "exchanged": 7,
+      "deaths_gained": 2,
+      "deaths_lost": 2,
+      "net": 0
+    },
+    "no_lactate": {
+      "exchanged": 31,
+      "deaths_gained": 14,
+      "deaths_lost": 4,
+      "net": 10
+    }
+  },
+  "bootstrap_95": {
+    "auroc": [
+      0.7430779200284023,
+      0.8311674315879926
+    ],
+    "coverage": [
+      0.48147569444444444,
+      0.633953373015873
+    ],
+    "ppv": [
+      0.3670886075949367,
+      0.5379746835443038
+    ],
+    "net_full_minus_no_labs": [
+      2.9750000000000014,
+      22.0
+    ],
+    "net_full_minus_no_meds": [
+      -4.0,
+      5.0
+    ],
+    "net_full_minus_no_lactate": [
+      3.0,
+      18.0
+    ]
+  }
+}

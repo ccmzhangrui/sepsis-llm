@@ -1,0 +1,8 @@
+{
+  "outer_crc32": "0xbb68bfb9",
+  "inner_crc32": "0x475539f6",
+  "csv_bytes": 80177836504,
+  "stats": "records 977625612 candidates 26319835 malformed 0 kept 329021",
+  "exit_code": 0,
+  "unique_anchors": 792
+}

@@ -1,0 +1,770 @@
+{
+  "projected": 329021,
+  "inverted": 8301,
+  "earlier_update": 927,
+  "update_at_or_after_landmark": 19109,
+  "retained_time": 300810,
+  "accepted": 222148,
+  "items": {
+    "6640": {
+      "name": "hr",
+      "n": 17853,
+      "unit_rejected": 0,
+      "accepted": 17851,
+      "unit": "bpm",
+      "scale": 1
+    },
+    "6641": {
+      "name": "sbp",
+      "n": 17750,
+      "unit_rejected": 0,
+      "accepted": 17740,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "6642": {
+      "name": "map",
+      "n": 17756,
+      "unit_rejected": 0,
+      "accepted": 17738,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "6643": {
+      "name": "dbp",
+      "n": 17750,
+      "unit_rejected": 0,
+      "accepted": 17735,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "6678": {
+      "name": "sbp",
+      "n": 462,
+      "unit_rejected": 0,
+      "accepted": 339,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "6679": {
+      "name": "map",
+      "n": 438,
+      "unit_rejected": 0,
+      "accepted": 349,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "6680": {
+      "name": "dbp",
+      "n": 429,
+      "unit_rejected": 0,
+      "accepted": 339,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "6699": {
+      "name": "fio2",
+      "n": 1148,
+      "unit_rejected": 0,
+      "accepted": 1147,
+      "unit": "fraction",
+      "scale": 0.01
+    },
+    "6709": {
+      "name": "spo2",
+      "n": 16867,
+      "unit_rejected": 0,
+      "accepted": 16862,
+      "unit": "%",
+      "scale": 1
+    },
+    "6778": {
+      "name": "hemoglobin",
+      "n": 100,
+      "unit_rejected": 0,
+      "accepted": 99,
+      "unit": "g/dL",
+      "scale": 1.6114
+    },
+    "6779": {
+      "name": "wbc",
+      "n": 82,
+      "unit_rejected": 0,
+      "accepted": 82,
+      "unit": "K/uL",
+      "scale": 1
+    },
+    "6797": {
+      "name": "platelets",
+      "n": 89,
+      "unit_rejected": 0,
+      "accepted": 89,
+      "unit": "K/uL",
+      "scale": 1
+    },
+    "6801": {
+      "name": "albumin",
+      "n": 49,
+      "unit_rejected": 0,
+      "accepted": 49,
+      "unit": "g/dL",
+      "scale": 0.1
+    },
+    "6807": {
+      "name": "base_excess",
+      "n": 325,
+      "unit_rejected": 0,
+      "accepted": 323,
+      "unit": "mEq/L",
+      "scale": 1
+    },
+    "6810": {
+      "name": "hco3",
+      "n": 325,
+      "unit_rejected": 0,
+      "accepted": 324,
+      "unit": "mEq/L",
+      "scale": 1
+    },
+    "6813": {
+      "name": "bilirubin",
+      "n": 42,
+      "unit_rejected": 0,
+      "accepted": 42,
+      "unit": "mg/dL",
+      "scale": 0.05847953216374269
+    },
+    "6833": {
+      "name": "glucose",
+      "n": 98,
+      "unit_rejected": 0,
+      "accepted": 98,
+      "unit": "mg/dL",
+      "scale": 18.0182
+    },
+    "6835": {
+      "name": "potassium",
+      "n": 113,
+      "unit_rejected": 0,
+      "accepted": 113,
+      "unit": "mEq/L",
+      "scale": 1
+    },
+    "6836": {
+      "name": "creatinine",
+      "n": 82,
+      "unit_rejected": 0,
+      "accepted": 82,
+      "unit": "mg/dL",
+      "scale": 0.011312217194570135
+    },
+    "6840": {
+      "name": "sodium",
+      "n": 113,
+      "unit_rejected": 0,
+      "accepted": 113,
+      "unit": "mEq/L",
+      "scale": 1
+    },
+    "6846": {
+      "name": "paco2",
+      "n": 325,
+      "unit_rejected": 0,
+      "accepted": 0,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "6848": {
+      "name": "arterial_ph",
+      "n": 332,
+      "unit_rejected": 0,
+      "accepted": 0,
+      "unit": "units",
+      "scale": 1
+    },
+    "6850": {
+      "name": "bun",
+      "n": 55,
+      "unit_rejected": 0,
+      "accepted": 55,
+      "unit": "mg/dL",
+      "scale": 2.801120448179272
+    },
+    "7433": {
+      "name": "pao2",
+      "n": 328,
+      "unit_rejected": 0,
+      "accepted": 0,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "8658": {
+      "name": "temp_c",
+      "n": 2332,
+      "unit_rejected": 0,
+      "accepted": 2318,
+      "unit": "C",
+      "scale": 1
+    },
+    "8794": {
+      "name": "urine_ml",
+      "n": 11304,
+      "unit_rejected": 0,
+      "accepted": 11304,
+      "unit": "mL",
+      "scale": 1
+    },
+    "8796": {
+      "name": "urine_ml",
+      "n": 164,
+      "unit_rejected": 0,
+      "accepted": 164,
+      "unit": "mL",
+      "scale": 1
+    },
+    "8798": {
+      "name": "urine_ml",
+      "n": 73,
+      "unit_rejected": 0,
+      "accepted": 73,
+      "unit": "mL",
+      "scale": 1
+    },
+    "8800": {
+      "name": "urine_ml",
+      "n": 42,
+      "unit_rejected": 0,
+      "accepted": 42,
+      "unit": "mL",
+      "scale": 1
+    },
+    "8803": {
+      "name": "urine_ml",
+      "n": 38,
+      "unit_rejected": 0,
+      "accepted": 38,
+      "unit": "mL",
+      "scale": 1
+    },
+    "8841": {
+      "name": "sbp",
+      "n": 13,
+      "unit_rejected": 0,
+      "accepted": 13,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "8842": {
+      "name": "dbp",
+      "n": 13,
+      "unit_rejected": 0,
+      "accepted": 13,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "8843": {
+      "name": "map",
+      "n": 14,
+      "unit_rejected": 0,
+      "accepted": 14,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "8862": {
+      "name": "peep",
+      "n": 1102,
+      "unit_rejected": 0,
+      "accepted": 1102,
+      "unit": "cmH2O",
+      "scale": 1.019716
+    },
+    "8873": {
+      "name": "rr",
+      "n": 1125,
+      "unit_rejected": 0,
+      "accepted": 1112,
+      "unit": "insp/min",
+      "scale": 1
+    },
+    "8874": {
+      "name": "rr",
+      "n": 4462,
+      "unit_rejected": 0,
+      "accepted": 4377,
+      "unit": "insp/min",
+      "scale": 1
+    },
+    "8877": {
+      "name": "peak_insp",
+      "n": 1127,
+      "unit_rejected": 0,
+      "accepted": 1121,
+      "unit": "cmH2O",
+      "scale": 1.019716
+    },
+    "8878": {
+      "name": "plateau",
+      "n": 539,
+      "unit_rejected": 0,
+      "accepted": 539,
+      "unit": "cmH2O",
+      "scale": 1.019716
+    },
+    "9559": {
+      "name": "anion_gap",
+      "n": 2796,
+      "unit_rejected": 0,
+      "accepted": 2796,
+      "unit": "mEq/L",
+      "scale": 1
+    },
+    "9924": {
+      "name": "sodium",
+      "n": 1032,
+      "unit_rejected": 0,
+      "accepted": 1032,
+      "unit": "mEq/L",
+      "scale": 1
+    },
+    "9927": {
+      "name": "potassium",
+      "n": 973,
+      "unit_rejected": 0,
+      "accepted": 973,
+      "unit": "mEq/L",
+      "scale": 1
+    },
+    "9937": {
+      "name": "albumin",
+      "n": 465,
+      "unit_rejected": 0,
+      "accepted": 465,
+      "unit": "g/dL",
+      "scale": 0.1
+    },
+    "9941": {
+      "name": "creatinine",
+      "n": 786,
+      "unit_rejected": 0,
+      "accepted": 786,
+      "unit": "mg/dL",
+      "scale": 0.011312217194570135
+    },
+    "9943": {
+      "name": "bun",
+      "n": 490,
+      "unit_rejected": 0,
+      "accepted": 490,
+      "unit": "mg/dL",
+      "scale": 2.801120448179272
+    },
+    "9945": {
+      "name": "bilirubin",
+      "n": 341,
+      "unit_rejected": 0,
+      "accepted": 341,
+      "unit": "mg/dL",
+      "scale": 0.05847953216374269
+    },
+    "9947": {
+      "name": "glucose",
+      "n": 4398,
+      "unit_rejected": 0,
+      "accepted": 4397,
+      "unit": "mg/dL",
+      "scale": 18.0182
+    },
+    "9960": {
+      "name": "hemoglobin",
+      "n": 823,
+      "unit_rejected": 0,
+      "accepted": 823,
+      "unit": "g/dL",
+      "scale": 1.6114
+    },
+    "9964": {
+      "name": "platelets",
+      "n": 826,
+      "unit_rejected": 0,
+      "accepted": 826,
+      "unit": "K/uL",
+      "scale": 1
+    },
+    "9965": {
+      "name": "wbc",
+      "n": 757,
+      "unit_rejected": 0,
+      "accepted": 757,
+      "unit": "K/uL",
+      "scale": 1
+    },
+    "9990": {
+      "name": "paco2",
+      "n": 4105,
+      "unit_rejected": 0,
+      "accepted": 2028,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "9992": {
+      "name": "hco3",
+      "n": 4055,
+      "unit_rejected": 0,
+      "accepted": 4055,
+      "unit": "mEq/L",
+      "scale": 1
+    },
+    "9994": {
+      "name": "base_excess",
+      "n": 4045,
+      "unit_rejected": 0,
+      "accepted": 4045,
+      "unit": "mEq/L",
+      "scale": 1
+    },
+    "9996": {
+      "name": "pao2",
+      "n": 4081,
+      "unit_rejected": 0,
+      "accepted": 2004,
+      "unit": "mmHg",
+      "scale": 1
+    },
+    "10053": {
+      "name": "lactate",
+      "n": 1211,
+      "unit_rejected": 0,
+      "accepted": 1211,
+      "unit": "mmol/L",
+      "scale": 1
+    },
+    "11944": {
+      "name": "ptt",
+      "n": 908,
+      "unit_rejected": 0,
+      "accepted": 908,
+      "unit": "sec",
+      "scale": 1
+    },
+    "11978": {
+      "name": "alt",
+      "n": 568,
+      "unit_rejected": 0,
+      "accepted": 568,
+      "unit": "IU/L",
+      "scale": 1
+    },
+    "11990": {
+      "name": "ast",
+      "n": 569,
+      "unit_rejected": 0,
+      "accepted": 569,
+      "unit": "IU/L",
+      "scale": 1
+    },
+    "12266": {
+      "name": "rr",
+      "n": 13076,
+      "unit_rejected": 0,
+      "accepted": 13076,
+      "unit": "insp/min",
+      "scale": 1
+    },
+    "12273": {
+      "name": "minute_vol",
+      "n": 13063,
+      "unit_rejected": 0,
+      "accepted": 13046,
+      "unit": "L/min",
+      "scale": 1
+    },
+    "12281": {
+      "name": "peak_insp",
+      "n": 13074,
+      "unit_rejected": 0,
+      "accepted": 13070,
+      "unit": "cmH2O",
+      "scale": 1
+    },
+    "12282": {
+      "name": "fio2",
+      "n": 13037,
+      "unit_rejected": 0,
+      "accepted": 13037,
+      "unit": "fraction",
+      "scale": 0.01
+    },
+    "12283": {
+      "name": "rr_set",
+      "n": 8543,
+      "unit_rejected": 0,
+      "accepted": 8541,
+      "unit": "insp/min",
+      "scale": 1
+    },
+    "12284": {
+      "name": "peep",
+      "n": 13064,
+      "unit_rejected": 0,
+      "accepted": 13064,
+      "unit": "cmH2O",
+      "scale": 1
+    },
+    "12291": {
+      "name": "tidal_set",
+      "n": 163,
+      "unit_rejected": 0,
+      "accepted": 161,
+      "unit": "mL",
+      "scale": 1
+    },
+    "12310": {
+      "name": "arterial_ph",
+      "n": 4085,
+      "unit_rejected": 0,
+      "accepted": 2020,
+      "unit": "units",
+      "scale": 1
+    },
+    "13058": {
+      "name": "temp_c",
+      "n": 662,
+      "unit_rejected": 0,
+      "accepted": 660,
+      "unit": "C",
+      "scale": 1
+    },
+    "13060": {
+      "name": "temp_c",
+      "n": 1563,
+      "unit_rejected": 0,
+      "accepted": 1562,
+      "unit": "C",
+      "scale": 1
+    },
+    "13062": {
+      "name": "temp_c",
+      "n": 3,
+      "unit_rejected": 0,
+      "accepted": 3,
+      "unit": "C",
+      "scale": 1
+    },
+    "13952": {
+      "name": "temp_c",
+      "n": 188,
+      "unit_rejected": 0,
+      "accepted": 188,
+      "unit": "C",
+      "scale": 1
+    },
+    "16110": {
+      "name": "temp_c",
+      "n": 499,
+      "unit_rejected": 0,
+      "accepted": 499,
+      "unit": "C",
+      "scale": 1
+    },
+    "17982": {
+      "name": "ptt",
+      "n": 252,
+      "unit_rejected": 0,
+      "accepted": 252,
+      "unit": "sec",
+      "scale": 1
+    },
+    "21213": {
+      "name": "paco2",
+      "n": 50,
+      "unit_rejected": 0,
+      "accepted": 48,
+      "unit": "mmHg",
+      "scale": 7.50062
+    },
+    "21214": {
+      "name": "pao2",
+      "n": 50,
+      "unit_rejected": 0,
+      "accepted": 48,
+      "unit": "mmHg",
+      "scale": 7.50062
+    }
+  },
+  "unique_stays": 792,
+  "non_missing": {
+    "age": 792,
+    "map_median_6h": 789,
+    "hr_median_6h": 788,
+    "rr_median_6h": 764,
+    "spo2_median_6h": 767,
+    "temp_c_median_6h": 252,
+    "map_min_24h": 792,
+    "spo2_min_24h": 792,
+    "hr_max_24h": 792,
+    "rr_max_24h": 790,
+    "temp_c_max_24h": 499,
+    "mv_map_late": 791,
+    "mv_map_delta": 791,
+    "mv_map_min": 792,
+    "mv_sbp_late": 791,
+    "mv_sbp_delta": 791,
+    "mv_sbp_min": 792,
+    "mv_dbp_late": 791,
+    "mv_dbp_delta": 791,
+    "mv_dbp_min": 792,
+    "mv_hr_late": 791,
+    "mv_hr_delta": 791,
+    "mv_hr_max": 792,
+    "mv_rr_late": 782,
+    "mv_rr_delta": 780,
+    "mv_rr_max": 790,
+    "mv_spo2_late": 787,
+    "mv_spo2_delta": 786,
+    "mv_spo2_min": 792,
+    "mv_temp_c_late": 447,
+    "mv_temp_c_delta": 410,
+    "mv_temp_c_min": 499,
+    "mv_temp_c_max": 499,
+    "mv_fio2_late": 669,
+    "mv_fio2_delta": 648,
+    "mv_fio2_max": 698,
+    "mv_peep_late": 668,
+    "mv_peep_delta": 648,
+    "mv_peep_max": 699,
+    "mv_peak_insp_late": 667,
+    "mv_peak_insp_delta": 647,
+    "mv_peak_insp_max": 696,
+    "mv_plateau_late": 36,
+    "mv_tidal_set_late": 20,
+    "mv_rr_set_late": 436,
+    "mv_minute_vol_late": 614,
+    "mv_gcs_eye_late": 235,
+    "mv_gcs_eye_delta": 174,
+    "mv_gcs_eye_min": 332,
+    "mv_gcs_motor_late": 231,
+    "mv_gcs_motor_delta": 168,
+    "mv_gcs_motor_min": 326,
+    "mv_gcs_verbal_late": 75,
+    "mv_gcs_verbal_delta": 49,
+    "mv_gcs_verbal_min": 115,
+    "mv_urine_ml_late": 717,
+    "mv_urine_ml_total": 697,
+    "mv_urine_ml_delta": 697,
+    "mv_lactate_last": 369,
+    "mv_lactate_delta": 166,
+    "mv_lactate_max": 369,
+    "mv_arterial_ph_last": 360,
+    "mv_arterial_ph_delta": 247,
+    "mv_arterial_ph_min": 360,
+    "mv_pao2_last": 360,
+    "mv_pao2_delta": 247,
+    "mv_paco2_last": 360,
+    "mv_paco2_delta": 247,
+    "mv_paco2_max": 360,
+    "mv_bun_last": 345,
+    "mv_bun_delta": 77,
+    "mv_bun_max": 345,
+    "mv_anion_gap_last": 447,
+    "mv_anion_gap_delta": 356,
+    "mv_anion_gap_max": 447,
+    "mv_inr_last": 0,
+    "mv_inr_delta": 0,
+    "mv_inr_max": 0,
+    "mv_platelets_last": 512,
+    "mv_platelets_delta": 150,
+    "mv_platelets_min": 512,
+    "mv_creatinine_last": 508,
+    "mv_creatinine_delta": 150,
+    "mv_creatinine_max": 508,
+    "mv_bilirubin_last": 284,
+    "mv_bilirubin_delta": 40,
+    "mv_bilirubin_max": 284,
+    "mv_albumin_last": 378,
+    "mv_wbc_last": 508,
+    "mv_wbc_delta": 131,
+    "mv_ast_last": 324,
+    "mv_ast_delta": 93,
+    "mv_ast_max": 324,
+    "mv_hco3_last": 692,
+    "mv_hco3_delta": 566,
+    "mv_hco3_min": 692,
+    "mv_hemoglobin_last": 512,
+    "mv_hemoglobin_delta": 153,
+    "mv_hemoglobin_min": 512,
+    "mv_base_excess_last": 691,
+    "mv_base_excess_delta": 564,
+    "mv_base_excess_min": 691,
+    "mv_sodium_last": 499,
+    "mv_potassium_last": 500,
+    "mv_glucose_last": 710,
+    "mv_ptt_last": 583,
+    "mv_alt_last": 323,
+    "mv_sf_late": 512,
+    "mv_sf_delta": 436,
+    "mv_sf_min": 629,
+    "mv_pf_late": 193,
+    "mv_pf_delta": 182,
+    "mv_pf_min": 298,
+    "pressor_first_h": 599,
+    "pressor_agents_n": 599,
+    "pressor_chart_hours_n": 599,
+    "bolus_first_h": 207,
+    "bolus_starts_n": 207,
+    "abx_first_h": 792,
+    "abx_items_n": 792,
+    "pressor_baseline_map": 386,
+    "pressor_delta_map": 379,
+    "pressor_baseline_hr": 383,
+    "pressor_delta_hr": 377,
+    "bolus_baseline_map": 158,
+    "bolus_delta_map": 155,
+    "bolus_baseline_hr": 157,
+    "bolus_delta_hr": 154,
+    "abx_delta_pre_map": 231,
+    "abx_delta_early_map": 743,
+    "abx_delta_pre_hr": 231,
+    "abx_delta_early_hr": 744,
+    "abx_delta_pre_rr": 212,
+    "abx_delta_early_rr": 718,
+    "abx_delta_pre_temp_c": 62,
+    "abx_delta_early_temp_c": 235,
+    "pressor_ne_log10_median": 0
+  },
+  "sf": {
+    "derived_from": [
+      "spo2",
+      "fio2"
+    ],
+    "unit": "SpO2 % / FiO2 fraction",
+    "eligible_numerators": 7549,
+    "accepted_rows": 5941,
+    "observed_stays": 629
+  },
+  "pf": {
+    "derived_from": [
+      "pao2",
+      "fio2"
+    ],
+    "unit": "mmHg",
+    "eligible_numerators": 2004,
+    "accepted_rows": 1474,
+    "observed_stays": 298
+  },
+  "nonempty_columns": 133,
+  "per_patient_quantiles": {
+    "0.0": 37.0,
+    "0.25": 70.0,
+    "0.5": 81.5,
+    "0.75": 93.0,
+    "1.0": 117.0
+  },
+  "all_empty": [
+    "mv_inr_last",
+    "mv_inr_delta",
+    "mv_inr_max",
+    "pressor_ne_log10_median"
+  ],
+  "no_measurement": 0,
+  "timing": "measuredat <= registeredat <= updatedat, all in [anchor,anchor+24h). Treatment deltas use updatedat as final availability proxy. Drug start times have no independent entry clock."
+}

@@ -1,0 +1,126 @@
+{
+  "scope": "AmsterdamUMCdb, IC-only stays. Mixed ICU/medium care locations lack unit-specific clocks. Expanded locations are descriptive sensitivity counts only.",
+  "counts": {
+    "all_admissions": 23106,
+    "adult_with_valid_unit_times": 16451,
+    "injectable_antimicrobial_record": 13999,
+    "excluded_drug_rows_by_reason_overlapping": {
+      "unknown_or_non_specific": 633,
+      "cefazolin": 21242,
+      "cefotaxime_first_96h": 21719,
+      "cardiac_surgery_vancomycin": 8612,
+      "erythromycin_all": 16380,
+      "elective_surgical_service_first_24h": 28770
+    },
+    "first_qualifying_antimicrobial": 5492,
+    "blood_order_in_unit_independent_of_drug": 2062,
+    "same_admission_initial_pair_window": 988,
+    "both_event_clocks_before_24h": 880,
+    "still_in_unit_at_24h_by_exit_clock": 811,
+    "first_eligible_per_patient": 792,
+    "unknown_destination_at_or_before_horizon": 0,
+    "analysis_n": 792,
+    "icu_exit_deaths": 130,
+    "discharge_alive_by_horizon": 304,
+    "remaining_in_unit_at_horizon": 358,
+    "drug_at_anchor": 413,
+    "order_before_drug": 379,
+    "era": {
+      "2003-2009": {
+        "n": 527,
+        "deaths": 73
+      },
+      "2010-2016": {
+        "n": 265,
+        "deaths": 57
+      }
+    },
+    "date_of_death_audit": {
+      "recorded_date_in_window_any_destination": 115,
+      "overleden_with_exit_and_recorded_date_both_in_window": 104,
+      "icu_exit_events_missing_recorded_date": 4,
+      "icu_exit_events_date_at_or_before_landmark": 22,
+      "non_overleden_with_date_in_window": 6
+    }
+  },
+  "including_mixed_unit_stays": {
+    "all_admissions": 23106,
+    "adult_with_valid_unit_times": 18383,
+    "injectable_antimicrobial_record": 15773,
+    "excluded_drug_rows_by_reason_overlapping": {
+      "unknown_or_non_specific": 867,
+      "cefazolin": 23239,
+      "cefotaxime_first_96h": 26825,
+      "cardiac_surgery_vancomycin": 9299,
+      "erythromycin_all": 21739,
+      "elective_surgical_service_first_24h": 31769
+    },
+    "first_qualifying_antimicrobial": 6542,
+    "blood_order_in_unit_independent_of_drug": 2617,
+    "same_admission_initial_pair_window": 1205,
+    "both_event_clocks_before_24h": 1072,
+    "still_in_unit_at_24h_by_exit_clock": 997,
+    "first_eligible_per_patient": 971,
+    "unknown_destination_at_or_before_horizon": 0,
+    "analysis_n": 971,
+    "icu_exit_deaths": 136,
+    "discharge_alive_by_horizon": 354,
+    "remaining_in_unit_at_horizon": 481,
+    "drug_at_anchor": 501,
+    "order_before_drug": 470,
+    "era": {
+      "2003-2009": {
+        "n": 554,
+        "deaths": 72
+      },
+      "2010-2016": {
+        "n": 417,
+        "deaths": 64
+      }
+    },
+    "date_of_death_audit": {
+      "recorded_date_in_window_any_destination": 121,
+      "overleden_with_exit_and_recorded_date_both_in_window": 107,
+      "icu_exit_events_missing_recorded_date": 4,
+      "icu_exit_events_date_at_or_before_landmark": 25,
+      "non_overleden_with_date_in_window": 9
+    }
+  },
+  "age_midpoints": {
+    "18-39": 28.5,
+    "40-49": 44.5,
+    "50-59": 54.5,
+    "60-69": 64.5,
+    "70-79": 74.5,
+    "80+": 85.0
+  },
+  "age_note": "80+ is represented by 85 as an approximation.",
+  "times": "Use the original patient-relative milliseconds. Within [admittedat,dischargedat), pair the first eligible injection with a 9189 Bloedkweken afnemen order by registeredat. If drug first, order within 24 h. If order first, drug within 72 h. Use the earliest qualifying pair, requiring both times strictly before the earlier event plus 24 h, so the actual separation is <24 h. Require exit strictly after the landmark and take the first eligible stay per person.",
+  "drug": "Order category 15 Injecties Antimicrobiele middelen, Nieuwe toediening, nonconditional, positive finite dose. Do not use a stop time, cumulative administered quantity or future course length. Injection category proxies IV. Start proxies availability, as drugitems has no entry clock. A blood culture order is not a confirmed collection or culture result.",
+  "filters": "To reduce prophylactic exposure exclude cefazolin 9152, cefotaxime 6919 within 96 h, vancomycin 7064 on cardiac surgery service, all erythromycin 7208 because low-dose prokinetic use cannot reliably be separated, and injections in the first 24 h for urgency=0 surgical services. These are local adaptations using admission specialty as a proxy, not proven indications.",
+  "other_excluded_items": {
+    "7504": "unspecified",
+    "8375": "immunoglobulin",
+    "9602": "tetanus immunoglobulin",
+    "16367": "research drug/placebo",
+    "16368": "research drug/placebo",
+    "9047": "chloramphenicol formulation, route uncertain"
+  },
+  "surgery_proxy": [
+    "Cardiochirurgie",
+    "Gynaecologie",
+    "Heelkunde Gastro-enterologie",
+    "Heelkunde Longen/Oncologie",
+    "Heelkunde Oncologie",
+    "Keel, Neus & Oorarts",
+    "Mondheelkunde",
+    "Neurochirurgie",
+    "Oogheelkunde",
+    "Orthopedie",
+    "Plastische chirurgie",
+    "Urologie",
+    "Vaatchirurgie"
+  ],
+  "filter_reference": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304133",
+  "endpoint": "Destination Overleden and ICU exit within (anchor +24 h, anchor +192 h]. Use dischargedat as a proxy clock, not the exact time of death. Earlier live exit is a non-event. Exclude missing destination on exit through the horizon. Date of death is date-level and can predate the landmark despite later ICU exit. It is used only for an aggregate timing audit. Hospital deaths after ICU discharge are not captured. This is not the MIMIC-III in-hospital endpoint."
+}

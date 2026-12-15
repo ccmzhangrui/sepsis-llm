@@ -1,0 +1,29 @@
+{
+  "engine": "DeepSeek-R1-Distill-Qwen-1.5B / local GGUF",
+  "weights": "aabd4debf0c8f08881923f2c25fc0fdeed24435271c2b3e92c4af36704040dbc",
+  "backend": "0.3.38",
+  "excerpts": {
+    "source": 1867,
+    "excluded": 5,
+    "pathogen": 537,
+    "response": 4079
+  },
+  "note_patients": 1655,
+  "tasks": [
+    "source",
+    "pathogen",
+    "response"
+  ],
+  "encoded_counts": [
+    1313,
+    466,
+    1502
+  ],
+  "any_encoded": 1610,
+  "all_encoded": 392,
+  "tokens": 155740,
+  "peak": 109,
+  "dimension": 1536,
+  "pooling": "mean",
+  "truncated": 0
+}

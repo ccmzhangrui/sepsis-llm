@@ -1,0 +1,194 @@
+{
+  "scope": "Exploratory event-aligned vital trajectories. No causal or treatment-effect interpretation.",
+  "n_stays": 3909,
+  "n_features": 24,
+  "inputs_from_stays": [
+    "stay_id",
+    "anchor_time"
+  ],
+  "clock": "Seconds from anchor. INPUTEVENTS_MV STARTTIME and STORETIME, and CHARTEVENTS CHARTTIME and STORETIME, must each be in [0,24) h. Entry before chart/start is allowed within that window. Event alignment uses earliest eligible STARTTIME per type.",
+  "treatment": "Main order parameter only. Require ORDERCATEGORYNAME and ORDERCATEGORYDESCRIPTION as listed. Pressors require positive finite ORIGINALRATE in mcg/kg/min or units/hour for vasopressin. Bolus and antimicrobial presence use category and timing only.",
+  "category_pairs": {
+    "pressor": [
+      "01-Drips",
+      "Continuous Med"
+    ],
+    "bolus": [
+      "03-IV Fluid Bolus",
+      "Bolus"
+    ],
+    "abx": [
+      "08-Antibiotics (IV)",
+      "Drug Push"
+    ]
+  },
+  "pressors": {
+    "221906": "Norepinephrine",
+    "221289": "Epinephrine",
+    "221749": "Phenylephrine",
+    "222315": "Vasopressin",
+    "221662": "Dopamine"
+  },
+  "boluses": {
+    "225158": "NaCl 0.9%",
+    "225828": "LR"
+  },
+  "vital_items": {
+    "220052": "map",
+    "225312": "map",
+    "220181": "map",
+    "220045": "hr",
+    "220210": "rr",
+    "224690": "rr",
+    "223761": "temp_c",
+    "223762": "temp_c"
+  },
+  "vital_limits_inclusive": {
+    "map": [
+      20,
+      180
+    ],
+    "hr": [
+      20,
+      300
+    ],
+    "rr": [
+      3,
+      100
+    ],
+    "temp_c": [
+      25,
+      45
+    ]
+  },
+  "observations": "Use reference/build_vitals.py checks, Fahrenheit conversion and error exclusion. Median at a shared chart time across accepted sources, then median across times in each window. Require at least one observation in each component of a change.",
+  "event_windows": "Relative to first recorded start, not admission. Baseline chart time [-2,0) h clipped at anchor, saved before event. Post-event windows must fit in [0,24) h. Pressor/bolus follow-up saved at or after start. Early antimicrobial observations saved in [0,4) h, later ones saved from +4 h until landmark.",
+  "missing": "Blank means no qualifying records, insufficient time or absent measurement. No interpolation, presumed normality or coding absent treatment as zero.",
+  "limitations": [
+    "First visible record may be a rate change, a restart or a corrected entry. No future end, final status, cancellation reason, delivered rate, amount or total dose is read. Rewritten or undelivered entries may remain. A documented setting is not verified delivery.",
+    "These are in-window records. An antimicrobial stored before anchor can define the underlying cohort yet be absent here. A start at anchor has no usable baseline.",
+    "Higher monitoring frequency, severity, multiple concurrent treatments and regression to the mean can explain apparent response. A bolus designation does not prove a fluid challenge.",
+    "Short windows and early anchor clipping select for sufficient monitoring. Vital changes after antimicrobials do not establish drug efficacy, pathogen coverage or susceptibility.",
+    "Original norepinephrine settings can contain entry errors. Median and log transform attenuate extreme values without assuring valid doses. Different pressors are not pooled as equivalent."
+  ],
+  "dictionary_source": "https://mimic.mit.edu/docs/iii/tables/inputevents_mv.html",
+  "counts_by_type": {
+    "pressor": {
+      "stays": 1392,
+      "at_anchor": 39,
+      "records": 20100,
+      "stored_before_start": 1965,
+      "ne_conflicting_latest_times_skipped": 774,
+      "stays_with_any_paired_change": 847
+    },
+    "bolus": {
+      "stays": 1902,
+      "at_anchor": 47,
+      "records": 5788,
+      "stored_before_start": 85,
+      "stays_with_any_paired_change": 1421
+    },
+    "abx": {
+      "stays": 3907,
+      "at_anchor": 1685,
+      "records": 16876,
+      "stored_before_start": 487,
+      "stays_with_any_paired_change": 3693,
+      "stays_with_pre_to_late_change": 1594,
+      "stays_with_early_to_late_change": 3683
+    }
+  },
+  "n_stays_with_any_paired_change": 3765,
+  "change_features": [
+    "pressor_delta_map",
+    "pressor_delta_hr",
+    "bolus_delta_map",
+    "bolus_delta_hr",
+    "abx_delta_pre_map",
+    "abx_delta_early_map",
+    "abx_delta_pre_hr",
+    "abx_delta_early_hr",
+    "abx_delta_pre_rr",
+    "abx_delta_early_rr",
+    "abx_delta_pre_temp_c",
+    "abx_delta_early_temp_c"
+  ],
+  "non_missing": {
+    "pressor_first_h": 1392,
+    "pressor_agents_n": 1392,
+    "pressor_chart_hours_n": 1392,
+    "pressor_ne_log10_median": 922,
+    "pressor_baseline_map": 851,
+    "pressor_delta_map": 828,
+    "pressor_baseline_hr": 853,
+    "pressor_delta_hr": 833,
+    "bolus_first_h": 1902,
+    "bolus_starts_n": 1902,
+    "bolus_baseline_map": 1454,
+    "bolus_delta_map": 1399,
+    "bolus_baseline_hr": 1458,
+    "bolus_delta_hr": 1405,
+    "abx_first_h": 3907,
+    "abx_items_n": 3907,
+    "abx_delta_pre_map": 1504,
+    "abx_delta_early_map": 3657,
+    "abx_delta_pre_hr": 1526,
+    "abx_delta_early_hr": 3670,
+    "abx_delta_pre_rr": 1555,
+    "abx_delta_early_rr": 3667,
+    "abx_delta_pre_temp_c": 670,
+    "abx_delta_early_temp_c": 1806
+  },
+  "coverage_pct": {
+    "pressor_first_h": 35.61,
+    "pressor_agents_n": 35.61,
+    "pressor_chart_hours_n": 35.61,
+    "pressor_ne_log10_median": 23.59,
+    "pressor_baseline_map": 21.77,
+    "pressor_delta_map": 21.18,
+    "pressor_baseline_hr": 21.82,
+    "pressor_delta_hr": 21.31,
+    "bolus_first_h": 48.66,
+    "bolus_starts_n": 48.66,
+    "bolus_baseline_map": 37.2,
+    "bolus_delta_map": 35.79,
+    "bolus_baseline_hr": 37.3,
+    "bolus_delta_hr": 35.94,
+    "abx_first_h": 99.95,
+    "abx_items_n": 99.95,
+    "abx_delta_pre_map": 38.48,
+    "abx_delta_early_map": 93.55,
+    "abx_delta_pre_hr": 39.04,
+    "abx_delta_early_hr": 93.89,
+    "abx_delta_pre_rr": 39.78,
+    "abx_delta_early_rr": 93.81,
+    "abx_delta_pre_temp_c": 17.14,
+    "abx_delta_early_temp_c": 46.2
+  },
+  "features": {
+    "pressor_first_h": "First qualifying recorded start in hours from anchor.",
+    "pressor_agents_n": "Distinct pressor items recorded anywhere in the window, not concurrent agents.",
+    "pressor_chart_hours_n": "Distinct anchor-relative hour bins with a pressor start or rate entry. A recording intensity proxy, not hours on therapy.",
+    "pressor_ne_log10_median": "Log10 of median positive original norepinephrine setting in mcg/kg/min across distinct starts. Keep the latest saved setting per start and omit unresolved ties. No rate conversions or cumulative dose.",
+    "pressor_baseline_map": "Pre-event median map in [-2,0) h, mmHg.",
+    "pressor_delta_map": "Median map in [0.5,2.5) h minus [-2,0) h, mmHg.",
+    "pressor_baseline_hr": "Pre-event median hr in [-2,0) h, beats/min.",
+    "pressor_delta_hr": "Median hr in [0.5,2.5) h minus [-2,0) h, beats/min.",
+    "bolus_first_h": "First qualifying recorded start in hours from anchor.",
+    "bolus_starts_n": "Distinct start times of recorded saline or LR boluses. No volume criterion.",
+    "bolus_baseline_map": "Pre-event median map in [-2,0) h, mmHg.",
+    "bolus_delta_map": "Median map in [0.5,2.5) h minus [-2,0) h, mmHg.",
+    "bolus_baseline_hr": "Pre-event median hr in [-2,0) h, beats/min.",
+    "bolus_delta_hr": "Median hr in [0.5,2.5) h minus [-2,0) h, beats/min.",
+    "abx_first_h": "First qualifying recorded start in hours from anchor.",
+    "abx_items_n": "Distinct IV antimicrobial item codes within the window, not the number of doses.",
+    "abx_delta_pre_map": "Median map in [4,8) h minus [-2,0) h, mmHg.",
+    "abx_delta_early_map": "Median map in [4,8) h minus [0,2) h, mmHg. Both post-start.",
+    "abx_delta_pre_hr": "Median hr in [4,8) h minus [-2,0) h, beats/min.",
+    "abx_delta_early_hr": "Median hr in [4,8) h minus [0,2) h, beats/min. Both post-start.",
+    "abx_delta_pre_rr": "Median rr in [4,8) h minus [-2,0) h, breaths/min.",
+    "abx_delta_early_rr": "Median rr in [4,8) h minus [0,2) h, breaths/min. Both post-start.",
+    "abx_delta_pre_temp_c": "Median temp_c in [4,8) h minus [-2,0) h, degrees Celsius.",
+    "abx_delta_early_temp_c": "Median temp_c in [4,8) h minus [0,2) h, degrees Celsius. Both post-start."
+  }
+}

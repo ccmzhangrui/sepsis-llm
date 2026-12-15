@@ -1,0 +1,29 @@
+{
+  "cohort": "MIMIC-III MetaVision, first eligible ICU stay per adult",
+  "anchor": "Earlier of first IV antimicrobial and earliest qualifying timed blood specimen within ICU",
+  "availability": "Blood specimen collection proxies availability of sampling. No culture result used.",
+  "endpoint": "In-hospital death in (24,192] hours. Earlier live discharge counts as no in-hospital death.",
+  "counts": {
+    "all_icu_stays": 61532,
+    "metavision_only": 23620,
+    "adult_with_times_and_outcome_fields": 23593,
+    "first_valid_iv_in_icu": 14534,
+    "blood_culture_in_pair_window": 5228,
+    "both_events_available_before_24h": 5084,
+    "alive_in_icu_at_landmark": 4466,
+    "death_7d_in_hospital": 445,
+    "live_discharge_before_7d": 1317,
+    "first_eligible_per_patient": 3909,
+    "notes_stored_too_late": 1335,
+    "notes_without_valid_storage_time": 85,
+    "stays_with_eligible_note": 1655,
+    "stays_without_eligible_note": 2254,
+    "eligible_notes": 20149
+  },
+  "eligible_note_counts_by_type": {
+    "Nursing": 11087,
+    "Physician": 7416,
+    "Respiratory": 1634,
+    "Consult": 12
+  }
+}

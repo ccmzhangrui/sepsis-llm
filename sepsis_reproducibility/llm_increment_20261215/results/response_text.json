@@ -1,0 +1,25 @@
+{
+  "n": 1655,
+  "counts": {
+    "rx_improving": 1400,
+    "rx_escalating": 702,
+    "rx_refractory": 607,
+    "rx_ongoing": 762,
+    "rx_mixed": 179,
+    "rx_last_improving": 1056,
+    "rx_last_escalating": 142,
+    "rx_last_refractory": 107,
+    "rx_last_ongoing": 167,
+    "rx_last_mixed": 30,
+    "rx_pressors": 570,
+    "rx_fluids": 788,
+    "rx_respiratory": 1223,
+    "rx_infection": 413,
+    "rx_late": 1271,
+    "rx_up_then_down": 508,
+    "rx_down_then_up": 246,
+    "rx_persistent_worse": 186,
+    "eligible": 1502,
+    "excerpts": 4079
+  }
+}

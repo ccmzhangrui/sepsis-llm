@@ -1,0 +1,13 @@
+{
+  "source_rows": 4907269,
+  "stays": 792,
+  "pressor_event_rows": 6383,
+  "pressor_stays": 599,
+  "pressor_at_anchor": 22,
+  "bolus_event_rows": 530,
+  "bolus_stays": 207,
+  "bolus_at_anchor": 9,
+  "abx_event_rows": 3413,
+  "abx_stays": 792,
+  "abx_at_anchor": 413
+}

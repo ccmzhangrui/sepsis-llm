@@ -1,0 +1,148 @@
+{
+  "n_stays": 792,
+  "window": "Anchor <= measuredat <= registeredat < anchor + 24 h. For retained values also require registeredat <= updatedat < anchor + 24 h. Source times in ms.",
+  "freetextitems": {
+    "all_rows": 651248,
+    "all_item_types": 911,
+    "all_laboratory_rows": 651248,
+    "window_dual_rows": 5395,
+    "window_final_rows": 2572,
+    "window_final_stays": 395,
+    "window_final_laboratory_rows": 2572,
+    "window_final_nonlab_rows": 0,
+    "all_max_length_value": 220,
+    "all_max_length_comment": 233,
+    "all_source_item_rows": 515230,
+    "all_source_registration_matches_measurement": 515230,
+    "specimen": {
+      "definition": "Item 11646 Afname (bloed). Same admission and exact measuredat in ms. 1 only if every matching dual-clock entry has a valid pre-landmark update and is ART. after trimming and uppercasing. 0 includes mixed, unverifiable and nonarterial entries. A missing join does not establish arterial origin.",
+      "dual_rows": 4114,
+      "final_rows": 2175,
+      "unique_times": 4114,
+      "arterial_times": 2052,
+      "mixed_or_unverified_times_with_an_arterial_entry": 0,
+      "arterial_stays": 363
+    }
+  },
+  "listitems": {
+    "all_rows": 30744065,
+    "all_with_valueid": 30744065,
+    "window_dual_rows": 92947,
+    "window_final_rows": 92947,
+    "window_final_with_valueid": 92947,
+    "bedside_gcs_dual_rows": 4384,
+    "bedside_gcs_final_rows": 4384,
+    "cpap_specific_peep_15142_final_rows": 0,
+    "vent_mode_12290_final_rows": 13115,
+    "all_item_types": 651,
+    "window_final_item_value_codes": 1145,
+    "window_final_item_value_labels": 1145
+  },
+  "interpretation": "The supplied freetextitems are laboratory entries. Listitems are coded observations. No longitudinal ICU narrative equivalent to the MIMIC note input was identified. Neither field was converted into synthetic progress notes.",
+  "gcs_definition": "Serial bedside components only. No admission scoring forms, retrospective 24 h summaries, sedation correction or combined total. Intubated verbal code 8 is untestable and remains missing. Median within each elapsed hour. Late is the median of observed hourly medians in [12,24), delta subtracts the corresponding median in [0,12), min is the lowest hourly median in [0,24).",
+  "gcs_mapping": {
+    "eye": {
+      "itemid": 6732,
+      "item": "Actief openen van de ogen",
+      "valueid_label_score": {
+        "1": [
+          "Spontane reactie",
+          4
+        ],
+        "2": [
+          "Reactie op verbale prikkel",
+          3
+        ],
+        "3": [
+          "Reactie op pijnprikkel",
+          2
+        ],
+        "4": [
+          "Geen reactie",
+          1
+        ]
+      },
+      "rows": 1484,
+      "untestable": 0,
+      "valid_rows": 1484
+    },
+    "motor": {
+      "itemid": 6734,
+      "item": "Beste motore reactie van de armen",
+      "valueid_label_score": {
+        "1": [
+          "Volgt verbale commando's op",
+          6
+        ],
+        "2": [
+          "Localiseert pijn",
+          5
+        ],
+        "3": [
+          "Spastische reactie (terugtrekken)",
+          4
+        ],
+        "4": [
+          "Decortatie reflex (abnormaal buigen)",
+          3
+        ],
+        "5": [
+          "Strekken",
+          2
+        ],
+        "6": [
+          "Geen reactie",
+          1
+        ]
+      },
+      "rows": 1395,
+      "untestable": 0,
+      "valid_rows": 1395
+    },
+    "verbal": {
+      "itemid": 6735,
+      "item": "Beste verbale reactie",
+      "valueid_label_score": {
+        "1": [
+          "Helder en adequaat (communicatie mogelijk)",
+          5
+        ],
+        "2": [
+          "Verwarde conversatie",
+          4
+        ],
+        "3": [
+          "Onduidelijke woorden (pogingen tot communicatie, maar onduidelijk)",
+          3
+        ],
+        "4": [
+          "Onbegrijpelijke geluiden",
+          2
+        ],
+        "5": [
+          "Geen reactie (geen zichtbare poging tot praten)",
+          1
+        ],
+        "8": [
+          "Geïntubeerd",
+          null
+        ]
+      },
+      "rows": 1505,
+      "untestable": 1060,
+      "valid_rows": 445
+    }
+  },
+  "non_missing": {
+    "mv_gcs_eye_late": 235,
+    "mv_gcs_eye_delta": 174,
+    "mv_gcs_eye_min": 332,
+    "mv_gcs_motor_late": 231,
+    "mv_gcs_motor_delta": 168,
+    "mv_gcs_motor_min": 326,
+    "mv_gcs_verbal_late": 75,
+    "mv_gcs_verbal_delta": 49,
+    "mv_gcs_verbal_min": 115
+  },
+  "respiratory": "Ventilator modes are categories, not pressure values. CPAP-specific 15142 was not pooled with quantitative PEEP from numericitems."
+}

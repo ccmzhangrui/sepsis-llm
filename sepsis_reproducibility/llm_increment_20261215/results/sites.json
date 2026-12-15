@@ -1,0 +1,72 @@
+{
+  "n_stays": 1655,
+  "n_notes": 20149,
+  "n_features": 28,
+  "feature_counts": {
+    "source_respiratory": 864,
+    "source_urinary": 395,
+    "source_abdominal": 383,
+    "source_skin_soft_tissue": 157,
+    "source_endovascular": 174,
+    "source_central_nervous": 118,
+    "source_mentioned": 1618,
+    "source_negated": 247,
+    "source_historical": 238,
+    "source_conflict": 169,
+    "source_available": 1314,
+    "source_asserted": 1073,
+    "source_suspected": 486,
+    "source_excluded": 1567,
+    "pathogen_positive_cocci": 283,
+    "pathogen_negative_rods": 216,
+    "pathogen_cdiff": 34,
+    "pathogen_fungal": 34,
+    "pathogen_viral": 3,
+    "pathogen_other": 7,
+    "pathogen_mentioned": 998,
+    "pathogen_negated": 147,
+    "pathogen_historical": 163,
+    "pathogen_conflict": 15,
+    "pathogen_available": 466,
+    "pathogen_noncausal": 133,
+    "pathogen_pending": 403,
+    "pathogen_unclear": 793
+  },
+  "n_spans_by_stay": {
+    "source": {
+      "2": 553,
+      "1": 761,
+      "0": 341
+    },
+    "pathogen": {
+      "0": 1189,
+      "1": 395,
+      "2": 71
+    }
+  },
+  "categories": {
+    "source": [
+      "respiratory",
+      "urinary",
+      "abdominal",
+      "skin_soft_tissue",
+      "endovascular",
+      "central_nervous"
+    ],
+    "pathogen": [
+      "positive_cocci",
+      "negative_rods",
+      "cdiff",
+      "fungal",
+      "viral",
+      "other"
+    ]
+  },
+  "source": "Current assertion or explicit suspicion in notes. No inferred site from specimen alone.",
+  "pathogen": "Named group with a current positive textual cue. Not an adjudicated pathogen.",
+  "available": "At least one retained excerpt. Empty evidence is not a clinical negative.",
+  "device_check": "Bare device acronyms require diagnostic context; checklist headings are excluded.",
+  "ordering": "0 <= observed <= available < 24 hours. Observation time takes priority. Negative mentions supersede earlier evidence within each broad group. Different organisms in one group may not be separable.",
+  "selection": "Up to two distinct excerpts, one per retained category, asserted first then recent. All six category flags are computed before excerpt selection.",
+  "script_sha256": "bf21474159a08835fb592cf5ef6eb4c547b33a2dcd8a725c1f4695c3219474ab"
+}

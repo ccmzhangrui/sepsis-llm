@@ -1,0 +1,181 @@
+{
+  "scope": "Post hoc MIMIC-III endpoint sensitivity only. No new model, relabeling for fit, or external validation.",
+  "predictions": "Use structured_2407 and full_2407 OOF risks from increment/oof.csv. Both originally target index-hospital death. Freeze their separate global top-781 lists for every endpoint. full is the current semantic correction, not the earlier four-task F.",
+  "linkage": "Join selected stay to ICUSTAYS on ICU and patient IDs. Join ADMISSIONS on hospital admission and patient. Verify nonempty TRANSFERS current care unit in the same ICU stay, patient and admission. The final ICU transfer OUTTIME must equal ICUSTAYS.OUTTIME.",
+  "primary_sensitivity": "HOSPITAL_EXPIRE_FLAG=1 with recorded DEATHTIME inside an index ICU care segment (inclusive) and after the landmark. Count as event only if ICUSTAYS.OUTTIME also falls in (anchor+24 h,anchor+192 h]. No positive time tolerance after ICU exit. The original denominator remains 3909.",
+  "limitation": "This is an inferred ICU-exit proxy. There is no directly recorded Amsterdam-style Overleden indicator in ICUSTAYS. ICU transfers and recorded death times may not coincide. ICU identifiers can span intervals without an active ICU transfer segment. The restricted audit retains the original lists without replacing excluded individuals. Brier values describe a different target.",
+  "flow": {
+    "n": 3909,
+    "hospital_deaths_7d": 445,
+    "death_after_index_ICU_exit": 64,
+    "death_before_exit_but_no_matching_transfer": 0,
+    "death_in_index_ICU_by_death_clock": 381,
+    "index_ICU_exit_beyond_7d_despite_death_in_window": 2,
+    "index_ICU_deaths_by_exit_clock": 379,
+    "last_ICU_transfer_outtime_matches_icustays_outtime": 3909,
+    "in_index_ICU_segment_at_landmark": 3894,
+    "between_ICU_segments_at_landmark": 15,
+    "exit_clock_events_after_intersegment_landmarks": 0,
+    "death_to_exit_hours_q25_median_q75": [
+      1.8575,
+      2.8472222222222223,
+      4.419027777777778
+    ],
+    "death_to_exit_over_24h": 16
+  },
+  "hospital_reference": {
+    "structured": {
+      "n": 3909,
+      "deaths": 445,
+      "alerts": 781.0,
+      "captured": 290.0,
+      "missed": 155.0,
+      "false_positive": 491.0,
+      "coverage": 0.651685393258427,
+      "ppv": 0.3713188220230474,
+      "auroc": 0.8510944027817422,
+      "average_precision": 0.4711767505580166,
+      "brier": 0.07841541883662173
+    },
+    "full": {
+      "n": 3909,
+      "deaths": 445,
+      "alerts": 781.0,
+      "captured": 291.0,
+      "missed": 154.0,
+      "false_positive": 490.0,
+      "coverage": 0.6539325842696629,
+      "ppv": 0.3725992317541613,
+      "auroc": 0.8506818122842982,
+      "average_precision": 0.4709348961022523,
+      "brier": 0.07832592052248114
+    },
+    "full_minus_structured": {
+      "auroc": -0.0004125904974440209,
+      "net": 1.0,
+      "entered": 34.0,
+      "left": 34.0,
+      "deaths_in": 5.0,
+      "deaths_out": 4.0
+    }
+  },
+  "icu_death_clock": {
+    "structured": {
+      "n": 3909,
+      "deaths": 381,
+      "alerts": 781.0,
+      "captured": 267.0,
+      "missed": 114.0,
+      "false_positive": 514.0,
+      "coverage": 0.7007874015748031,
+      "ppv": 0.3418693982074264,
+      "auroc": 0.8688884127579289,
+      "average_precision": 0.473269479760721,
+      "brier": 0.06724644909469109
+    },
+    "full": {
+      "n": 3909,
+      "deaths": 381,
+      "alerts": 781.0,
+      "captured": 266.0,
+      "missed": 115.0,
+      "false_positive": 515.0,
+      "coverage": 0.6981627296587927,
+      "ppv": 0.3405889884763124,
+      "auroc": 0.869493247867826,
+      "average_precision": 0.47394109645504806,
+      "brier": 0.06711817395684311
+    },
+    "full_minus_structured": {
+      "auroc": 0.0006048351098970617,
+      "net": -1.0,
+      "entered": 34.0,
+      "left": 34.0,
+      "deaths_in": 3.0,
+      "deaths_out": 4.0
+    }
+  },
+  "icu_exit_clock": {
+    "structured": {
+      "n": 3909,
+      "deaths": 379,
+      "alerts": 781.0,
+      "captured": 267.0,
+      "missed": 112.0,
+      "false_positive": 514.0,
+      "coverage": 0.7044854881266491,
+      "ppv": 0.3418693982074264,
+      "auroc": 0.8698139580078781,
+      "average_precision": 0.47423623192828274,
+      "brier": 0.06684255792887311
+    },
+    "full": {
+      "n": 3909,
+      "deaths": 379,
+      "alerts": 781.0,
+      "captured": 266.0,
+      "missed": 113.0,
+      "false_positive": 515.0,
+      "coverage": 0.7018469656992085,
+      "ppv": 0.3405889884763124,
+      "auroc": 0.8706585841673706,
+      "average_precision": 0.47497701541014076,
+      "brier": 0.06670798386954485
+    },
+    "full_minus_structured": {
+      "auroc": 0.0008446261594925453,
+      "net": -1.0,
+      "entered": 34.0,
+      "left": 34.0,
+      "deaths_in": 3.0,
+      "deaths_out": 4.0
+    }
+  },
+  "icu_exit_clock_paired": {
+    "auroc_delta_95": [
+      -0.0018570312725303022,
+      0.0038318623335387467
+    ],
+    "net_deaths_95": [
+      -6.024999999999999,
+      6.0
+    ],
+    "method": "Paired percentile intervals, seed 2408, 1000 resamples with reranking. Fixed OOF scores, no refit."
+  },
+  "active_segment_at_landmark_fixed_lists": {
+    "structured": {
+      "n": 3894,
+      "deaths": 379,
+      "alerts": 781.0,
+      "captured": 267.0,
+      "missed": 112.0,
+      "false_positive": 514.0,
+      "coverage": 0.7044854881266491,
+      "ppv": 0.3418693982074264,
+      "auroc": 0.8695128679575284,
+      "average_precision": 0.4743259978913633,
+      "brier": 0.06708408649882217
+    },
+    "full": {
+      "n": 3894,
+      "deaths": 379,
+      "alerts": 781.0,
+      "captured": 266.0,
+      "missed": 113.0,
+      "false_positive": 515.0,
+      "coverage": 0.7018469656992085,
+      "ppv": 0.3405889884763124,
+      "auroc": 0.8703798646584372,
+      "average_precision": 0.47507601379849795,
+      "brier": 0.06694750076768438
+    },
+    "full_minus_structured": {
+      "auroc": 0.0008669967009088397,
+      "net": -1.0,
+      "entered": 34.0,
+      "left": 34.0,
+      "deaths_in": 3.0,
+      "deaths_out": 4.0
+    }
+  }
+}
